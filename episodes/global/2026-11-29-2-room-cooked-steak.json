@@ -1,0 +1,64 @@
+{
+  "title": "He sat in a room that cooked a steak 🥩",
+  "hook": "HOTTER THAN AN OVEN",
+  "format": "body",
+  "subject": "heat",
+  "emphasis": [
+    "260",
+    "steak",
+    "sweat"
+  ],
+  "description": "How long could you last in there? 👇\n\nIn 1775 Charles Blagden stood in air heated to 260°F while eggs and steak cooked beside him. Evaporating sweat is why your body can beat dry heat, and why humid heat is so much more dangerous.\n\nSources: Blagden, \"Experiments and Observations in an Heated Room\", Philosophical Transactions of the Royal Society (1775); The Public Domain Review; Linda Hall Library; Sherwood & Huber, PNAS (2010)",
+  "tags": [
+    "charles blagden heated room",
+    "how much heat can the human body survive",
+    "highest temperature a human can survive",
+    "why sweat cools you",
+    "dry heat vs humid heat",
+    "human body heat experiment",
+    "sweating thermoregulation",
+    "steak cooked in room",
+    "wet bulb temperature",
+    "body facts",
+    "heat survival",
+    "sauna temperature"
+  ],
+  "hashtags": [
+    "#humanbody",
+    "#heat",
+    "#science"
+  ],
+  "publish_at": "2026-11-29T20:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Charles Blagden"
+  },
+  "scenes": [
+    {
+      "text": "You can survive a room hot enough to cook steak.",
+      "image": "sauna stove",
+      "image_page": "Sauna",
+      "search": "hot sauna steam stones"
+    },
+    {
+      "text": "In 1775, English doctor Charles Blagden stood in air heated to 260 degrees Fahrenheit.",
+      "image": "Charles Blagden portrait",
+      "search": "old thermometer heat"
+    },
+    {
+      "text": "Eggs left in the room roasted hard in 20 minutes. A beefsteak was overdone in 33.",
+      "search": "steak cooking close up"
+    },
+    {
+      "text": "He came out fine. Evaporating sweat pulled heat from his skin, keeping his body far cooler than the air.",
+      "image": "sweat",
+      "image_page": "Perspiration",
+      "search": "sweat drops skin close up"
+    },
+    {
+      "text": "The steak couldn't sweat. In humid air, neither can you, which is why 95 degrees with full humidity can be deadly.",
+      "nasa": "heat wave land surface temperature",
+      "search": "heat wave city summer"
+    }
+  ]
+}
