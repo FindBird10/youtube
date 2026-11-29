@@ -1,0 +1,80 @@
+{
+  "title": "Sephiroth's plan to become a god in Final Fantasy VII",
+  "angle": "fate",
+  "subject": "sephiroth",
+  "wiki": {
+    "site": "finalfantasy.fandom.com",
+    "page": "Sephiroth",
+    "avoid": [
+      "dissidia",
+      "dffoo",
+      "dffnt",
+      "dff",
+      "opera omnia",
+      "kingdom hearts",
+      "kh",
+      "ever crisis",
+      "ffbe",
+      "ffrk",
+      "pff",
+      "theatrhythm",
+      "smash",
+      "ssbu",
+      "card",
+      "chibi"
+    ]
+  },
+  "trailer": {
+    "steam_appid": 2909400
+  },
+  "description": "Did Cloud ever truly beat Sephiroth? 👇\n\nThe Black Materia, Meteor and Sephiroth's last stand in the Northern Crater. Spoilers for Final Fantasy VII and Advent Children.\n\nFan-made content. Not affiliated with or endorsed by Square Enix. Game images © their respective owners.",
+  "tags": [
+    "sephiroth",
+    "final fantasy 7",
+    "final fantasy vii",
+    "ff7",
+    "ff7 rebirth",
+    "sephiroth story",
+    "sephiroth explained",
+    "final fantasy 7 lore",
+    "sephiroth ending",
+    "ff7 ending",
+    "black materia",
+    "meteor ff7",
+    "advent children"
+  ],
+  "hashtags": [
+    "#finalfantasy7",
+    "#sephiroth",
+    "#cloudstrife"
+  ],
+  "publish_at": "2026-11-30T02:00:00Z",
+  "scenes": [
+    {
+      "text": "In the Forgotten Capital, Aerith was praying when Sephiroth dropped from above.",
+      "image": "Sephiroth"
+    },
+    {
+      "text": "She was calling on Holy, the one power that could stop him.",
+      "image": "Aerith",
+      "image_page": "Aerith Gainsborough"
+    },
+    {
+      "text": "With the Black Materia he summoned Meteor. As the planet poured out its Lifestream to heal, he planned to absorb it.",
+      "image": "Meteor"
+    },
+    {
+      "text": "Cloud found him at the bottom of the Northern Crater, where Jenova had landed two thousand years earlier.",
+      "image": "Northern Crater"
+    },
+    {
+      "text": "Their final duel was one on one, inside the Lifestream, and Cloud ended it with Omnislash.",
+      "image": "Cloud",
+      "image_page": "Cloud Strife"
+    },
+    {
+      "text": "Two years later, in Advent Children, Sephiroth returned with a promise that he would never be a memory.",
+      "image": "Sephiroth Advent Children"
+    }
+  ]
+}

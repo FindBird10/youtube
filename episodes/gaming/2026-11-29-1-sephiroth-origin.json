@@ -1,0 +1,80 @@
+{
+  "title": "Why Sephiroth burned Nibelheim in Final Fantasy VII",
+  "angle": "origin",
+  "subject": "sephiroth",
+  "wiki": {
+    "site": "finalfantasy.fandom.com",
+    "page": "Sephiroth",
+    "avoid": [
+      "dissidia",
+      "dffoo",
+      "dffnt",
+      "dff",
+      "opera omnia",
+      "kingdom hearts",
+      "kh",
+      "ever crisis",
+      "ffbe",
+      "ffrk",
+      "pff",
+      "theatrhythm",
+      "smash",
+      "ssbu",
+      "card",
+      "chibi"
+    ]
+  },
+  "trailer": {
+    "steam_appid": 2909400
+  },
+  "description": "Was Sephiroth ever really a hero? 👇\n\nHow Shinra's greatest SOLDIER was made in a lab, and what he found in Nibelheim. Spoilers for Final Fantasy VII and FF7 Rebirth.\n\nFan-made content. Not affiliated with or endorsed by Square Enix. Game images © their respective owners.",
+  "tags": [
+    "sephiroth",
+    "final fantasy 7",
+    "final fantasy vii",
+    "ff7",
+    "ff7 rebirth",
+    "sephiroth story",
+    "sephiroth explained",
+    "final fantasy 7 lore",
+    "sephiroth origin",
+    "jenova",
+    "hojo",
+    "nibelheim",
+    "ff7 rebirth nibelheim"
+  ],
+  "hashtags": [
+    "#finalfantasy7",
+    "#sephiroth",
+    "#ff7rebirth"
+  ],
+  "publish_at": "2026-11-29T18:00:00Z",
+  "scenes": [
+    {
+      "text": "Shinra's greatest hero was grown from a creature in a lab.",
+      "image": "Sephiroth"
+    },
+    {
+      "text": "Professor Hojo put Jenova cells into an unborn child. The mother was his own assistant, Lucrecia Crescent.",
+      "image": "Hojo",
+      "image_page": "Hojo"
+    },
+    {
+      "text": "The boy became SOLDIER's top fighter, told only that his mother's name was Jenova.",
+      "image": "Sephiroth SOLDIER"
+    },
+    {
+      "text": "Five years before the game, a routine job sent him to the reactor above Nibelheim.",
+      "image": "Nibelheim"
+    },
+    {
+      "text": "Inside, a sealed door carried a single word: JENOVA.",
+      "image": "Sephiroth reactor"
+    },
+    {
+      "text": "He spent days reading old reports in the Shinra Mansion basement. When he walked out, he set Nibelheim on fire.",
+      "image": "Sephiroth Nibelheim fire",
+      "still": true
+    }
+  ]
+}
