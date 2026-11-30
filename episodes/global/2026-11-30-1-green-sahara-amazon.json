@@ -1,0 +1,64 @@
+{
+  "title": "What if the Sahara turned green again? 🌿",
+  "hook": "IF THE SAHARA WENT GREEN",
+  "format": "what-if",
+  "subject": "sahara",
+  "emphasis": [
+    "green",
+    "dust",
+    "phosphorus"
+  ],
+  "description": "Should we want the Sahara green again? 👇\n\nThe Sahara was grassland with giant lakes about 6,000 years ago. Today dust from one of those dry lakebeds, the Bodélé Depression in Chad, fertilizes the Amazon rainforest, and NASA's CALIPSO satellite measured how much.\n\nSources: NASA Goddard (Yu et al., Geophysical Research Letters, 2015); Armitage et al., PNAS (2015) via IFLScience; NASA Earth Observatory",
+  "tags": [
+    "what if the sahara turned green",
+    "green sahara",
+    "sahara dust amazon",
+    "saharan dust fertilizes amazon",
+    "lake mega chad",
+    "bodele depression",
+    "sahara was green",
+    "african humid period",
+    "amazon rainforest phosphorus",
+    "nasa calipso dust",
+    "what if",
+    "earth science facts"
+  ],
+  "hashtags": [
+    "#sahara",
+    "#amazon",
+    "#earth"
+  ],
+  "publish_at": "2026-11-30T16:00:00Z",
+  "scenes": [
+    {
+      "text": "A green Sahara would cut off the Amazon's fertilizer.",
+      "nasa": "Sahara desert from space",
+      "search": "sahara desert dunes aerial"
+    },
+    {
+      "text": "About 6,000 years ago, Lake Mega-Chad there was nearly as big as the Caspian Sea.",
+      "nasa": "Lake Chad from space",
+      "search": "african lake aerial savanna"
+    },
+    {
+      "text": "Its dry bed, Chad's Bodélé Depression, is now Earth's biggest dust source.",
+      "nasa": "Bodele Depression dust storm",
+      "search": "desert dust storm wind"
+    },
+    {
+      "text": "NASA's CALIPSO satellite found 27.7 million tons of Saharan dust falling on the Amazon each year.",
+      "nasa": "Saharan dust Atlantic CALIPSO",
+      "search": "dust haze over ocean"
+    },
+    {
+      "text": "It carries 22,000 tons of phosphorus, about what the rainforest loses to rain.",
+      "nasa": "Amazon rainforest from space",
+      "search": "amazon rainforest river aerial"
+    },
+    {
+      "text": "When the Sahara was last green, that phosphorus came from somewhere else. Nobody knows where.",
+      "nasa": "Amazon river from ISS",
+      "search": "rainforest canopy mist"
+    }
+  ]
+}
