@@ -1,0 +1,56 @@
+{
+  "title": "Bir gecede 42 ton çay denize döküldü ☕",
+  "format": "karanlik-tarih",
+  "subject": "tea",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Boston Tea Party"
+  },
+  "description": "Sence 42 ton çay dökmek bir ülkeyi değiştirir mi? 👇\n\n16 Aralık 1773'te Boston limanında yüzlerini isle karartmış yaklaşık 150 adam, Dartmouth, Eleanor ve Beaver gemilerindeki 342 sandık çayı 3 saatte denize döktü. Boston Çay Partisi olarak bilinen olayın ardından İngiltere limanı kapattı.\n\nKaynak: U.S. National Park Service, \"Boston Tea Party in Real Time\"; Boston Tea Party Ships & Museum; Britannica (Boston Tea Party); History.com",
+  "tags": [
+    "boston çay partisi",
+    "boston tea party",
+    "1773 boston",
+    "çay denize döküldü",
+    "amerikan bağımsızlık savaşı",
+    "amerika tarihi",
+    "çay tarihi",
+    "tarihin tuhaf olayları",
+    "karanlık tarih",
+    "ingiltere amerika",
+    "boston limanı",
+    "tarihte bugün 16 aralık"
+  ],
+  "hashtags": [
+    "#çay",
+    "#boston",
+    "#tarih"
+  ],
+  "scenes": [
+    {
+      "text": "42 ton çay tek gecede denize döküldü.",
+      "image": "Boston Tea Party"
+    },
+    {
+      "text": "16 Aralık 1773'te Boston limanında binlerce kişi, yüzlerini isle karartmış yaklaşık 150 adamın 3 İngiliz gemisine çıkışını izledi.",
+      "search": "old sailing ship harbor night"
+    },
+    {
+      "text": "Dartmouth, Eleanor ve Beaver gemilerindeki 342 sandık kırılıp suya atıldı ve iş 3 saat sürdü.",
+      "image": "Tea Party"
+    },
+    {
+      "text": "Su çekilmişti, limanda 60 ila 90 santim su vardı; yığınlar küpeşteyi aşınca çocuklar tırmanıp çayı suya itti.",
+      "search": "loose tea leaves water"
+    },
+    {
+      "text": "Adamlar yalnızca çaya dokundu, o gece kazara kırılan tek şey bir asma kilitti.",
+      "search": "old padlock wooden ship"
+    },
+    {
+      "text": "Londra, çayın parası ödenene kadar Boston limanını kapattı ve bu ceza, Amerikan Bağımsızlık Savaşı'na giden yolu açtı.",
+      "image": "Boston"
+    }
+  ],
+  "publish_at": "2026-12-01T18:00:00Z"
+}
