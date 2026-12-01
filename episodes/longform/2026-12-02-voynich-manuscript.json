@@ -1,0 +1,332 @@
+{
+  "title": "The Voynich Manuscript: The Book Nobody Can Read",
+  "case_no": 13,
+  "case_title": "The Voynich Manuscript",
+  "case_meta": "Central Europe · Early 15th Century",
+  "status": "UNSOLVED",
+  "subject": "voynich",
+  "description": "Cipher, lost language or 600-year-old hoax? What do you think the Voynich manuscript is? 👇\n\nIn 1912, a book dealer bought a vellum book that nobody has been able to read, written in an alphabet found nowhere else and filled with unknown plants, star wheels and bathing figures. This case file follows its owners from Rudolf II's Prague to Yale, the codebreakers who failed to crack it, the 2009 radiocarbon dating, and the October 2026 study suggesting its pages were bound out of order.\n\nSources: Beinecke Rare Book and Manuscript Library, Yale University (MS 408 catalogue record); University of Arizona / EurekAlert (radiocarbon dating, 2011); Encyclopaedia Britannica; Linda Hall Library; Layfield & Davis, Digital Medievalist (2026), via Live Science and Gizmodo; Greshko, Cryptologia, via The Art Newspaper; Wikipedia, \"Voynich manuscript\" and its references.",
+  "tags": [
+    "voynich manuscript",
+    "voynich manuscript explained",
+    "voynich manuscript mystery",
+    "the book nobody can read",
+    "beinecke ms 408",
+    "voynich manuscript decoded",
+    "undeciphered manuscript",
+    "medieval mystery",
+    "rudolf ii",
+    "william friedman voynich",
+    "naibbe cipher",
+    "voynich pages out of order",
+    "unsolved mysteries",
+    "mystery documentary"
+  ],
+  "hashtags": [
+    "#voynich",
+    "#unsolved",
+    "#history"
+  ],
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Voynich manuscript"
+  },
+  "thumbnail": {
+    "text": "600 YEARS. ZERO READERS.",
+    "highlight": "ZERO",
+    "image": "Voynich"
+  },
+  "publish_at": "2026-12-02T20:00:00Z",
+  "chapters": [
+    {
+      "title": "Not One Word",
+      "scenes": [
+        {
+          "text": "In 1912, a London book dealer named Wilfrid Voynich bought a batch of old manuscripts from a Jesuit college near Rome. One of them was a vellum book a little larger than a paperback.",
+          "image": "Voynich",
+          "search": "old leather books library shelf",
+          "card": "Frascati, near Rome · 1912"
+        },
+        {
+          "text": "Every page was covered in neat, flowing handwriting. The letters looked practised and confident, as if the writer had used them for years. Voynich could not read a single word.",
+          "image": "manuscript",
+          "search": "old handwritten manuscript close up"
+        },
+        {
+          "text": "Nobody else could either. Not the professors he showed it to, not the codebreakers who had cracked wartime ciphers, and not the computers that came after them.",
+          "search": "vintage cipher machine"
+        },
+        {
+          "text": "Around the writing were drawings of plants no botanist has identified with confidence, wheels of stars, and small figures bathing in green pools joined by pipes.",
+          "image": "bath",
+          "search": "medieval herbal drawing parchment"
+        },
+        {
+          "text": "This is the Voynich manuscript, a book made roughly six hundred years ago, written in an alphabet that appears nowhere else, and read by nobody since.",
+          "search": "old book pages turning candlelight"
+        }
+      ]
+    },
+    {
+      "title": "A Book Without a Name",
+      "scenes": [
+        {
+          "text": "Today the book belongs to Yale University. It is kept at the Beinecke Rare Book and Manuscript Library and catalogued simply as MS 408.",
+          "image": "Beinecke",
+          "image_page": "Beinecke Rare Book & Manuscript Library",
+          "search": "university library marble interior",
+          "card": "New Haven, Connecticut · Beinecke MS 408"
+        },
+        {
+          "text": "It is about 23 centimetres tall. Around 240 vellum pages survive, some folding out into large sheets. Old page numbers show at least 28 are missing.",
+          "image": "folio",
+          "search": "parchment pages close up"
+        },
+        {
+          "text": "Scholars divide it by its pictures. The largest part is a herbal, with more than a hundred plant drawings, each beside a block of text.",
+          "image": "herbal",
+          "search": "botanical drawing old book"
+        },
+        {
+          "text": "A wild pansy and a maidenhair fern have been suggested for a few of them. Most of the plants have never been matched to anything with confidence.",
+          "search": "wild fern forest floor"
+        },
+        {
+          "text": "Then come circular diagrams with signs of the zodiac, each ringed by small female figures, and a section of bathing women in connected pools.",
+          "image": "zodiac",
+          "search": "night sky stars timelapse"
+        },
+        {
+          "text": "A huge foldout shows nine circles linked by causeways. After it come drawings of roots and leaves beside shapes that look like apothecary jars.",
+          "image": "rosettes",
+          "search": "apothecary jars old pharmacy"
+        },
+        {
+          "text": "The final section is almost all text, short paragraphs each marked with a small star in the margin. Researchers call them recipes, though nobody knows what for.",
+          "image": "recipe",
+          "search": "old manuscript text page"
+        },
+        {
+          "text": "Since arriving at Yale in 1969, the original has left the building only once, for an exhibition in Washington. There is no title anywhere inside it, and no author.",
+          "search": "museum display case dim light"
+        },
+        {
+          "text": "The only clues to where it came from were left by the people who owned it, and the earliest of them lived in Prague.",
+          "search": "old letters stack desk"
+        }
+      ]
+    },
+    {
+      "title": "The Emperor's Ducats",
+      "scenes": [
+        {
+          "text": "Tucked inside the book when Voynich bought it was a letter in Latin, written in Prague and dated 1665 or 1666.",
+          "image": "Marci",
+          "search": "old latin letter quill",
+          "card": "Prague · 1665"
+        },
+        {
+          "text": "Its author was Johannes Marcus Marci, rector of the university in Prague. He was sending the book to Athanasius Kircher, a Jesuit scholar in Rome who believed he could read Egyptian hieroglyphs.",
+          "image": "Kircher",
+          "image_page": "Athanasius Kircher",
+          "search": "baroque library rome"
+        },
+        {
+          "text": "Marci passed on a story he had heard. The book, he wrote, had once been bought by the Holy Roman Emperor Rudolf II for 600 ducats.",
+          "image": "Rudolf",
+          "image_page": "Rudolf II, Holy Roman Emperor",
+          "search": "gold coins old table"
+        },
+        {
+          "text": "Rudolf filled his court in Prague with alchemists, astrologers and curiosities, so the story fits. No record of that purchase has ever been confirmed.",
+          "search": "prague castle old town"
+        },
+        {
+          "text": "There is one physical clue. On the first page is a faded name, now visible mainly under ultraviolet light: Jacobus Horcicky de Tepenec, who ran Rudolf's botanical gardens.",
+          "image": "1r",
+          "search": "ultraviolet light dark room"
+        },
+        {
+          "text": "Before Marci, the book belonged to a Prague alchemist named Georg Baresch. In 1639, Baresch wrote to Kircher asking for help with it. That letter is the earliest confirmed mention of the manuscript.",
+          "search": "alchemist laboratory candle"
+        },
+        {
+          "text": "Baresch could not read it. As far as anyone knows, Kircher could not either, and the book sat in Jesuit libraries for almost 250 years.",
+          "search": "dusty old library shelves"
+        },
+        {
+          "text": "When Voynich finally carried it out of Italy, he already had a suspect in mind for the author, and he would argue for that name until his death in 1930.",
+          "image": "Voynich",
+          "image_page": "Wilfrid Voynich",
+          "search": "old portrait photograph"
+        }
+      ]
+    },
+    {
+      "title": "The Codebreakers",
+      "scenes": [
+        {
+          "text": "Voynich believed the writer was Roger Bacon, a thirteenth-century English friar, a name first raised in Marci's letter. In 1921, a professor in Philadelphia announced he had proved it.",
+          "search": "old university lecture hall",
+          "card": "Philadelphia · 1921"
+        },
+        {
+          "text": "William Romaine Newbold claimed that tiny marks inside each letter formed a hidden Greek shorthand. Under magnification, he said, they revealed Bacon's notes, including a drawing of a spiral galaxy.",
+          "search": "magnifying glass old paper"
+        },
+        {
+          "text": "In 1931, the medievalist John Matthews Manly took the claim apart. The tiny marks, he showed, were nothing more than cracks in the old ink.",
+          "search": "cracked old ink paper macro"
+        },
+        {
+          "text": "Then the professionals took over. In the early 1950s, William Friedman, the cryptologist whose team had broken Japan's Purple cipher, gathered an informal study group around the manuscript.",
+          "image": "Friedman",
+          "image_page": "William F. Friedman",
+          "search": "1950s office typewriter",
+          "card": "Washington, D.C. · 1950s"
+        },
+        {
+          "text": "They tried the methods that had beaten wartime codes. None of them produced a single readable sentence from the manuscript.",
+          "search": "punch cards vintage computer"
+        },
+        {
+          "text": "Friedman came to suspect the text was not a cipher at all, but an artificial language, built from scratch by someone with a system of their own.",
+          "search": "old notebook handwriting pen"
+        },
+        {
+          "text": "His wife, Elizebeth Friedman, a codebreaker as respected as he was, warned in 1962 that statistical attacks on the text were doomed to utter frustration.",
+          "search": "vintage woman typewriter office"
+        },
+        {
+          "text": "By the late twentieth century, the book had beaten America's best codebreakers, and nobody could even say for certain how old it was.",
+          "search": "old documents desk lamp"
+        }
+      ]
+    },
+    {
+      "title": "Six Centuries Old",
+      "scenes": [
+        {
+          "text": "In 2009, a team at the University of Arizona set the text aside and asked a simpler question. When was the vellum made?",
+          "search": "science laboratory equipment",
+          "card": "Tucson, Arizona · 2009"
+        },
+        {
+          "text": "Physicist Greg Hodgins cut four samples from four different pages, each about one by six millimetres, and sent them for radiocarbon dating.",
+          "search": "scalpel laboratory sample"
+        },
+        {
+          "text": "The results placed the calfskin in the early fifteenth century, roughly between 1404 and 1438. That ruled out Roger Bacon, who had died more than a century earlier.",
+          "image": "Voynich",
+          "search": "old parchment texture"
+        },
+        {
+          "text": "The inks and paints were tested too. Their ingredients matched a medieval palette, and Hodgins said there was nothing suspicious there.",
+          "search": "old paint pigments jars"
+        },
+        {
+          "text": "The text is harder. Its roughly 38,000 words behave in some ways like real language, with common and rare words appearing at familiar rates.",
+          "image": "text",
+          "search": "handwritten text macro"
+        },
+        {
+          "text": "In other ways it does not. Almost no word is shorter than two letters or longer than ten, and the same word can appear up to five times in a row.",
+          "search": "repeating pattern old wallpaper"
+        },
+        {
+          "text": "Words that differ by a single letter sit side by side again and again. Statisticians also find each letter unusually easy to predict from the one before it.",
+          "search": "chalkboard equations close up"
+        },
+        {
+          "text": "In 2020, the paleographer Lisa Fagin Davis studied the letterforms closely and concluded that five different scribes had worked on the book.",
+          "search": "calligraphy pen ink writing"
+        },
+        {
+          "text": "Five writers, fluent in a script found nowhere else, and still not one reader. That left three serious possibilities for what they had been writing.",
+          "search": "three old keys table"
+        }
+      ]
+    },
+    {
+      "title": "Code, Language or Hoax",
+      "scenes": [
+        {
+          "text": "The first is a cipher, ordinary language disguised by a system. A simple letter swap cannot explain the repeated words, so any cipher would need to be more complex.",
+          "search": "old cipher wheel brass"
+        },
+        {
+          "text": "In 2025, the science journalist Michael Greshko published a method he called the Naibbe cipher, named after a card game known in Italy in the 1370s.",
+          "search": "medieval playing cards"
+        },
+        {
+          "text": "It uses playing cards to choose between six substitution tables. Applied to the opening of Caesar's account of the Gallic Wars, it produced text with many of the manuscript's odd patterns.",
+          "search": "shuffling old playing cards"
+        },
+        {
+          "text": "Greshko said plainly that this cannot be exactly how the book was made. It shows only that a cipher of that era could produce something similar.",
+          "search": "old book open candle"
+        },
+        {
+          "text": "The second possibility is a real language in an invented script. Latin, Hebrew, Old Turkic, Nahuatl and a lost Germanic dialect have all been proposed. None has won over specialists.",
+          "search": "world map antique"
+        },
+        {
+          "text": "In 2019, a paper claiming a forgotten proto-Romance language made headlines worldwide. The University of Bristol soon withdrew its announcement of the work.",
+          "search": "newspaper printing press",
+          "card": "Bristol, England · May 2019"
+        },
+        {
+          "text": "The third possibility is a hoax: meaningless text dressed up as a secret book, perhaps to sell to a wealthy collector like Rudolf.",
+          "search": "renaissance merchant coins"
+        },
+        {
+          "text": "In the early 2000s, the computer scientist Gordon Rugg showed that a card with cut-out windows, slid across a table of word parts, could generate similar text quickly.",
+          "image": "grille",
+          "image_page": "Cardan grille",
+          "search": "paper stencil cut out"
+        },
+        {
+          "text": "Critics answer that the text has structure a random method struggles to copy. The herbal and bathing pages use different vocabularies, as real topics would. Even their order was about to be questioned.",
+          "image": "bath",
+          "search": "old herbal book pages"
+        }
+      ]
+    },
+    {
+      "title": "Out of Order",
+      "scenes": [
+        {
+          "text": "In October 2026, Lisa Fagin Davis of the Medieval Academy of America and Colin Layfield of the University of Malta published a different idea in the journal Digital Medievalist.",
+          "search": "old book binding repair",
+          "card": "University of Malta · October 2026"
+        },
+        {
+          "text": "They argued that the book was never meant to be bound this way. Its maker, they said, worked on single folded sheets, and a later binder stacked them in the wrong order.",
+          "search": "loose manuscript sheets table"
+        },
+        {
+          "text": "To test it, they compared the vocabulary of each page with the others, and ran the same tests on known medieval books. Many neighbouring pages turned out to have little in common.",
+          "search": "computer data screen dark"
+        },
+        {
+          "text": "Davis said that any research relying on the current page order needs to be revisited. Layfield was just as direct about the limits. Even in order, he said, we can't read them.",
+          "image": "folio",
+          "search": "old manuscript pages close up"
+        },
+        {
+          "text": "What is known for certain is short. The vellum is from the early fifteenth century, the inks fit that age, and the book passed through Prague and Rome before reaching Voynich.",
+          "search": "old map of europe"
+        },
+        {
+          "text": "Whether it hides a language, a code or nothing at all has never been shown. Yale has put the whole manuscript online, free for anyone who wants to try.",
+          "search": "laptop screen night desk"
+        },
+        {
+          "text": "More than a century after Wilfrid Voynich opened it, the book looks exactly as it did to him: page after page of careful writing, and not one word anyone can read.",
+          "image": "Voynich",
+          "search": "old book closing dark"
+        }
+      ]
+    }
+  ]
+}
