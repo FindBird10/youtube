@@ -1,0 +1,67 @@
+{
+  "title": "That doorknob zap is 25,000 volts ⚡",
+  "hook": "25,000 VOLTS IN YOUR FINGER",
+  "format": "body",
+  "subject": "electricity",
+  "emphasis": [
+    "25,000",
+    "plasma",
+    "lightning"
+  ],
+  "description": "Who keeps getting zapped every winter? 👇\n\nWhy do you get shocked by doorknobs, cars and other people in winter? Your body can carry 20,000 to 25,000 volts after a walk across a carpet, and dry winter air lets it build.\n\nSources: Live Science, The Shocking Truth Behind Static Electricity (Todd Hubing, University of Missouri-Rolla); University of Alaska Fairbanks Geophysical Institute, Alaska Science Forum; AccuWeather (John Burkhauser); FOX Weather",
+  "tags": [
+    "why do i get shocked in winter",
+    "static shock",
+    "static electricity",
+    "doorknob shock",
+    "why do i keep getting shocked",
+    "static shock volts",
+    "how many volts is a static shock",
+    "static electricity winter",
+    "dry air static",
+    "how to stop static shocks",
+    "human body",
+    "body facts"
+  ],
+  "hashtags": [
+    "#staticelectricity",
+    "#humanbody",
+    "#science"
+  ],
+  "publish_at": "2026-12-01T20:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Static electricity"
+  },
+  "scenes": [
+    {
+      "text": "Your body can carry 25,000 volts into a doorknob.",
+      "image": "spark discharge",
+      "search": "electric spark close up"
+    },
+    {
+      "text": "Missouri engineer Todd Hubing puts one walk across wool carpet at 20,000 to 25,000 volts.",
+      "search": "feet walking carpet"
+    },
+    {
+      "text": "Winter air holds little water, and heaters dry it further, so the charge can't leak away.",
+      "nasa": "snow storm from space",
+      "search": "snowy window winter home"
+    },
+    {
+      "text": "Near metal, the air breaks down into plasma, and the pop is that air expanding.",
+      "image": "static electricity",
+      "search": "blue electric arc"
+    },
+    {
+      "text": "Almost no current flows, so it stings without harm. Lightning is the same discharge, sky-sized.",
+      "nasa": "lightning from ISS",
+      "search": "lightning storm night"
+    },
+    {
+      "text": "Keep indoor humidity at 40 to 50 percent, and most zaps stop.",
+      "image": "balloon",
+      "search": "humidifier steam room"
+    }
+  ]
+}
