@@ -1,0 +1,75 @@
+{
+  "title": "GTA 6 update 1.003 fixes the stuck weather bug 🌦️",
+  "hook": "GTA 6 WEATHER FIXED",
+  "subject": "gta6",
+  "wiki": {
+    "site": "gta.fandom.com",
+    "page": "Grand Theft Auto VI",
+    "avoid": [
+      "fallguys",
+      "fall guys",
+      "logo",
+      "icon",
+      "twitter",
+      "x.png",
+      "announcement",
+      "gtav-",
+      "gtaiv",
+      "gta5",
+      "gtao",
+      "online",
+      "merch",
+      "collector"
+    ]
+  },
+  "description": "Did the weather bug hit your game? 👇\n\nRockstar released GTA 6 title update 1.003 on November 30, 2026 for PS5 and Xbox Series X|S. The patch notes cover weather that got stuck or changed too fast, progress blockers across all chapters, crashes, BuckMe interest payments and the Xbox framerate after resuming.\n\nSources: Rockstar Games Support patch notes (Nov 30, 2026), Push Square (Nov 30, 2026), Forbes (Nov 30, 2026)\nGame images © Rockstar Games.",
+  "tags": [
+    "gta 6",
+    "gta vi",
+    "gta 6 update",
+    "gta 6 patch notes",
+    "gta 6 update 1.003",
+    "gta 6 weather bug",
+    "gta 6 weather fix",
+    "gta 6 news",
+    "gta 6 bugs",
+    "grand theft auto 6",
+    "rockstar games",
+    "gta 6 ps5",
+    "gta 6 xbox"
+  ],
+  "hashtags": [
+    "#gta6",
+    "#rockstargames",
+    "#gtavi"
+  ],
+  "publish_at": "2026-12-01T18:00:00Z",
+  "scenes": [
+    {
+      "text": "GTA 6's stuck weather finally has a fix.",
+      "image": "Artwork GTAVI"
+    },
+    {
+      "text": "Rockstar pushed update 1.003 on November 30 for PS5 and Xbox Series X|S.",
+      "search": "game console controller dark room"
+    },
+    {
+      "text": "The notes cover weather that froze in place or changed way too fast, plus a Chapter 2 bug where the time of day never moved.",
+      "image": "Vice City GTAVI",
+      "image_page": "Vice City (HD Universe)"
+    },
+    {
+      "text": "Forbes counts this as at least Rockstar's second try at the weather.",
+      "search": "storm clouds over palm trees"
+    },
+    {
+      "text": "Progress blockers are gone across every chapter, including the Catering Truck and Missing Tourists missions.",
+      "image": "Leonida GTAVI",
+      "image_page": "State of Leonida"
+    },
+    {
+      "text": "BuckMe balances earn interest again. On PS5, the download is 1.178GB.",
+      "search": "gamer playing video game night"
+    }
+  ]
+}
