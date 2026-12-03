@@ -1,0 +1,72 @@
+{
+  "title": "The H-bomb that came out 3 times too big ☢️",
+  "hook": "3 TIMES TOO BIG",
+  "format": "dark-history",
+  "subject": "explosion",
+  "emphasis": [
+    "15",
+    "snow",
+    "Godzilla"
+  ],
+  "description": "Would you have trusted the danger zone? 👇\n\nOn March 1, 1954, the US Castle Bravo hydrogen bomb test at Bikini Atoll yielded 15 megatons instead of the expected 5. Radioactive ash fell like snow on the Japanese tuna boat Lucky Dragon No. 5 and on Rongelap, and the fear it caused helped inspire Godzilla.\n\nSources: Wikipedia, Castle Bravo and Daigo Fukuryū Maru; Science History Institute, Distillations, Atomic Tuna (2026); Atomic Heritage Foundation, Castle Bravo",
+  "tags": [
+    "castle bravo",
+    "castle bravo 1954",
+    "lucky dragon",
+    "daigo fukuryu maru",
+    "bikini atoll",
+    "hydrogen bomb test",
+    "largest us nuclear test",
+    "nuclear fallout",
+    "rongelap",
+    "godzilla origin",
+    "cold war history",
+    "dark history",
+    "strange history"
+  ],
+  "hashtags": [
+    "#history",
+    "#coldwar",
+    "#nuclear"
+  ],
+  "publish_at": "2026-12-04T00:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Castle Bravo"
+  },
+  "scenes": [
+    {
+      "text": "The bomb was supposed to be 5 megatons. It hit 15.",
+      "image": "Castle Bravo Blast",
+      "search": "nuclear mushroom cloud"
+    },
+    {
+      "text": "Castle Bravo, Bikini Atoll, March 1, 1954. One form of lithium in the fuel reacted far more than expected.",
+      "image": "Shrimp device",
+      "search": "pacific atoll aerial"
+    },
+    {
+      "text": "In under 10 minutes, the cloud stood 40 kilometers high.",
+      "image": "Bravo mushroom cloud",
+      "search": "mushroom cloud sky"
+    },
+    {
+      "text": "130 kilometers away, white flakes fell on a Japanese tuna boat, the Lucky Dragon No. 5.",
+      "image": "Daigo Fukuryu Maru",
+      "image_page": "Daigo Fukuryū Maru",
+      "search": "old fishing boat sea"
+    },
+    {
+      "text": "Fisherman Oishi Matashichi said it looked like powdered snow. The crew scooped it up bare-handed.",
+      "image": "Daigo Fukuryu Maru Tokyo",
+      "image_page": "Daigo Fukuryū Maru",
+      "search": "white ash falling"
+    },
+    {
+      "text": "Japan called it the ashes of death, and the fear helped inspire Godzilla.",
+      "image": "Bikini Atoll",
+      "image_page": "Bikini Atoll",
+      "search": "tokyo 1950s street"
+    }
+  ]
+}
