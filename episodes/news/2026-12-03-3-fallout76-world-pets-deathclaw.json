@@ -1,0 +1,62 @@
+{
+  "title": "Fallout 76 now lets a pet Deathclaw follow you 🐾",
+  "hook": "PET DEATHCLAWS",
+  "subject": "fallout76",
+  "trailer": {
+    "steam_appid": 1151340
+  },
+  "wiki": {
+    "site": "fallout.fandom.com",
+    "page": "Fallout 76"
+  },
+  "description": "Which pet are you taking into Appalachia? 👇\n\nFallout 76's free World Pets update (version 1.7.28.12) went live on December 1, 2026. C.A.M.P. pets can now follow you across Appalachia, take commands and level up to 200, and Season 27 has begun.\n\nSources: Bethesda Fallout 76 World Pets release notes (Dec 1, 2026), Playnews (Nov 1, 2026)\nGame footage/images © their respective owners.",
+  "tags": [
+    "fallout 76",
+    "fallout 76 world pets",
+    "fallout 76 pets",
+    "fallout 76 deathclaw pet",
+    "fallout 76 update",
+    "fallout 76 news",
+    "fallout 76 season 27",
+    "fallout 76 skyline valley",
+    "fallout 76 camp pets",
+    "fallout 76 german shepherd",
+    "bethesda",
+    "fallout",
+    "gaming news"
+  ],
+  "hashtags": [
+    "#fallout76",
+    "#fallout",
+    "#bethesda"
+  ],
+  "publish_at": "2026-12-03T23:00:00Z",
+  "scenes": [
+    {
+      "text": "A Deathclaw can now follow you through Fallout 76.",
+      "image": "FO76 Deathclaw",
+      "image_page": "Deathclaw (Fallout 76)"
+    },
+    {
+      "text": "Bethesda's World Pets update went live on December 1, so C.A.M.P. pets finally leave the base.",
+      "trailer": true
+    },
+    {
+      "text": "Dogs, cats, radhogs and Deathclaws all take four commands: stay, neutral, attack and protect.",
+      "image": "Deathclaw",
+      "image_page": "Deathclaw (Fallout 76)"
+    },
+    {
+      "text": "Each species levels up on its own, all the way to level 200.",
+      "trailer": true
+    },
+    {
+      "text": "No pet yet? A free Black German Shepherd is waiting in the Atomic Shop.",
+      "search": "black german shepherd dog"
+    },
+    {
+      "text": "The patch also opens Season 27 and makes Skyline Valley's Trading Post a bounty hub.",
+      "trailer": true
+    }
+  ]
+}
