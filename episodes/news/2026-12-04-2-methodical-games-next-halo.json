@@ -1,0 +1,72 @@
+{
+  "title": "The next Halo game has a new studio: Methodical 🎮",
+  "hook": "NEW HALO STUDIO",
+  "subject": "halo",
+  "wiki": {
+    "site": "halo.fandom.com",
+    "page": "John-117",
+    "avoid": [
+      "tv show",
+      "tv series",
+      "paramount",
+      "concept",
+      "comic",
+      "fortnite",
+      "lego",
+      "halo wars",
+      "novel",
+      "cover"
+    ]
+  },
+  "trailer": {
+    "steam_appid": 1240440
+  },
+  "description": "What do you want from the next Halo? 👇\n\nActivision announced on December 3, 2026 that Raleigh-based Methodical Games, led by studio head Frank Gigliotti, will develop the next Halo game as a dedicated Activision studio. No platforms or release window yet.\n\nSources: Activision official blog (Dec 3, 2026), PC Gamer (Dec 3, 2026), Game Informer (Dec 3, 2026)\nGame footage/images © their respective owners.",
+  "tags": [
+    "halo",
+    "next halo game",
+    "new halo game",
+    "halo news",
+    "methodical games",
+    "activision halo",
+    "halo 7",
+    "frank gigliotti",
+    "halo studios",
+    "master chief",
+    "xbox",
+    "halo activision studio",
+    "gaming news"
+  ],
+  "hashtags": [
+    "#halo",
+    "#activision",
+    "#xbox"
+  ],
+  "publish_at": "2026-12-04T18:00:00Z",
+  "scenes": [
+    {
+      "text": "The next Halo game now has a new studio.",
+      "image": "Master Chief"
+    },
+    {
+      "text": "Activision announced on December 3 that Methodical Games, from Raleigh, North Carolina, will lead it.",
+      "trailer": true
+    },
+    {
+      "text": "Studio head Frank Gigliotti worked on Call of Duty 4, Titanfall and Fortnite.",
+      "search": "game developer office monitors night"
+    },
+    {
+      "text": "His team includes veterans of Halo, Gears of War, Destiny and Apex Legends.",
+      "trailer": true
+    },
+    {
+      "text": "It comes about two months after Microsoft moved Halo from Halo Studios to Activision.",
+      "image": "Spartan-II"
+    },
+    {
+      "text": "Gigliotti says, \"We want to make a game worthy of the Halo legacy.\" No platforms or date yet.",
+      "trailer": true
+    }
+  ]
+}
