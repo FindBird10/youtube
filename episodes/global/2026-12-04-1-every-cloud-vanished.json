@@ -1,0 +1,63 @@
+{
+  "title": "What if every cloud on Earth vanished? ☁️",
+  "hook": "WHAT IF CLOUDS VANISHED?",
+  "format": "what-if",
+  "subject": "clouds",
+  "emphasis": [
+    "rain",
+    "8 degrees",
+    "cooler"
+  ],
+  "description": "Would you miss the gray days? 👇\n\nWhat would happen if all clouds disappeared? No rain, colder nights, hotter days, and a 2019 Caltech study found that losing just the low ocean clouds could warm Earth by about 8°C.\n\nSources: NASA Earth Observatory, Clouds and Radiation; NASA SVS, CERES Cloud Radiative Effect (2025); Caltech News, High CO2 Levels Can Destabilize Marine Layer Clouds (2019); Schneider, Kaul & Pressel, Nature Geoscience (2019); Carbon Brief (2019)",
+  "tags": [
+    "what if all clouds disappeared",
+    "what if clouds vanished",
+    "earth without clouds",
+    "world without clouds",
+    "no clouds no rain",
+    "what if",
+    "clouds and climate",
+    "stratocumulus clouds",
+    "cloud tipping point",
+    "earth albedo",
+    "space facts",
+    "science"
+  ],
+  "hashtags": [
+    "#whatif",
+    "#clouds",
+    "#earth"
+  ],
+  "publish_at": "2026-12-04T16:00:00Z",
+  "scenes": [
+    {
+      "text": "If every cloud vanished, you'd never feel rain again.",
+      "nasa": "clouds from ISS",
+      "search": "clouds from space earth"
+    },
+    {
+      "text": "That first night, heat pours straight out to space, and towns cool off like deserts.",
+      "nasa": "earth at night from ISS",
+      "search": "clear night sky stars"
+    },
+    {
+      "text": "Then the days burn. Clouds do much of the work of bouncing sunlight back to space.",
+      "nasa": "sunrise over earth from space",
+      "search": "sun glare blue sky"
+    },
+    {
+      "text": "In 2019, Caltech's Tapio Schneider modeled losing just the low clouds over the oceans. That alone added about 8 degrees Celsius.",
+      "nasa": "stratocumulus clouds ocean",
+      "search": "low clouds over ocean"
+    },
+    {
+      "text": "With no rain, rivers and lakes drain and never refill.",
+      "nasa": "drought from space",
+      "search": "dry cracked riverbed"
+    },
+    {
+      "text": "Every gray day you complain about keeps Earth cooler.",
+      "search": "overcast sky city"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "title": "The quake that sank boats 3,000 miles away 🌊",
+  "hook": "4.5 MINUTES OF SHAKING",
+  "format": "dark-history",
+  "subject": "earthquake",
+  "emphasis": [
+    "4 and a half",
+    "38 feet",
+    "bell"
+  ],
+  "description": "Could you stay standing for 4 and a half minutes? 👇\n\nOn Good Friday, March 27, 1964, a magnitude 9.2 earthquake hit Alaska, the largest in US history. The coast rose up to 38 feet, the Turnagain Heights landslide destroyed about 75 homes in Anchorage, water sloshed as far away as Louisiana and Texas, and 131 people died, most of them in tsunamis.\n\nSources: USGS Alaska Science Center, 1964 Great Alaska Earthquake and Tsunami; USGS Earthquake Hazards, Largest earthquake in Alaska; USGS Fact Sheet 2014-3018; USGS Professional Paper 544-E, Seismic seiches (McGarr & Vorhis, 1968); NOAA NCEI, The Great Alaska Earthquake",
+  "tags": [
+    "1964 alaska earthquake",
+    "great alaska earthquake",
+    "good friday earthquake",
+    "largest earthquake in us history",
+    "magnitude 9.2 earthquake",
+    "anchorage earthquake 1964",
+    "turnagain heights landslide",
+    "alaska tsunami 1964",
+    "seiche",
+    "earth rang like a bell",
+    "dark history",
+    "strange history",
+    "earthquake documentary"
+  ],
+  "hashtags": [
+    "#history",
+    "#earthquake",
+    "#alaska"
+  ],
+  "publish_at": "2026-12-05T00:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "1964 Alaska earthquake"
+  },
+  "scenes": [
+    {
+      "text": "Alaska's ground shook for 4 and a half minutes.",
+      "image": "Fourth Avenue Anchorage",
+      "search": "earthquake damaged street"
+    },
+    {
+      "text": "Good Friday, March 27, 1964. Magnitude 9.2, still the largest earthquake in US history.",
+      "image": "Anchorage earthquake 1964",
+      "search": "anchorage alaska city"
+    },
+    {
+      "text": "Parts of the coast rose 38 feet. Others sank 8, and Portage began flooding at high tide.",
+      "image": "Portage",
+      "search": "flooded coastal town"
+    },
+    {
+      "text": "In Anchorage, the Turnagain Heights bluff slid and wrecked about 75 homes.",
+      "image": "Turnagain Heights",
+      "search": "landslide destroyed houses"
+    },
+    {
+      "text": "Over 3,000 miles away, water in Louisiana sloshed so hard fishing boats sank.",
+      "search": "fishing boats harbor louisiana"
+    },
+    {
+      "text": "The whole planet rang like a bell, and tsunamis killed people as far as California.",
+      "image": "Kodiak tsunami",
+      "search": "tsunami damage coast"
+    }
+  ]
+}
