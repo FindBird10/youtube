@@ -1,0 +1,68 @@
+{
+  "title": "The blast that threw an anchor 4 km ⚓",
+  "hook": "THE ANCHOR THAT FLEW",
+  "format": "dark-history",
+  "subject": "explosion",
+  "emphasis": [
+    "4 kilometers",
+    "Goodbye",
+    "Oppenheimer"
+  ],
+  "description": "Had you ever heard of the Halifax Explosion? 👇\n\nOn December 6, 1917, the French munitions ship Mont-Blanc collided with the Norwegian ship Imo in Halifax Harbour and exploded at 9:04 a.m. It levelled more than 2.5 square kilometers of the Richmond district, shattered windows in Truro 100 km away, killed nearly 2,000 people and injured 9,000. The anchor shank landed nearly 4 km away, where it still lies, and J. Robert Oppenheimer later studied the blast to predict the effects of the atomic bomb.\n\nSources: The Canadian Encyclopedia, Halifax Explosion; CBC News (2023), How the Halifax Explosion relates to Oppenheimer and other Canadian connections to the atomic bomb",
+  "tags": [
+    "halifax explosion",
+    "halifax explosion 1917",
+    "mont-blanc explosion",
+    "biggest explosion before the atomic bomb",
+    "vince coleman",
+    "halifax harbour disaster",
+    "mont-blanc anchor",
+    "boston christmas tree halifax",
+    "oppenheimer halifax explosion",
+    "largest accidental explosion",
+    "dark history",
+    "strange history",
+    "history documentary"
+  ],
+  "hashtags": [
+    "#history",
+    "#halifax",
+    "#explosion"
+  ],
+  "publish_at": "2026-12-06T00:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Halifax Explosion"
+  },
+  "scenes": [
+    {
+      "text": "A ship's anchor flew almost 4 kilometers over Halifax.",
+      "image": "explosion cloud",
+      "search": "explosion smoke cloud harbor"
+    },
+    {
+      "text": "December 6, 1917. The munitions ship Mont-Blanc had collided with the Norwegian Imo and caught fire.",
+      "image": "Mont-Blanc ship",
+      "search": "old cargo ship harbor"
+    },
+    {
+      "text": "Railway dispatcher Vince Coleman tapped out a warning: \"Munitions ship on fire. Making for Pier 6. Goodbye.\"",
+      "image": "Richmond",
+      "search": "old telegraph key"
+    },
+    {
+      "text": "The blast flattened 2.5 square kilometers and shattered windows in Truro, 100 kilometers away.",
+      "image": "devastation",
+      "search": "destroyed buildings ruins"
+    },
+    {
+      "text": "Nearly 2,000 people died. Oppenheimer later studied the blast to predict an atomic bomb's effects.",
+      "image": "aftermath",
+      "search": "ruined city winter"
+    },
+    {
+      "text": "Halifax still sends Boston a Christmas tree every year to say thanks.",
+      "search": "giant christmas tree city"
+    }
+  ]
+}

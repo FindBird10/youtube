@@ -1,0 +1,66 @@
+{
+  "title": "Can you survive a falling elevator by jumping? 🛗",
+  "hook": "CAN JUMPING SAVE YOU?",
+  "format": "body",
+  "subject": "elevator",
+  "emphasis": [
+    "2 or 3 mph",
+    "75 floors",
+    "lived"
+  ],
+  "description": "Would you lie flat or try the jump? 👇\n\nWhat should you do in a free-falling elevator? Jumping at the last second only cuts 2 or 3 mph, and lying flat spreads the impact. On July 28, 1945, after a B-25 bomber hit the Empire State Building, elevator operator Betty Lou Oliver fell 75 floors, about 1,000 feet, and survived. It is still the Guinness record for the longest fall survived in an elevator.\n\nSources: Live Science, How to Survive an Elevator Free Fall (2011); Guinness World Records, How an elevator attendant survived a 1,000-ft fall down the Empire State Building (2023); Guinness World Records, Longest fall survived in a lift; Wikipedia, 1945 Empire State Building B-25 crash",
+  "tags": [
+    "falling elevator",
+    "can you survive a falling elevator",
+    "jumping in a falling elevator",
+    "elevator free fall",
+    "what to do if an elevator falls",
+    "betty lou oliver",
+    "empire state building plane crash",
+    "b-25 empire state building",
+    "longest elevator fall survived",
+    "human body",
+    "body facts",
+    "physics"
+  ],
+  "hashtags": [
+    "#humanbody",
+    "#elevator",
+    "#physics"
+  ],
+  "publish_at": "2026-12-05T20:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "1945 Empire State Building B-25 crash"
+  },
+  "scenes": [
+    {
+      "text": "Jumping in a falling elevator won't save you.",
+      "image": "Empire State Building crash",
+      "search": "elevator shaft cables"
+    },
+    {
+      "text": "Live Science found the best jump cuts only 2 or 3 mph.",
+      "search": "elevator interior doors closing"
+    },
+    {
+      "text": "Lying flat spreads the blow across your whole body.",
+      "search": "looking down elevator shaft"
+    },
+    {
+      "text": "On July 28, 1945, a B-25 bomber flew into the Empire State Building in thick fog.",
+      "image": "B-25",
+      "search": "old bomber plane flying"
+    },
+    {
+      "text": "Rescuers put a burned operator, Betty Lou Oliver, into another car. Its cables snapped, and she fell 75 floors.",
+      "image": "damage",
+      "search": "empire state building fog"
+    },
+    {
+      "text": "Air trapped in the shaft and coiled cable softened the crash. She broke her neck, back and pelvis, and lived.",
+      "image": "Empire State",
+      "search": "steel cable coil"
+    }
+  ]
+}
