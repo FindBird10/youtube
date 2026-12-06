@@ -1,0 +1,278 @@
+{
+  "title": "Amelia Earhart's Last Flight: Where Did the Electra Go Down?",
+  "case_no": 14,
+  "case_title": "The Disappearance of Amelia Earhart",
+  "case_meta": "Howland Island, Central Pacific · July 1937",
+  "status": "UNSOLVED",
+  "subject": "earhart",
+  "description": "Where do you think the Electra came down: near Howland, or on Nikumaroro? 👇\n\nOn the 2nd of July 1937, Amelia Earhart and her navigator Fred Noonan were heading for a tiny island in the middle of the Pacific. Their last messages reached the Coast Guard cutter Itasca, waiting just offshore, and then the radio went quiet. This case file follows the final leg, the radio log, the search, the bones found on a remote atoll in 1940, and the October 2026 expedition that went looking for her plane in a lagoon.\n\nSources: Encyclopaedia Britannica, \"Amelia Earhart\"; National Geographic; HISTORY; Live Science; TIGHAR radio log analysis; R. L. Jantz, Forensic Anthropology (2018); CNN and Newsweek reporting on the 2026 Nikumaroro expedition (October 2026); Wikipedia, \"Amelia Earhart\" and its references.",
+  "tags": [
+    "amelia earhart",
+    "amelia earhart disappearance",
+    "amelia earhart mystery",
+    "what happened to amelia earhart",
+    "fred noonan",
+    "howland island",
+    "nikumaroro",
+    "taraia object",
+    "lockheed electra",
+    "itasca radio log",
+    "amelia earhart explained",
+    "nikumaroro bones",
+    "unsolved mysteries",
+    "aviation mystery documentary"
+  ],
+  "hashtags": [
+    "#ameliaearhart",
+    "#unsolved",
+    "#aviationhistory"
+  ],
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Amelia Earhart"
+  },
+  "thumbnail": {
+    "text": "WE CANNOT SEE YOU",
+    "highlight": "SEE",
+    "image": "Electra"
+  },
+  "chapters": [
+    {
+      "title": "Low on Gas",
+      "scenes": [
+        {
+          "text": "\"We must be on you, but cannot see you. But gas is running low.\" The voice came through a loudspeaker on a Coast Guard cutter at 7:42 in the morning.",
+          "search": "old radio room ship",
+          "card": "USCGC Itasca, off Howland Island · 2 July 1937"
+        },
+        {
+          "text": "The cutter was the Itasca, anchored beside Howland Island, a strip of coral in the central Pacific about a mile and a half long. Its crew had been waiting all night for a plane.",
+          "image_page": "Howland Island",
+          "image": "Howland"
+        },
+        {
+          "text": "The signal was so strong that one radio operator ran out on deck to search the sky. He saw only water, cloud, and the black smoke the ship was pouring out as a marker.",
+          "search": "ship smoke stack ocean sky"
+        },
+        {
+          "text": "The voice belonged to Amelia Earhart, the most famous pilot in the world. One hour later, she spoke for the last time.",
+          "image": "Earhart Electra"
+        },
+        {
+          "text": "She and her navigator, Fred Noonan, were never seen again. Eighty-nine years on, people are still searching the Pacific for the silver plane they were flying.",
+          "search": "endless ocean aerial view"
+        }
+      ]
+    },
+    {
+      "title": "Around the World",
+      "scenes": [
+        {
+          "text": "Amelia Earhart was born on the 24th of July, 1897, in Atchison, Kansas. In May 1932 she flew alone across the Atlantic, from Newfoundland to a pasture in Northern Ireland, in just under fifteen hours.",
+          "image": "Earhart Vega",
+          "card": "Atchison, Kansas · 1897"
+        },
+        {
+          "text": "By 1937 she wanted something bigger: a flight around the world, as close to the equator as possible. The route was about twenty-nine thousand miles long.",
+          "search": "vintage world map globe"
+        },
+        {
+          "text": "Her aircraft was a twin-engine Lockheed Electra 10E, bought with money from Purdue University, where she worked as an adviser. The press called it a flying laboratory.",
+          "image": "Electra"
+        },
+        {
+          "text": "The first attempt ended in March 1937 at Luke Field in Hawaii. During the takeoff run, the Electra swung out of control in a ground loop and was badly damaged.",
+          "search": "vintage airplane runway 1930s"
+        },
+        {
+          "text": "Repaired in California, the plane set off again on the 1st of June from Miami, this time flying east. Only one man went with her.",
+          "search": "propeller plane takeoff vintage"
+        },
+        {
+          "text": "Fred Noonan was a licensed ship's captain and a former Pan American navigator, who had helped chart the airline's China Clipper routes across the Pacific.",
+          "image_page": "Fred Noonan",
+          "image": "Noonan"
+        },
+        {
+          "text": "They crossed South America, Africa, India and Southeast Asia. On the 29th of June they landed at Lae, in New Guinea, with about twenty-two thousand miles behind them.",
+          "image": "Lae",
+          "card": "Lae, New Guinea · 29 June 1937"
+        },
+        {
+          "text": "Seven thousand miles were left. The hardest part was the next leg: more than two thousand five hundred miles of open ocean, to an island most maps barely showed.",
+          "search": "aerial pacific ocean clouds"
+        }
+      ]
+    },
+    {
+      "title": "The Radio Log",
+      "scenes": [
+        {
+          "text": "They took off from Lae on the 2nd of July. Howland had a weather station and a landing strip, built for flights like this one, and the Itasca waited offshore to guide them in by radio.",
+          "image": "Itasca",
+          "card": "Lae Airfield · 2 July 1937"
+        },
+        {
+          "text": "The radio arrangements were fragile. The Electra transmitted on 3105 kilocycles at night and 6210 by day. The Itasca could not take a bearing on either frequency.",
+          "search": "vintage radio dial glowing"
+        },
+        {
+          "text": "At 6:15 that morning, Earhart reported that she was about two hundred miles out and asked the ship to take a bearing on her. Half an hour later she asked again.",
+          "search": "morse code telegraph key"
+        },
+        {
+          "text": "The Itasca heard her both times and answered. She did not seem to hear the Itasca at all, and the ship could not tell where her voice was coming from.",
+          "search": "headphones old radio operator"
+        },
+        {
+          "text": "Then came 7:42, the low fuel, the ship she could not see. She added that she was flying at one thousand feet.",
+          "search": "airplane window ocean below"
+        },
+        {
+          "text": "At 8:00 she said she had received the ship's signals but could not get a minimum, meaning her direction finder could not point her toward the Itasca.",
+          "search": "old compass instrument panel"
+        },
+        {
+          "text": "At 8:43 came the last message logged with confidence: \"We are on the line 157 337. We will repeat this message. We will repeat this on 6210 kilocycles. Wait.\"",
+          "search": "old logbook handwriting"
+        },
+        {
+          "text": "The Itasca kept calling. Nobody answered. About an hour later, the cutter turned away from Howland and began to search.",
+          "search": "coast guard ship sea"
+        }
+      ]
+    },
+    {
+      "title": "The Search",
+      "scenes": [
+        {
+          "text": "The Navy and the Coast Guard joined the hunt, with ships and seaplanes sweeping thousands of square miles around Howland and to the north and west of it.",
+          "search": "navy ship ocean vintage",
+          "card": "Central Pacific · July 1937"
+        },
+        {
+          "text": "They found no wreckage, no oil slick and no life raft. On the 19th of July, the official search was called off.",
+          "search": "empty ocean horizon calm"
+        },
+        {
+          "text": "Earhart was thirty-nine. Her husband, the publisher George Putnam, asked the courts not to wait the usual seven years, and in January 1939 she was declared legally dead.",
+          "image": "Putnam"
+        },
+        {
+          "text": "Most historians reached the simplest conclusion. Somewhere near Howland, after more than twenty hours in the air, the Electra ran out of fuel and sank.",
+          "search": "deep blue ocean underwater"
+        },
+        {
+          "text": "Britannica describes the plane as believed to have gone down some one hundred miles from the island, close enough that her voice had filled the radio room at full strength.",
+          "search": "aerial view tiny island ocean"
+        },
+        {
+          "text": "But the radio log left one problem. In the days after the disappearance, operators across the Pacific reported hearing faint calls on Earhart's frequencies.",
+          "search": "radio static night"
+        }
+      ]
+    },
+    {
+      "title": "Calls in the Night",
+      "scenes": [
+        {
+          "text": "Some were hoaxes. Others were harder to dismiss. A few hours after the plane went missing, the Itasca logged a voice on 3105, very weak and unreadable.",
+          "search": "old radio speaker",
+          "card": "Pacific Ocean · 2–18 July 1937"
+        },
+        {
+          "text": "On the 5th of July, a Navy station at Wailupe, in Honolulu, wrote down fragments that included the plane's call sign, KHAQQ, and the words \"above water\".",
+          "search": "teletype paper vintage"
+        },
+        {
+          "text": "Decades later, the research group TIGHAR studied one hundred and twenty reported signals, from the 2nd to the 18th of July, and judged fifty-seven of them credible.",
+          "search": "researcher old documents archive"
+        },
+        {
+          "text": "A plane in the sea cannot transmit. The radio needed a running engine. If even some of those calls were real, the Electra was on land, or on a reef.",
+          "search": "coral reef shallow water"
+        },
+        {
+          "text": "TIGHAR pointed to the line in that last message. Followed south-east from Howland, the 157 line runs past Baker Island and, about three hundred and fifty nautical miles on, reaches Gardner Island.",
+          "image": "map"
+        },
+        {
+          "text": "Today Gardner is called Nikumaroro, part of the Republic of Kiribati. In 1937 nobody lived there. Three years later, someone found human bones on the island.",
+          "image_page": "Nikumaroro",
+          "image": "Nikumaroro"
+        }
+      ]
+    },
+    {
+      "title": "The Island",
+      "scenes": [
+        {
+          "text": "In September 1940, Gerald Gallagher, a British colonial officer running a settlement on Gardner, reported that a skull and other bones had been found near the remains of a campfire.",
+          "image_page": "Nikumaroro",
+          "image": "lagoon",
+          "card": "Gardner Island · September 1940"
+        },
+        {
+          "text": "Nearby lay part of a shoe judged to be a woman's, a Benedictine bottle, and an empty box made for a navy surveying sextant. Gallagher wondered in a telegram whether they might be Earhart's.",
+          "search": "old wooden box beach sand"
+        },
+        {
+          "text": "In April 1941, Dr. D. W. Hoodless of the medical school in Fiji measured the bones and concluded they came from a man. Then the bones were lost. Nobody knows where they are today.",
+          "search": "old medical laboratory vintage"
+        },
+        {
+          "text": "Only his measurements survived. In 2018, the forensic anthropologist Richard Jantz compared them with Earhart's, estimated from photographs and from the inseam of a pair of her trousers.",
+          "search": "measuring tape old photographs"
+        },
+        {
+          "text": "Writing in the journal Forensic Anthropology, he said Earhart was more similar to the bones than ninety-nine percent of people in a large reference sample.",
+          "search": "scientific journal pages"
+        },
+        {
+          "text": "Other experts were cautious. The anthropologist Kristina Killgrove said that this was not a positive identification. With the bones gone, the question cannot be settled in a laboratory.",
+          "search": "skeptical scientist desk"
+        },
+        {
+          "text": "The fuel problem remains too. Skeptics argue that Earhart's strong signals at 7:42 put her close to Howland, with too little gas left to reach an island hundreds of miles away.",
+          "search": "fuel gauge empty vintage"
+        }
+      ]
+    },
+    {
+      "title": "Still Listening",
+      "scenes": [
+        {
+          "text": "Every theory has its searchers. A deep-sea team swept more than a thousand square miles near Howland in 2003 and 2006 and found nothing. In 2024, a promising sonar image turned out to be rock.",
+          "search": "sonar screen ocean floor",
+          "card": "Nikumaroro, Kiribati · October 2026"
+        },
+        {
+          "text": "Others believe Japanese forces captured the pair after they came down in Japanese-held islands. That idea rests mostly on later witness accounts, and no document has ever confirmed it.",
+          "search": "tropical island beach palm"
+        },
+        {
+          "text": "In October 2026, seventeen people from the Archaeological Legacy Institute and Purdue University, the university that once paid for the Electra, landed on Nikumaroro.",
+          "search": "expedition boat tropical lagoon"
+        },
+        {
+          "text": "They were testing the Taraia Object, a plane-shaped smudge in the island's lagoon spotted on satellite images in 2020. It turned out to be a cluster of large trees washed onto a sandspit.",
+          "image_page": "Nikumaroro",
+          "image": "aerial"
+        },
+        {
+          "text": "Team leader Rick Pettigrew still said he thinks it very likely that Earhart and Noonan ended up there. A retired Smithsonian curator noted the island had been searched more than fifteen times.",
+          "search": "archaeologist beach sand"
+        },
+        {
+          "text": "So the best answer is still the plainest one, a crash at sea near Howland. The radio calls and the lost bones keep the other answer alive.",
+          "search": "ocean waves horizon sunset"
+        },
+        {
+          "text": "Somewhere in the Pacific lies a silver Electra, on the seabed or under a reef, and the last place anyone heard Amelia Earhart was the radio room of a ship she could not see.",
+          "image": "Earhart"
+        }
+      ]
+    }
+  ],
+  "publish_at": "2026-12-07T20:00:00Z"
+}
