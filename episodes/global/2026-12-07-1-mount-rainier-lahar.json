@@ -1,0 +1,64 @@
+{
+  "title": "What if Mount Rainier erupted today? 🌋",
+  "hook": "WHAT IF RAINIER ERUPTED?",
+  "format": "what-if",
+  "subject": "volcano",
+  "emphasis": [
+    "an hour",
+    "5 times",
+    "no eruption"
+  ],
+  "description": "Would you know which way is uphill? 👇\n\nUSGS calls Mount Rainier potentially the most dangerous volcano in the Cascade Range. Its 25 major glaciers hold more than five times as much snow and ice as all the other Cascade volcanoes combined, and melting even part of it could send lahars, fast floods of mud and rock, into towns like Orting within an hour. The Electron Mudflow about 500 years ago started with no eruption at all, and in July 2025 the mountain had its largest earthquake swarm on record.\n\nSources: USGS, How dangerous is Mount Rainier?; USGS, Lahars and debris flows at Mount Rainier; USGS, Monitoring lahars at Mount Rainier; USGS General Information Product 265 (2026); KUOW (2016), What will happen when Mount Rainier erupts; American Red Cross Washington (Aug 2025)",
+  "tags": [
+    "what if mount rainier erupted",
+    "mount rainier eruption",
+    "mount rainier lahar",
+    "most dangerous volcano in america",
+    "rainier earthquake swarm",
+    "orting lahar",
+    "electron mudflow",
+    "seattle volcano",
+    "what if",
+    "volcano eruption",
+    "cascade volcanoes",
+    "lahar warning sirens",
+    "science facts"
+  ],
+  "hashtags": [
+    "#volcano",
+    "#mountrainier",
+    "#science"
+  ],
+  "publish_at": "2026-12-07T16:00:00Z",
+  "scenes": [
+    {
+      "text": "You'd have less than an hour to reach high ground.",
+      "nasa": "Mount Rainier",
+      "search": "mount rainier aerial snow"
+    },
+    {
+      "text": "Mount Rainier holds over 5 times the ice of every other Cascade volcano combined.",
+      "nasa": "Mount Rainier from ISS",
+      "search": "glacier volcano summit"
+    },
+    {
+      "text": "Melt part of it, and mud and boulders race down at up to 80 kilometers per hour.",
+      "nasa": "Mount St. Helens eruption",
+      "search": "mudflow river debris"
+    },
+    {
+      "text": "A big one could reach homes in 15 to 60 minutes. Orting sits on old lahar deposits.",
+      "nasa": "Puget Sound from space",
+      "search": "small town valley mountain"
+    },
+    {
+      "text": "About 500 years ago, the Electron Mudflow came down with no eruption at all.",
+      "nasa": "Mount Rainier glaciers",
+      "search": "landslide mountain rock"
+    },
+    {
+      "text": "In July 2025, it shook through its biggest earthquake swarm on record.",
+      "search": "seismograph earthquake reading"
+    }
+  ]
+}

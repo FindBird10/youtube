@@ -1,0 +1,67 @@
+{
+  "title": "Why snow can sunburn your eyeballs ❄️",
+  "hook": "SUNBURNED EYEBALLS",
+  "format": "body",
+  "subject": "snow",
+  "emphasis": [
+    "eyeballs",
+    "80%",
+    "snow blind"
+  ],
+  "description": "Do you wear sunglasses in the snow? 👇\n\nSnow blindness, or photokeratitis, is a sunburn of the cornea. Grass reflects less than 10% of UV, but snow can reflect as much as 80%, and UV rises about 10% with every 1,000 m of altitude. It usually heals within a day or two. This is general information, not medical advice.\n\nSources: World Health Organization, What is UV radiation?; American Academy of Ophthalmology, Snow Blindness; University of Colorado Anschutz, What is snow blindness?; Ohio State University Wexner Medical Center, Snow blindness",
+  "tags": [
+    "snow blindness",
+    "photokeratitis",
+    "can your eyes get sunburned",
+    "sunburned eyes",
+    "why does snow hurt your eyes",
+    "uv reflection snow",
+    "skiing eye damage",
+    "inuit snow goggles",
+    "iditarod snow blind",
+    "cornea sunburn",
+    "winter eye safety",
+    "human body facts",
+    "science"
+  ],
+  "hashtags": [
+    "#snow",
+    "#eyes",
+    "#humanbody"
+  ],
+  "publish_at": "2026-12-07T20:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Snow goggles"
+  },
+  "scenes": [
+    {
+      "text": "Snow can sunburn your eyeballs.",
+      "nasa": "astronaut visor reflection spacewalk",
+      "search": "bright snow sun glare"
+    },
+    {
+      "text": "Grass reflects under 10% of the Sun's UV. Fresh snow can throw back up to 80%.",
+      "nasa": "Antarctica ice sheet",
+      "search": "snowfield sunlight mountains"
+    },
+    {
+      "text": "Every 1,000 meters higher adds about 10% more, even through clouds.",
+      "nasa": "Mount Everest from ISS",
+      "search": "climbers snowy ridge"
+    },
+    {
+      "text": "It burns your cornea. That night your eyes feel full of sand, and everything blurs.",
+      "search": "eye close up macro"
+    },
+    {
+      "text": "In the 2004 Iditarod, musher Doug Swingley took off his goggles and went snow blind.",
+      "search": "sled dogs snow race"
+    },
+    {
+      "text": "He recovered, as most people do in a day or two. Alaskan Inuit carved goggles from bone, with one thin slit.",
+      "image": "Inuit snow goggles",
+      "search": "snow goggles winter"
+    }
+  ]
+}

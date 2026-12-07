@@ -1,0 +1,70 @@
+{
+  "title": "The city that jacked itself up 17 feet 🏚️",
+  "hook": "THEY LIFTED A CITY",
+  "format": "dark-history",
+  "subject": "hurricane",
+  "emphasis": [
+    "17 feet",
+    "8.7 feet",
+    "700 jacks"
+  ],
+  "description": "Would you have stayed on the island? 👇\n\nOn September 8, 1900, a hurricane pushed a storm surge of about 15.7 feet over Galveston, Texas, where the highest ground was 8.7 feet above the sea. Between 6,000 and 8,000 people died in the city. Galveston answered by building a 17-foot concrete seawall and pumping about 16 million cubic yards of sand under the town, raising around 2,000 buildings on hand-turned jackscrews, including St. Patrick's Church.\n\nSources: National Park Service, Galveston Hurricane of 1900; ASCE, Galveston Seawall and Grade Raising (Historic Civil Engineering Landmark); Texas Highways, The raising of Galveston after the 1900 hurricane; FEMA, Workers raised 3,000-ton structure by hand after 1900 storm",
+  "tags": [
+    "galveston hurricane 1900",
+    "great galveston storm",
+    "galveston grade raising",
+    "galveston seawall",
+    "city raised 17 feet",
+    "deadliest hurricane in us history",
+    "deadliest natural disaster usa",
+    "st patrick church galveston raised",
+    "1900 storm",
+    "texas history",
+    "dark history",
+    "strange history"
+  ],
+  "hashtags": [
+    "#history",
+    "#galveston",
+    "#hurricane"
+  ],
+  "publish_at": "2026-12-08T00:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "1900 Galveston hurricane"
+  },
+  "scenes": [
+    {
+      "text": "They jacked up an entire city 17 feet.",
+      "image": "Galveston grade raising",
+      "search": "old house raised on stilts"
+    },
+    {
+      "text": "Galveston, Texas, September 8, 1900. Its highest ground sat 8.7 feet above the sea.",
+      "image": "Galveston 1900 map",
+      "search": "galveston beach gulf"
+    },
+    {
+      "text": "A hurricane surge of about 15.7 feet rolled over it. At least 6,000 people died in the city.",
+      "image": "Galveston hurricane damage",
+      "search": "hurricane waves storm coast"
+    },
+    {
+      "text": "So Galveston built a 17-foot seawall and pumped 16 million cubic yards of sand behind it.",
+      "image": "Galveston seawall",
+      "image_page": "Galveston Seawall",
+      "search": "seawall ocean waves"
+    },
+    {
+      "text": "About 2,000 buildings rose on hand-turned jackscrews, even St. Patrick's Church, on 700 jacks.",
+      "image": "Galveston raising building",
+      "search": "historic church brick"
+    },
+    {
+      "text": "Much of the town still stands on that sand.",
+      "image": "seawall Galveston",
+      "image_page": "Galveston Seawall",
+      "search": "galveston seawall boulevard"
+    }
+  ]
+}
