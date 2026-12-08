@@ -1,0 +1,57 @@
+{
+  "title": "BlizzCon skips 2027, returns November 2028 🎟️",
+  "hook": "NO BLIZZCON IN 2027",
+  "subject": "blizzcon",
+  "trailer": {
+    "steam_appid": 2357570
+  },
+  "description": "Would you fly to Anaheim for BlizzCon 2028? 👇\n\nBlizzard confirmed in its year-end post on December 7, 2026 that there will be no BlizzCon in 2027. The convention returns to the Anaheim Convention Center on November 18-19, 2028, and the Blizzard Showcase, a series of developer-led spotlights, comes back in the first half of 2027.\n\nSources: Blizzard News year-end post (Dec 7, 2026), Men's Journal (Dec 7, 2026), Gameluster, TechQuire, Inven Global\nGame footage/images © their respective owners.",
+  "tags": [
+    "blizzcon",
+    "blizzcon 2027",
+    "blizzcon 2028",
+    "blizzcon 2028 dates",
+    "blizzard showcase",
+    "blizzard showcase 2027",
+    "blizzard",
+    "blizzard news",
+    "blizzcon canceled",
+    "anaheim convention center",
+    "overwatch",
+    "diablo",
+    "world of warcraft",
+    "gaming news"
+  ],
+  "hashtags": [
+    "#blizzcon",
+    "#blizzard",
+    "#overwatch"
+  ],
+  "publish_at": "2026-12-08T18:00:00Z",
+  "scenes": [
+    {
+      "text": "There will be no BlizzCon in 2027.",
+      "search": "gaming convention crowd stage lights"
+    },
+    {
+      "text": "Blizzard confirmed it on December 7, in its year-end post to players.",
+      "trailer": true
+    },
+    {
+      "text": "The convention returns to the Anaheim Convention Center on November 18 and 19, 2028.",
+      "search": "convention center exterior california palm trees"
+    },
+    {
+      "text": "Next year, the Blizzard Showcase comes back instead: developer-led streams in the first half of 2027.",
+      "trailer": true
+    },
+    {
+      "text": "No dates yet, and Blizzard hasn't said which games get one.",
+      "search": "live stream studio camera lights"
+    },
+    {
+      "text": "BlizzCon 2026 in September was the first in 3 years. It drew about 35,000 fans and revealed Diablo 5.",
+      "trailer": true
+    }
+  ]
+}
