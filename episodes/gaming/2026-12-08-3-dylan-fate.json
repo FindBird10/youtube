@@ -1,0 +1,78 @@
+{
+  "title": "What happened to Dylan Faden after Control",
+  "angle": "fate",
+  "subject": "dylan",
+  "wiki": {
+    "site": "control.fandom.com",
+    "page": "Dylan Faden",
+    "avoid": [
+      "concept",
+      "artwork",
+      "art",
+      "cosplay",
+      "fan",
+      "logo",
+      "alan wake",
+      "quantum break"
+    ]
+  },
+  "trailer": {
+    "steam_appid": 3669870
+  },
+  "description": "Should Jesse have left Dylan in the Panopticon? 👇\n\nDylan Faden's choice during the Hiss invasion, his coma and his return as the hero of Control Resonant. Spoilers for Control and the setup of Control Resonant.\n\nFan-made content. Not affiliated with or endorsed by Remedy Entertainment. Game images © their respective owners.",
+  "tags": [
+    "dylan faden",
+    "control",
+    "control resonant",
+    "control game",
+    "dylan faden control",
+    "control lore",
+    "remedy",
+    "jesse faden",
+    "dylan faden fate",
+    "control ending explained",
+    "control resonant story",
+    "the hiss",
+    "control resonant dylan"
+  ],
+  "hashtags": [
+    "#controlresonant",
+    "#dylanfaden",
+    "#control"
+  ],
+  "publish_at": "2026-12-09T02:00:00Z",
+  "scenes": [
+    {
+      "text": "\"The Hiss set me free.\"",
+      "image": "Dylan"
+    },
+    {
+      "text": "In 2019 the Hiss flooded the Oldest House. Dylan let it in and kept most of his mind.",
+      "image": "Hiss",
+      "image_page": "Hiss"
+    },
+    {
+      "text": "He escaped his cell, took the Slide Projector to the Nostalgia Department and went after the Board itself.",
+      "image": "Slide Projector",
+      "image_page": "Slide Projector"
+    },
+    {
+      "text": "Jesse burned the Hiss out of him. He fell into a coma, and the game left him there.",
+      "image": "Jesse",
+      "image_page": "Jesse Faden",
+      "still": true
+    },
+    {
+      "text": "About seven years later, in Control Resonant, Jesse is the one who's missing.",
+      "image": "Dylan"
+    },
+    {
+      "text": "The Bureau frees Dylan, hands him a shapeshifting weapon called the Aberrant and sends him into a sealed Manhattan.",
+      "image": "Dylan"
+    },
+    {
+      "text": "Now he's the one searching for his sister.",
+      "image": "Dylan"
+    }
+  ]
+}
