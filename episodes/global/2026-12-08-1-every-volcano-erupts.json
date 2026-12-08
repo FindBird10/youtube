@@ -1,0 +1,63 @@
+{
+  "title": "What if every volcano erupted at once? 🌋",
+  "hook": "EVERY VOLCANO AT ONCE",
+  "format": "what-if",
+  "subject": "volcano",
+  "emphasis": [
+    "1,350",
+    "22 million tons",
+    "dark"
+  ],
+  "description": "Where would you go to wait it out? 👇\n\nThe USGS counts about 1,350 potentially active volcanoes, and about 20 are erupting on any given day. A single one, Mount Pinatubo in 1991, sent about 22 million tons of sulfur dioxide into the stratosphere and cooled parts of the planet by up to 0.5°C. Here is what scientists think would happen if all of them went off together.\n\nSources: USGS, How many active volcanoes are there on Earth?; USGS, Do volcanoes affect weather?; Smithsonian Global Volcanism Program, Active volcano statistics; NASA Earth Observatory, Volcanoes and Climate Change; Live Science, What If Every Volcano on Earth Erupted at Once? (Parv Sethi, Radford University)",
+  "tags": [
+    "what if every volcano erupted at once",
+    "all volcanoes erupt at once",
+    "what if all volcanoes erupted",
+    "volcanic winter",
+    "how many active volcanoes",
+    "mount pinatubo 1991",
+    "tambora 1815",
+    "year without a summer",
+    "volcano eruption from space",
+    "what if",
+    "earth science",
+    "sulfur dioxide cooling"
+  ],
+  "hashtags": [
+    "#volcano",
+    "#whatif",
+    "#earth"
+  ],
+  "publish_at": "2026-12-08T16:00:00Z",
+  "scenes": [
+    {
+      "text": "If every volcano erupted at once, you'd lose the Sun.",
+      "nasa": "volcano eruption from space",
+      "search": "volcano eruption ash cloud"
+    },
+    {
+      "text": "The USGS counts about 1,350 potentially active volcanoes.",
+      "nasa": "Sarychev Peak eruption ISS",
+      "search": "lava flow volcano night"
+    },
+    {
+      "text": "Just one, Pinatubo in 1991, threw 22 million tons of sulfur dioxide skyward and cooled parts of Earth by half a degree.",
+      "nasa": "Pinatubo eruption",
+      "search": "volcano plume sky"
+    },
+    {
+      "text": "All of them together would bury the sunlight under ash and acid droplets for years, scientists think.",
+      "nasa": "volcanic ash cloud from space",
+      "search": "dark ash sky"
+    },
+    {
+      "text": "Radford University geologist Parv Sethi says the planet would go completely dark, and the crops would fail.",
+      "nasa": "earth at night from ISS",
+      "search": "dead crops field"
+    },
+    {
+      "text": "In 1816, one volcano, Tambora, was enough to cancel summer.",
+      "search": "snow covered field summer"
+    }
+  ]
+}
