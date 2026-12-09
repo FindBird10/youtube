@@ -1,0 +1,56 @@
+{
+  "title": "Arkheron shuts down December 31, refunds for all 🗼",
+  "hook": "ARKHERON IS CLOSING",
+  "subject": "arkheron",
+  "trailer": {
+    "steam_appid": 3333850
+  },
+  "description": "Did you get to play Arkheron before the shutdown? 👇\n\nBonfire Studios, the studio of former Blizzard CCO Rob Pardo, announced on December 7, 2026 that it is closing and that Arkheron's servers shut down December 31. The game entered early access on November 27. All purchases will be refunded, the game is free on Steam, PS5 and Xbox until shutdown, and a final update arrives December 9.\n\nSources: Arkheron farewell letter via PC Gamer (Dec 8, 2026), Output Lag (Dec 7, 2026)\nGame footage/images © their respective owners.",
+  "tags": [
+    "arkheron",
+    "arkheron shutting down",
+    "arkheron shutdown",
+    "arkheron refund",
+    "arkheron servers",
+    "bonfire studios",
+    "bonfire studios closing",
+    "rob pardo",
+    "arkheron early access",
+    "arkheron final update",
+    "arkheron free",
+    "gaming news",
+    "studio closure"
+  ],
+  "hashtags": [
+    "#Arkheron",
+    "#BonfireStudios",
+    "#gamingnews"
+  ],
+  "publish_at": "2026-12-09T18:00:00Z",
+  "scenes": [
+    {
+      "text": "Arkheron's servers go dark on December 31.",
+      "trailer": true
+    },
+    {
+      "text": "Bonfire Studios is closing too, just 10 days after early access began.",
+      "search": "empty office desk lights off"
+    },
+    {
+      "text": "Rob Pardo, Blizzard's former creative chief, founded the studio in 2016. Now the money has run out.",
+      "trailer": true
+    },
+    {
+      "text": "The letter admits: \"We're clearly much better at making games than we are at marketing them.\"",
+      "search": "gamer alone dark room monitor glow"
+    },
+    {
+      "text": "Every purchase will be refunded, and the game is free on Steam, PS5 and Xbox until shutdown.",
+      "trailer": true
+    },
+    {
+      "text": "One last update on December 9 adds two new Eternals, Derus and Horizon.",
+      "search": "fantasy tower sunset clouds"
+    }
+  ]
+}
