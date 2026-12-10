@@ -1,0 +1,65 @@
+{
+  "title": "What if you stood on Mercury? ☀️",
+  "hook": "STANDING ON MERCURY?",
+  "format": "what-if",
+  "subject": "mercury",
+  "emphasis": [
+    "twice",
+    "176",
+    "430"
+  ],
+  "description": "Would you rather spend a day on Mercury or a night there? 👇\n\nWhat would you see standing on Mercury, the planet closest to the Sun? A black sky, a day that lasts 176 Earth days, and a Sun that stops, slides backward and rises a second time.\n\nSources: ESA, Meet Mercury (BepiColombo); Wikipedia, Astronomy on Mercury; Astronomy Magazine, Mercury is a weird object (2015); NASA MESSENGER mission",
+  "tags": [
+    "what if you stood on mercury",
+    "standing on mercury",
+    "mercury planet",
+    "sun rises twice on mercury",
+    "day on mercury",
+    "mercury facts",
+    "planet closest to the sun",
+    "mercury temperature",
+    "ice on mercury",
+    "messenger mission",
+    "what if",
+    "space facts",
+    "solar system"
+  ],
+  "hashtags": [
+    "#mercury",
+    "#space",
+    "#sun"
+  ],
+  "publish_at": "2026-12-10T16:00:00Z",
+  "scenes": [
+    {
+      "text": "Stand on Mercury and you'd see the Sun rise twice.",
+      "nasa": "Mercury MESSENGER",
+      "search": "sunrise over desert horizon"
+    },
+    {
+      "text": "The sky is black, and sunlight hits up to 10 times harder than on Earth.",
+      "nasa": "Mercury surface MESSENGER",
+      "search": "bright sun rocky landscape"
+    },
+    {
+      "text": "One day, sunrise to sunrise, lasts 176 Earth days. That's 2 Mercury years.",
+      "nasa": "Mercury transit SDO",
+      "search": "planet orbiting sun"
+    },
+    {
+      "text": "Near the Sun, Mercury's orbit outruns its spin. The Sun stops, slides backward, then climbs again.",
+      "nasa": "SDO sun",
+      "search": "sun moving sky timelapse"
+    },
+    {
+      "text": "Daytime ground hits 430 degrees Celsius. Nights fall to minus 180.",
+      "nasa": "Mercury MESSENGER crater",
+      "search": "cracked dry ground heat"
+    },
+    {
+      "text": "Yet NASA's MESSENGER probe found ice in polar craters where the Sun never rises.",
+      "nasa": "Mercury polar ice MESSENGER",
+      "search": "ice crater shadow"
+    }
+  ]
+}

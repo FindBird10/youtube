@@ -1,0 +1,67 @@
+{
+  "title": "The rain that left 4 million people in the dark ❄️",
+  "hook": "IT RAINED ICE FOR DAYS",
+  "format": "dark-history",
+  "subject": "ice",
+  "emphasis": [
+    "110",
+    "1,000",
+    "4 million"
+  ],
+  "description": "Could your power grid survive a week of this? 👇\n\nIn January 1998, freezing rain fell on Quebec, Ontario and the northeastern US for more than 80 hours. Over 1,000 steel transmission towers collapsed, more than 4 million people lost power, and about 35 people died in Canada.\n\nSources: Hydro-Québec, Twenty years ago, Québec was battered by an ice storm (2018); Veterans Affairs Canada, 1998 Ice Storm; Wikipedia, January 1998 North American ice storm",
+  "tags": [
+    "1998 ice storm",
+    "great ice storm 1998",
+    "quebec ice storm",
+    "ice storm canada",
+    "freezing rain",
+    "triangle of darkness",
+    "worst ice storm in history",
+    "montreal ice storm",
+    "power grid collapse",
+    "operation recuperation",
+    "dark history",
+    "strange history",
+    "natural disasters"
+  ],
+  "hashtags": [
+    "#icestorm",
+    "#history",
+    "#canada"
+  ],
+  "publish_at": "2026-12-11T00:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "January 1998 North American ice storm"
+  },
+  "scenes": [
+    {
+      "text": "For days, the rain froze the moment it landed.",
+      "image": "ice storm",
+      "search": "ice covered trees branches"
+    },
+    {
+      "text": "Quebec and Ontario, January 1998. Up to 110 millimetres of ice coated every wire and branch.",
+      "image": "ice",
+      "search": "ice covered power lines"
+    },
+    {
+      "text": "Over 1,000 steel transmission towers crumpled. 35,000 wooden poles fell too.",
+      "image": "tower",
+      "search": "collapsed power pylon"
+    },
+    {
+      "text": "Over 4 million people lost power, some for a month. Around Saint-Hyacinthe, the press called it the Triangle of Darkness.",
+      "image": "tree",
+      "search": "dark houses winter night"
+    },
+    {
+      "text": "Canada sent over 15,000 troops, its biggest operational deployment since the Korean War.",
+      "search": "soldiers snow winter"
+    },
+    {
+      "text": "The ice was twice as thick as Montreal's last great ice storm, in 1961.",
+      "search": "frozen city street ice"
+    }
+  ]
+}

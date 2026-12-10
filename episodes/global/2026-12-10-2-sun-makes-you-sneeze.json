@@ -1,0 +1,68 @@
+{
+  "title": "Why bright sunlight makes some people sneeze 🤧",
+  "hook": "SUNLIGHT MAKES YOU SNEEZE?",
+  "format": "body",
+  "subject": "sneeze",
+  "emphasis": [
+    "1 in 4",
+    "Bacon",
+    "ACHOO"
+  ],
+  "description": "Do you sneeze when you step into the sun? 👇\n\nThe photic sneeze reflex makes about 1 in 4 people sneeze in bright light. Francis Bacon proved in the 1600s that it starts in the eyes, a 2010 EEG study found a more excitable visual cortex, and in 1978 it got the name ACHOO: Autosomal-dominant Compelling Helio-Ophthalmic Outburst.\n\nSources: Langer et al., PLoS One 2010 (When the sun prickles your nose, PubMed 20169159); Scientific American, Looking at the Sun Can Trigger a Sneeze",
+  "tags": [
+    "photic sneeze reflex",
+    "why do i sneeze when i look at the sun",
+    "sun sneeze",
+    "achoo syndrome",
+    "sneezing in sunlight",
+    "bright light sneeze",
+    "why do we sneeze",
+    "sneeze reflex",
+    "human body facts",
+    "body facts",
+    "francis bacon sneeze",
+    "genetic traits"
+  ],
+  "hashtags": [
+    "#sneeze",
+    "#humanbody",
+    "#sun"
+  ],
+  "publish_at": "2026-12-10T20:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Sneeze"
+  },
+  "scenes": [
+    {
+      "text": "Step into bright sunlight and you might sneeze.",
+      "nasa": "SDO sun",
+      "search": "person squinting bright sun"
+    },
+    {
+      "text": "About 1 in 4 people have this. It's called the photic sneeze reflex.",
+      "image": "sneeze",
+      "search": "woman sneezing"
+    },
+    {
+      "text": "Aristotle blamed the Sun's heat. In the 1600s, Francis Bacon stepped into sunlight with his eyes closed. No sneeze.",
+      "image": "Francis Bacon",
+      "image_page": "Francis Bacon",
+      "search": "old library books candle"
+    },
+    {
+      "text": "So it starts in the eyes. A 2010 EEG study found sneezers' visual cortex overreacts to light.",
+      "image": "sneeze",
+      "search": "eye pupil close up"
+    },
+    {
+      "text": "It runs in families: if one parent has it, about half their kids do.",
+      "search": "family walking sunny park"
+    },
+    {
+      "text": "In 1978, researchers gave it a name that spells the sound: ACHOO syndrome.",
+      "nasa": "SDO solar flare",
+      "search": "sun rays through clouds"
+    }
+  ]
+}
