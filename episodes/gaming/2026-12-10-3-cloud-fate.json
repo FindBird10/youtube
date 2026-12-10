@@ -1,0 +1,87 @@
+{
+  "title": "Why Cloud Strife handed Sephiroth Meteor in Final Fantasy 7",
+  "angle": "fate",
+  "subject": "cloud",
+  "wiki": {
+    "site": "finalfantasy.fandom.com",
+    "page": "Cloud Strife",
+    "avoid": [
+      "advent",
+      "dissidia",
+      "kingdom hearts",
+      "smash",
+      "mobius",
+      "exvius",
+      "theatrhythm",
+      "chibi",
+      "artwork",
+      "concept",
+      "ehrgeiz",
+      "record keeper",
+      "opera omnia",
+      "cosplay",
+      "pictlogica",
+      "airborne",
+      "ever crisis",
+      "fan art",
+      "render",
+      "amano",
+      "nomura",
+      "sketch"
+    ]
+  },
+  "trailer": {
+    "steam_appid": 2909400
+  },
+  "description": "Could Cloud have stopped Sephiroth sooner? 👇\n\nThe Black Materia, the Forgotten Capital and Cloud's last duel with Sephiroth. Spoilers for the original Final Fantasy VII and Rebirth.\n\nFan-made content. Not affiliated with or endorsed by Square Enix. Game images © their respective owners.",
+  "tags": [
+    "cloud strife",
+    "final fantasy 7",
+    "final fantasy vii",
+    "ff7",
+    "ff7 rebirth",
+    "ff7 remake",
+    "cloud strife story",
+    "cloud strife explained",
+    "final fantasy 7 lore",
+    "cloud vs sephiroth",
+    "black materia",
+    "aerith death",
+    "sephiroth"
+  ],
+  "hashtags": [
+    "#ff7",
+    "#cloudstrife",
+    "#sephiroth"
+  ],
+  "publish_at": "2026-12-11T02:00:00Z",
+  "scenes": [
+    {
+      "text": "Cloud gave Sephiroth the one thing that could summon Meteor.",
+      "image": "Cloud"
+    },
+    {
+      "text": "Inside the Temple of the Ancients, Hojo's Jenova cells let Sephiroth control his body, and Cloud handed over the Black Materia.",
+      "image": "Temple of the Ancients"
+    },
+    {
+      "text": "At the Forgotten Capital, Aerith was praying at the altar when Sephiroth dropped from above and killed her.",
+      "image": "Forgotten Capital"
+    },
+    {
+      "text": "Cloud laid her to rest in the lake himself.",
+      "image": "Aerith",
+      "image_page": "Aerith Gainsborough",
+      "still": true
+    },
+    {
+      "text": "Then, at the Northern Crater, he gave the Black Materia away again, and Meteor was called down.",
+      "image": "Northern Crater"
+    },
+    {
+      "text": "Only after Tifa rebuilt his real memories did he return and face Sephiroth one last time, alone, inside his own mind.",
+      "image": "Sephiroth",
+      "image_page": "Sephiroth"
+    }
+  ]
+}

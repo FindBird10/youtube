@@ -1,0 +1,89 @@
+{
+  "title": "The lie Cloud Strife believed in Final Fantasy 7",
+  "angle": "origin",
+  "subject": "cloud",
+  "wiki": {
+    "site": "finalfantasy.fandom.com",
+    "page": "Cloud Strife",
+    "avoid": [
+      "advent",
+      "dissidia",
+      "kingdom hearts",
+      "smash",
+      "mobius",
+      "exvius",
+      "theatrhythm",
+      "chibi",
+      "artwork",
+      "concept",
+      "ehrgeiz",
+      "record keeper",
+      "opera omnia",
+      "cosplay",
+      "pictlogica",
+      "airborne",
+      "ever crisis",
+      "fan art",
+      "render",
+      "amano",
+      "nomura",
+      "sketch"
+    ]
+  },
+  "trailer": {
+    "steam_appid": 2909400
+  },
+  "description": "Would you have told Cloud the truth sooner? 👇\n\nHow a failed recruit from Nibelheim became the man who called himself SOLDIER, First Class. Spoilers for Final Fantasy VII, Remake and Rebirth.\n\nFan-made content. Not affiliated with or endorsed by Square Enix. Game images © their respective owners.",
+  "tags": [
+    "cloud strife",
+    "final fantasy 7",
+    "final fantasy vii",
+    "ff7",
+    "ff7 rebirth",
+    "ff7 remake",
+    "cloud strife story",
+    "cloud strife explained",
+    "final fantasy 7 lore",
+    "zack fair",
+    "nibelheim",
+    "cloud and zack",
+    "ff7 soldier"
+  ],
+  "hashtags": [
+    "#ff7",
+    "#cloudstrife",
+    "#finalfantasy7"
+  ],
+  "publish_at": "2026-12-10T18:00:00Z",
+  "scenes": [
+    {
+      "text": "Cloud Strife never made SOLDIER. He only remembered it that way.",
+      "image": "Cloud"
+    },
+    {
+      "text": "He left Nibelheim promising Tifa, under the water tower, that he'd come back a hero.",
+      "image": "Tifa water tower"
+    },
+    {
+      "text": "He failed, and became a Shinra infantryman.",
+      "image": "Shinra infantryman"
+    },
+    {
+      "text": "Five years before the game, his squad escorted Sephiroth to Nibelheim. Cloud kept his helmet on so nobody would know him.",
+      "image": "Nibelheim"
+    },
+    {
+      "text": "Sephiroth burned the village. Professor Hojo kept Cloud in a lab, soaked in Mako and Jenova cells.",
+      "image": "Hojo"
+    },
+    {
+      "text": "Zack Fair got them both out, died outside Midgar and left Cloud the Buster Sword.",
+      "image": "Zack Fair",
+      "image_page": "Zack Fair"
+    },
+    {
+      "text": "Cloud walked into Midgar carrying it, calling himself an ex-SOLDIER, First Class.",
+      "image": "Cloud Buster Sword"
+    }
+  ]
+}
