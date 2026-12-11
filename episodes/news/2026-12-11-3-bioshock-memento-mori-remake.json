@@ -1,0 +1,74 @@
+{
+  "title": "BioShock Memento Mori and a BioShock remake revealed 🌊",
+  "hook": "TWO NEW BIOSHOCKS",
+  "subject": "bioshock",
+  "wiki": {
+    "site": "bioshock.fandom.com",
+    "page": "BioShock",
+    "avoid": [
+      "infinite",
+      "burial at sea",
+      "bioshock 2",
+      "columbia",
+      "concept",
+      "comic",
+      "cosplay",
+      "logo",
+      "icon",
+      "merch",
+      "beta"
+    ]
+  },
+  "trailer": {
+    "steam_appid": 4029400
+  },
+  "description": "Which one are you more excited for? 👇\n\n2K revealed two BioShock games at The Game Awards on December 10, 2026. BioShock Memento Mori, the next chapter of the series, is in development at Lightkeeper, the studio led by Rod Fergusson, with no release date yet. First comes BioShock (2028), a ground-up remake of the original set in Rapture, led by Certain Affinity and due in early 2028 on Steam, PS5 and Xbox Series X|S. It's available to wishlist now.\n\nSources: 2K BioShock news (Dec 10, 2026), Xbox Wire (Dec 10, 2026), PC Gamer (Dec 11, 2026)\nGame footage/images © 2K.",
+  "tags": [
+    "bioshock",
+    "bioshock memento mori",
+    "bioshock 4",
+    "bioshock remake",
+    "bioshock 2028",
+    "new bioshock",
+    "bioshock game awards",
+    "bioshock rapture",
+    "certain affinity",
+    "rod fergusson",
+    "lightkeeper",
+    "2k games",
+    "the game awards 2026",
+    "bioshock release date"
+  ],
+  "hashtags": [
+    "#bioshock",
+    "#thegameawards",
+    "#2k"
+  ],
+  "publish_at": "2026-12-11T23:00:00Z",
+  "scenes": [
+    {
+      "text": "Two new BioShock games were revealed on one night.",
+      "image": "BioShock Rapture"
+    },
+    {
+      "text": "At The Game Awards on December 10, 2K showed BioShock Memento Mori, the series' next chapter.",
+      "search": "lighthouse frozen sea night"
+    },
+    {
+      "text": "Rod Fergusson's studio, Lightkeeper, is making it. There's no release date yet.",
+      "trailer": true
+    },
+    {
+      "text": "Before that comes a ground-up remake of the original BioShock, back in Rapture, in early 2028.",
+      "trailer": true
+    },
+    {
+      "text": "Certain Affinity is leading it, with people who worked on the original games.",
+      "trailer": true
+    },
+    {
+      "text": "It's coming to Steam, PS5 and Xbox Series X|S, and you can wishlist it now.",
+      "search": "underwater city lights deep ocean"
+    }
+  ]
+}
