@@ -1,0 +1,70 @@
+{
+  "title": "The lake that drained in 2 days 🌊",
+  "hook": "LAKE GONE IN 2 DAYS",
+  "format": "dark-history",
+  "subject": "flood",
+  "emphasis": [
+    "2 days",
+    "10 times",
+    "50 feet"
+  ],
+  "description": "Could a flood like this happen anywhere today? 👇\n\nAt the end of the last Ice Age, an ice dam in Idaho held back Glacial Lake Missoula, about as much water as Lake Erie and Lake Ontario combined. When it broke, the lake emptied in about 2 days and carved the Channeled Scablands of Washington. It happened dozens of times. Geologist J Harlen Bretz proposed the flood in 1923 and was doubted for decades.\n\nSources: National Park Service, Ice Age Floods National Geologic Trail; National Park Service, Ice Age Floods Study of Alternatives; O'Connor et al., The Missoula and Bonneville floods, Earth-Science Reviews (2020, USGS); Waitt, Case for periodic, colossal jokulhlaups from Pleistocene glacial Lake Missoula, GSA Bulletin (1985)",
+  "tags": [
+    "missoula floods",
+    "lake missoula",
+    "ice age floods",
+    "channeled scablands",
+    "biggest flood in history",
+    "j harlen bretz",
+    "dry falls",
+    "giant current ripples",
+    "megaflood",
+    "ice dam burst",
+    "dark history",
+    "strange history",
+    "natural disasters"
+  ],
+  "hashtags": [
+    "#iceage",
+    "#flood",
+    "#geology"
+  ],
+  "publish_at": "2026-12-12T00:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Missoula floods"
+  },
+  "scenes": [
+    {
+      "text": "A lake bigger than Lake Erie emptied in 2 days.",
+      "image": "Dry Falls",
+      "search": "giant dry waterfall cliffs"
+    },
+    {
+      "text": "About 18,000 years ago, an ice dam in Idaho held back Glacial Lake Missoula, 2,000 feet deep.",
+      "image": "Lake Missoula shoreline",
+      "search": "glacier ice wall"
+    },
+    {
+      "text": "When it broke, water raced out at 65 mph, 10 times every river today combined.",
+      "image": "Palouse",
+      "search": "raging river canyon"
+    },
+    {
+      "text": "It scraped Washington to bare rock and left ripples 50 feet high, dozens of times over.",
+      "image": "ripples Camas Prairie",
+      "nasa": "Channeled Scablands Washington",
+      "search": "basalt canyon aerial"
+    },
+    {
+      "text": "Geologist J Harlen Bretz proposed the flood in 1923. Critics let him talk 2 hours, then opened fire.",
+      "image": "Bretz",
+      "search": "old geologist field rocks"
+    },
+    {
+      "text": "In 1979, at 96, he won the Penrose Medal.",
+      "image": "Wallula Gap",
+      "search": "columbia river gorge"
+    }
+  ]
+}
