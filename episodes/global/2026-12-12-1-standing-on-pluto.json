@@ -1,0 +1,65 @@
+{
+  "title": "What if you stood on Pluto at noon? 🪐",
+  "hook": "NOON ON PLUTO",
+  "format": "what-if",
+  "subject": "pluto",
+  "emphasis": [
+    "dusk",
+    "9 pounds",
+    "11,000 feet"
+  ],
+  "description": "Would you go if you could come back? 👇\n\nOn Pluto, the brightest moment of the day looks like dusk on Earth. NASA's New Horizons flew past on July 14, 2015, and found mountains of water ice. It also carried an ounce of the ashes of Clyde Tombaugh, who discovered Pluto in 1930.\n\nSources: NASA Science, Pluto Facts; NASA Science, Pluto Time; NASA Photojournal, The Icy Mountains of Pluto (2015); Scientific American, Under Pluto's Sunny Skies, You'd Have to Wear Shades; Atlas Obscura, The Grave Farthest From Earth",
+  "tags": [
+    "what if you stood on pluto",
+    "standing on pluto",
+    "what is it like on pluto",
+    "pluto surface",
+    "noon on pluto",
+    "pluto time nasa",
+    "new horizons pluto",
+    "pluto ice mountains",
+    "clyde tombaugh ashes",
+    "how much would you weigh on pluto",
+    "dwarf planet pluto",
+    "space facts",
+    "what if"
+  ],
+  "hashtags": [
+    "#pluto",
+    "#space",
+    "#nasa"
+  ],
+  "publish_at": "2026-12-12T16:00:00Z",
+  "scenes": [
+    {
+      "text": "On Pluto, high noon looks like dusk on Earth.",
+      "nasa": "Pluto New Horizons",
+      "search": "twilight dusk sky ice"
+    },
+    {
+      "text": "The Sun is a tiny, glaring dot, 300 times brighter than our full Moon.",
+      "nasa": "Pluto atmosphere haze",
+      "search": "bright star black sky"
+    },
+    {
+      "text": "Gravity is 6 percent of Earth's, so a 150-pound person weighs 9 pounds.",
+      "nasa": "Pluto surface Sputnik Planitia",
+      "search": "astronaut jumping low gravity"
+    },
+    {
+      "text": "Mountains of frozen water rise around you, hard as bedrock, up to 11,000 feet.",
+      "nasa": "Pluto icy mountains",
+      "search": "ice mountains frozen"
+    },
+    {
+      "text": "At minus 387 Fahrenheit, one day lasts 153 hours. One year lasts 248 Earth years.",
+      "nasa": "Pluto global mosaic",
+      "search": "frozen planet surface"
+    },
+    {
+      "text": "New Horizons flew past in July 2015 with an ounce of Clyde Tombaugh's ashes. He found Pluto in 1930.",
+      "nasa": "New Horizons spacecraft",
+      "search": "telescope observatory night"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "title": "The night a forest sank into the sea 🌲",
+  "hook": "A FOREST SANK OVERNIGHT",
+  "format": "dark-history",
+  "subject": "earthquake",
+  "emphasis": [
+    "one night",
+    "midnight",
+    "15 percent"
+  ],
+  "description": "Would you live on the Pacific Northwest coast knowing this? 👇\n\nOn the night of January 26, 1700, a magnitude 8.7 to 9.2 earthquake on the Cascadia Subduction Zone dropped the coast of Washington and drowned whole forests in seawater. Their dead trunks still stand. Hours later a tsunami reached Japan, where nobody had felt any quake. Tree rings and Japanese village records pinned down the date.\n\nSources: USGS, Copalis, Washington drowned forest (photo by Brian Atwater); USGS Fact Sheet 2025-3050, Earthquake Probabilities and Hazards in the U.S. Pacific Northwest; Scientific American blog, Thunderbird and the Orphan Tsunami: Cascadia 1700; KQED Quest, Tales From the Ghost Forests (2011); Satake et al., Nature 379 (1996)",
+  "tags": [
+    "cascadia earthquake 1700",
+    "cascadia subduction zone",
+    "orphan tsunami",
+    "ghost forest",
+    "copalis ghost forest",
+    "pacific northwest earthquake",
+    "the big one",
+    "megathrust earthquake",
+    "tsunami japan 1700",
+    "biggest earthquake in us history",
+    "dark history",
+    "strange history",
+    "natural disasters"
+  ],
+  "hashtags": [
+    "#earthquake",
+    "#tsunami",
+    "#history"
+  ],
+  "publish_at": "2026-12-13T00:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "1700 Cascadia earthquake"
+  },
+  "scenes": [
+    {
+      "text": "One night, a Washington forest dropped into the sea.",
+      "image": "ghost forest Copalis",
+      "search": "dead trees tidal marsh"
+    },
+    {
+      "text": "The land sank, seawater rushed in, and its western red cedars died standing. They're still there.",
+      "image": "ghost forest",
+      "image_page": "Ghost forest",
+      "search": "dead cedar trunks coast"
+    },
+    {
+      "text": "The tree rings stop between August 1699 and May 1700.",
+      "image": "tree rings",
+      "image_page": "Dendrochronology",
+      "search": "tree rings cross section"
+    },
+    {
+      "text": "At midnight, a tsunami hit Japan, where nobody felt a quake. In Kuwagasaki, it took 13 houses.",
+      "image": "tsunami Japan",
+      "search": "japanese coastal village"
+    },
+    {
+      "text": "Kenji Satake traced it to 9 p.m., January 26, 1700: a magnitude 9 quake off North America.",
+      "image": "Cascadia subduction",
+      "image_page": "Cascadia subduction zone",
+      "nasa": "Pacific Northwest coast from space",
+      "search": "pacific coast cliffs waves"
+    },
+    {
+      "text": "The USGS gives another one a 15 percent chance in the next 50 years.",
+      "nasa": "Washington coast from space",
+      "search": "seattle skyline"
+    }
+  ]
+}
