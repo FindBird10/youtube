@@ -1,0 +1,74 @@
+{
+  "title": "The day the seafloor off Norway slid away 🌊",
+  "hook": "THE SEAFLOOR SLID AWAY",
+  "format": "dark-history",
+  "subject": "tsunami",
+  "emphasis": [
+    "3,500",
+    "20 meters",
+    "a quarter"
+  ],
+  "description": "Could a slide like this happen again in the North Atlantic? 👇\n\nAbout 8,150 years ago, the Storegga Slide sent roughly 3,500 cubic kilometers of sediment down the continental slope off Norway. The tsunami ran at least 20 meters up the Shetland Islands and left sand 29 km inland in Scotland. Some researchers estimate it killed up to a quarter of Mesolithic Britain. Its effect on Doggerland is still debated: models suggest it flooded part of the island, while rising seas had already been drowning it.\n\nSources: Bondevik, Mangerud, Dawson, Dawson and Lohne, Record-breaking height for 8000-year-old tsunami in the North Atlantic, Eos 84(31), 2003; Hill, Avdis, Mouradian, Collins and Piggott, Was Doggerland catastrophically flooded by the Mesolithic Storegga tsunami? (arXiv, 2017); Weninger et al., The catastrophic final flooding of Doggerland by the Storegga Slide tsunami (University of Oxford); Walker et al., A great wave: the Storegga tsunami and the end of Doggerland?, Antiquity 94, 2020; Wikipedia, Storegga Slide",
+  "tags": [
+    "storegga slide",
+    "storegga tsunami",
+    "doggerland",
+    "doggerland tsunami",
+    "biggest underwater landslide",
+    "tsunami 8000 years ago",
+    "shetland tsunami",
+    "north sea tsunami",
+    "prehistoric tsunami",
+    "mesolithic britain",
+    "submarine landslide",
+    "dark history",
+    "strange history",
+    "natural disasters"
+  ],
+  "hashtags": [
+    "#tsunami",
+    "#history",
+    "#doggerland"
+  ],
+  "publish_at": "2026-12-14T00:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Storegga Slide"
+  },
+  "scenes": [
+    {
+      "text": "Off Norway, the seafloor itself slid away.",
+      "image": "Storegga slide map",
+      "search": "stormy north sea waves"
+    },
+    {
+      "text": "About 8,150 years ago, 3,500 cubic kilometers of sediment poured down the slope, along 290 kilometers of shelf.",
+      "image": "Storegga",
+      "search": "underwater sediment ocean floor"
+    },
+    {
+      "text": "The wave ran up the Shetland Islands at least 20 meters above the sea of that time.",
+      "image": "Shetland coast",
+      "image_page": "Shetland",
+      "search": "shetland cliffs waves"
+    },
+    {
+      "text": "In Scotland, near Montrose, it left sand up to 29 kilometers inland.",
+      "image": "Montrose Basin",
+      "image_page": "Montrose Basin",
+      "search": "scottish estuary mudflats"
+    },
+    {
+      "text": "Some researchers estimate up to a quarter of Britain's Stone Age people died.",
+      "image": "Mesolithic",
+      "image_page": "Mesolithic Britain",
+      "search": "stone age coast"
+    },
+    {
+      "text": "It also washed over parts of Doggerland, the land joining Britain to Europe, already sinking under rising seas.",
+      "image": "Doggerland map",
+      "image_page": "Doggerland",
+      "search": "north sea calm water"
+    }
+  ]
+}
