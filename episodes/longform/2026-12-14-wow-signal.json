@@ -1,0 +1,300 @@
+{
+  "title": "The Wow! Signal: What Did an Ohio Telescope Hear in 1977?",
+  "case_no": 17,
+  "case_title": "The Wow! Signal",
+  "case_meta": "Big Ear Radio Observatory, Ohio · August 1977",
+  "status": "UNEXPLAINED",
+  "subject": "wow",
+  "description": "If the Wow! signal was natural, why has it never come back? 👇\n\nOn the night of 15 August 1977, the Big Ear radio telescope in Ohio recorded a narrow, powerful burst of radio noise from the direction of Sagittarius. It lasted 72 seconds and has never been heard again. This case file follows the printout, the decades of searches, the suspects, and the 2025 reanalysis that may finally point to a natural source.\n\nSources: Jerry R. Ehman, \"The Big Ear Wow! Signal: What We Know and Don't Know About It After 30 Years\" (bigear.org); Méndez et al., \"Arecibo Wow! II\" (arXiv 2508.10657, 2025); Planetary Habitability Laboratory, University of Puerto Rico at Arecibo; National Geographic; The Planetary Society; NBC News; Discover; BBC Sky at Night Magazine; Wikipedia, \"Wow! signal\" and its references.",
+  "tags": [
+    "wow signal",
+    "wow! signal",
+    "wow signal explained",
+    "6EQUJ5",
+    "big ear telescope",
+    "jerry ehman",
+    "wow signal 1977",
+    "alien signal",
+    "seti mystery",
+    "hydrogen line",
+    "arecibo wow",
+    "unexplained radio signal",
+    "space mystery documentary",
+    "unsolved mysteries"
+  ],
+  "hashtags": [
+    "#wowsignal",
+    "#seti",
+    "#unexplained"
+  ],
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Wow! signal"
+  },
+  "thumbnail": {
+    "text": "72 SECONDS. THEN NOTHING.",
+    "highlight": "NOTHING",
+    "image": "wow"
+  },
+  "chapters": [
+    {
+      "title": "Six Characters",
+      "scenes": [
+        {
+          "text": "Six characters, printed in a narrow column on a long sheet of computer paper: six, E, Q, U, J, five. Someone had circled them in red pen.",
+          "image": "wow",
+          "card": "Delaware, Ohio · August 1977"
+        },
+        {
+          "text": "In the margin, in the same red ink, the astronomer who found them wrote a single word. Wow, with an exclamation mark.",
+          "image": "wow signal"
+        },
+        {
+          "text": "The characters were not a message. They were a measurement of how loud the sky had been, for about seventy-two seconds, in one tiny slice of the radio band.",
+          "search": "radio telescope night stars"
+        },
+        {
+          "text": "For those seventy-two seconds, a patch of sky in the constellation Sagittarius was around thirty times louder than the background noise. Then it went quiet.",
+          "image": "Sagittarius",
+          "image_page": "Sagittarius (constellation)"
+        },
+        {
+          "text": "Telescopes have gone back to that patch of sky again and again for nearly fifty years. It has never been heard again.",
+          "search": "milky way night sky timelapse"
+        },
+        {
+          "text": "This is the Wow! signal, the most famous possible alien transmission ever recorded, and the scientists still trying to explain it.",
+          "search": "old computer printout paper"
+        }
+      ]
+    },
+    {
+      "title": "The Big Ear",
+      "scenes": [
+        {
+          "text": "The telescope stood in a field near Delaware, Ohio, north of Columbus. It belonged to Ohio State University, and everyone called it Big Ear.",
+          "image": "Big Ear",
+          "image_page": "Big Ear (telescope)",
+          "card": "Ohio State University Radio Observatory"
+        },
+        {
+          "text": "It did not look like a dish. Its main surface was a flat expanse of aluminium on the ground, about the size of three football fields.",
+          "image": "Big Ear",
+          "image_page": "Big Ear (telescope)"
+        },
+        {
+          "text": "Big Ear could not be steered. It simply listened, and let the turning of the Earth sweep the sky slowly across its beam, one strip at a time.",
+          "search": "earth rotation night sky stars"
+        },
+        {
+          "text": "Its search for extraterrestrial intelligence was led by John Kraus, who had built the telescope, Robert Dixon, and an astronomer named Jerry Ehman.",
+          "image": "Kraus",
+          "image_page": "John D. Kraus"
+        },
+        {
+          "text": "They listened near 1,420 megahertz, the natural frequency of hydrogen, the most common element in the universe. Many scientists thought any civilisation trying to be found would choose it.",
+          "image": "hydrogen",
+          "image_page": "Hydrogen line"
+        },
+        {
+          "text": "That part of the spectrum is also protected by international agreement. Transmitters on the ground and in orbit are not supposed to broadcast there, so it should be quiet.",
+          "search": "radio antenna tower sunset"
+        },
+        {
+          "text": "A computer recorded what the telescope heard and printed it out as columns of numbers. Most nights, those columns showed nothing but the faint hiss of the sky.",
+          "search": "vintage mainframe computer room"
+        },
+        {
+          "text": "Someone had to read those printouts by hand, column by column, looking for anything that stood out. That August, the printout landed in front of Ehman.",
+          "search": "man reading papers kitchen table"
+        }
+      ]
+    },
+    {
+      "title": "Channel Two",
+      "scenes": [
+        {
+          "text": "On the 15th of August, 1977, at about sixteen minutes past eleven at night, local time, the signal entered Big Ear's receiver. Nobody was at the telescope.",
+          "search": "field at night stars rural",
+          "card": "Big Ear · 15 August 1977"
+        },
+        {
+          "text": "The printout used a simple code. Numbers one to nine showed rising strength. Above nine, the computer switched to letters, so a U meant something far louder.",
+          "image": "wow"
+        },
+        {
+          "text": "In channel two, the column climbed from six to E, to Q, to U, then fell back through J to five. By Ehman's later calculation, the peak was about thirty times the background.",
+          "search": "dot matrix printer printing"
+        },
+        {
+          "text": "Each character covered about twelve seconds. Six characters made seventy-two seconds, the time Big Ear's beam took to pass over a fixed point in the sky.",
+          "search": "clock ticking close up"
+        },
+        {
+          "text": "The rise and fall matched that shape. To Ehman, it looked like a source far beyond the Earth, drifting through the beam as the planet turned.",
+          "search": "starry sky rotating"
+        },
+        {
+          "text": "It was also narrow, packed into a single ten-kilohertz channel. \"It was a narrowband signal, just what we were looking for,\" Ehman told Discover magazine decades later.",
+          "search": "radio frequency spectrum screen"
+        },
+        {
+          "text": "He found it a few days after the detection. He circled the column and wrote his one word beside it, and later called it \"an instantaneous response in writing.\"",
+          "search": "red pen writing paper"
+        },
+        {
+          "text": "The obvious next step was to listen again. Big Ear's beam would cross that same strip of sky the following night, and the night after that.",
+          "search": "telescope at dusk sky"
+        }
+      ]
+    },
+    {
+      "title": "Listening Again",
+      "scenes": [
+        {
+          "text": "According to The Planetary Society, the Big Ear team returned to the location more than fifty times. Each time, the column of numbers showed only the usual hiss.",
+          "search": "empty observatory control room",
+          "card": "Big Ear · 1977–1978"
+        },
+        {
+          "text": "\"We stayed on that same strip of sky for close to two months and didn't see anything,\" Ehman told NBC News. \"That was frustrating.\"",
+          "search": "old radio receiver dials"
+        },
+        {
+          "text": "Then an amateur took up the hunt. Robert Gray, an amateur radio astronomer from Chicago, visited Big Ear, spoke with Ehman, Dixon and Kraus, and built his own receiver.",
+          "search": "backyard satellite dish"
+        },
+        {
+          "text": "From 1983, he listened with a twelve-foot dish he had found at a swap meet. For fifteen years, it heard no trace of the signal.",
+          "search": "satellite dish rooftop city"
+        },
+        {
+          "text": "In September 1995, Gray was given four hours on the Very Large Array in New Mexico, one of the most powerful radio telescopes on Earth. He returned for four more in May 1996.",
+          "image": "Very Large Array",
+          "image_page": "Very Large Array",
+          "card": "Very Large Array, New Mexico · 1995"
+        },
+        {
+          "text": "He found faint radio sources near the position, but they were broad and steady, almost certainly natural. Nothing matched what Big Ear had heard.",
+          "image": "VLA",
+          "image_page": "Very Large Array"
+        },
+        {
+          "text": "With Simon Ellingsen, Gray then used a twenty-six-metre dish at Mount Pleasant in Tasmania, in 1998, 1999 and again in 2005. They found more interference, and no signal.",
+          "search": "radio telescope dish australia"
+        },
+        {
+          "text": "Gray called the original detection \"a pretty strong tug on the cosmic fishing line.\" After all that listening, the line had never moved again.",
+          "search": "fishing line still water"
+        }
+      ]
+    },
+    {
+      "title": "One Horn",
+      "scenes": [
+        {
+          "text": "There was a second problem, built into the telescope itself. Big Ear listened through two feed horns, set a few feet apart, each with its own view of the sky.",
+          "image": "horn",
+          "image_page": "Big Ear (telescope)"
+        },
+        {
+          "text": "As the Earth turned, any fixed source in space should have passed through one horn, then the other, a short time later. The signal should have appeared twice.",
+          "search": "two antennas sky"
+        },
+        {
+          "text": "It appeared once. In his thirtieth-anniversary report, Ehman noted that the printout does not even reveal which of the two horns caught it.",
+          "search": "old scientific report pages"
+        },
+        {
+          "text": "One explanation is that the source switched off, or turned away, in the minutes between the two horns. A rotating beacon could do that. So could something much more ordinary.",
+          "search": "lighthouse beam night"
+        },
+        {
+          "text": "Its position was no help either. Astronomers found no obvious star or known object at that spot, nothing that could easily explain such a strong and narrow burst.",
+          "search": "milky way galactic center"
+        },
+        {
+          "text": "Ehman remained careful. \"It's still an open question what the source of the signal was,\" he said. \"We just don't have enough information to determine that.\"",
+          "search": "astronomer silhouette night sky"
+        }
+      ]
+    },
+    {
+      "title": "The Suspects",
+      "scenes": [
+        {
+          "text": "The first suspect was human. A secret transmitter, an aircraft, or a satellite reflecting a signal from the ground. Ehman himself considered these and came to see them as much less likely.",
+          "search": "satellite orbiting earth"
+        },
+        {
+          "text": "The band was protected, the signal behaved like a point moving with the stars, and, according to the Arecibo Wow! team, the Moon was not in position to reflect anything.",
+          "search": "moon rising night"
+        },
+        {
+          "text": "In 2017, Antonio Paris, a teacher from Florida, proposed two comets, 266P/Christensen and 335P/Gibbs, surrounded by clouds of hydrogen that he said had passed through the area.",
+          "search": "comet night sky"
+        },
+        {
+          "text": "Critics were blunt. Seth Shostak of the SETI Institute said he had never heard of a comet producing strong hydrogen signals, and other researchers found neither comet was in Big Ear's view.",
+          "image": "Shostak",
+          "image_page": "Seth Shostak"
+        },
+        {
+          "text": "Then there was the explanation everyone remembers. An alien beacon sweeping across many star systems, catching Earth for a moment and then moving on.",
+          "search": "deep space stars zoom"
+        },
+        {
+          "text": "Using data from the Gaia space observatory, the amateur astronomer Alberto Caballero pointed to a Sun-like star in the area, roughly 1,800 light-years away.",
+          "image": "Gaia",
+          "image_page": "Gaia (spacecraft)"
+        },
+        {
+          "text": "No one has found any evidence of a transmitter there. Shostak's objection applied to every theory: \"if you come up with an experimental result that cannot be replicated,\" he said, the cause is impossible to know.",
+          "search": "dark night sky stars"
+        }
+      ]
+    },
+    {
+      "title": "A Sharper Map",
+      "scenes": [
+        {
+          "text": "In May 2024, astronomers at the University of Puerto Rico at Arecibo, led by Abel Méndez, began a project called Arecibo Wow! to look at the problem with new eyes.",
+          "image": "Arecibo",
+          "image_page": "Arecibo Telescope",
+          "card": "Arecibo, Puerto Rico · 2024"
+        },
+        {
+          "text": "In archived Arecibo data, they found faint, narrow signals at the hydrogen frequency, coming from cold clouds of gas in our galaxy.",
+          "image": "Arecibo",
+          "image_page": "Arecibo Telescope"
+        },
+        {
+          "text": "Their idea is that a sudden flare, perhaps from a magnetar, a highly magnetic dead star, briefly lit up one of these clouds. Big Ear just happened to be listening.",
+          "search": "neutron star space animation"
+        },
+        {
+          "text": "In August 2025, the team published a reanalysis of the original Ohio data. At its peak, the signal was more than 250 janskys, about four times stronger than thought.",
+          "search": "scientist analyzing data screen",
+          "card": "Arecibo Wow! II · August 2025"
+        },
+        {
+          "text": "They also placed its frequency at 1,420.726 megahertz, a little higher than earlier estimates. If the source was a gas cloud, it was moving faster than assumed.",
+          "search": "graph data computer monitor"
+        },
+        {
+          "text": "\"This study doesn't close the case,\" Méndez said. \"It reopens it, but now with a much sharper map in hand.\" The team hopes to share all of Big Ear's data by 2027.",
+          "search": "archive boxes documents"
+        },
+        {
+          "text": "Big Ear itself is gone. According to Ehman, developers who bought the land tore it down in 1998 to expand a golf course and build around four hundred houses.",
+          "search": "golf course aerial view"
+        },
+        {
+          "text": "What survives is the sheet of paper. Seventy-two seconds of sky, six characters in channel two, and one word in red ink that nobody has yet been able to cross out.",
+          "image": "wow"
+        }
+      ]
+    }
+  ],
+  "publish_at": "2026-12-14T20:00:00Z"
+}
