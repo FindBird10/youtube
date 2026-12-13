@@ -1,0 +1,76 @@
+{
+  "title": "Who Johnny Silverhand was before Cyberpunk 2077",
+  "angle": "origin",
+  "subject": "silverhand",
+  "wiki": {
+    "site": "cyberpunk.fandom.com",
+    "page": "Johnny Silverhand",
+    "avoid": [
+      "keanu",
+      "cosplay",
+      "funko",
+      "concept",
+      "artwork",
+      "render",
+      "edgerunners",
+      "tabletop",
+      "2020",
+      "fan art",
+      "sketch",
+      "merch"
+    ]
+  },
+  "trailer": {
+    "steam_appid": 1091500
+  },
+  "description": "Would you have followed Johnny into Arasaka Tower? 👇\n\nHow a deserter named Robert John Linder became Johnny Silverhand, the rock star Arasaka never forgot. Spoilers for Cyberpunk 2077.\n\nFan-made content. Not affiliated with or endorsed by CD PROJEKT RED. Game images © their respective owners.",
+  "tags": [
+    "johnny silverhand",
+    "cyberpunk 2077",
+    "cyberpunk",
+    "johnny silverhand story",
+    "johnny silverhand explained",
+    "cyberpunk 2077 lore",
+    "night city",
+    "samurai band",
+    "arasaka",
+    "cd projekt red",
+    "johnny silverhand backstory",
+    "alt cunningham",
+    "soulkiller"
+  ],
+  "hashtags": [
+    "#cyberpunk2077",
+    "#johnnysilverhand",
+    "#nightcity"
+  ],
+  "publish_at": "2026-12-13T18:00:00Z",
+  "scenes": [
+    {
+      "text": "Before he was Johnny Silverhand, he was a deserter named Robert Linder.",
+      "image": "Johnny Silverhand"
+    },
+    {
+      "text": "He walked away from the Second Central American Conflict and came to Night City with a chrome arm and a guitar.",
+      "image": "Johnny Silverhand arm"
+    },
+    {
+      "text": "With Kerry Eurodyne he formed Samurai, a band that sang against the corporations that ran the city.",
+      "image": "Samurai"
+    },
+    {
+      "text": "Then Arasaka kidnapped his girlfriend, the netrunner Alt Cunningham, to force her to rebuild a program called Soulkiller.",
+      "image": "Alt Cunningham",
+      "image_page": "Alt Cunningham"
+    },
+    {
+      "text": "Johnny never forgave them. In 2023 he helped carry a nuclear bomb into Arasaka Tower.",
+      "image": "Arasaka Tower",
+      "image_page": "Arasaka Tower"
+    },
+    {
+      "text": "Fifty-four years later, his mind woke up inside the head of a mercenary named V.",
+      "image": "Johnny Silverhand V"
+    }
+  ]
+}
