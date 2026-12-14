@@ -1,0 +1,71 @@
+{
+  "title": "The day 4 hydrogen bombs fell on a Spanish village",
+  "hook": "4 H-BOMBS FELL",
+  "format": "dark-history",
+  "subject": "bomb",
+  "emphasis": [
+    "plutonium",
+    "80 days",
+    "fenced off"
+  ],
+  "description": "Could a lost nuclear bomb happen again today? 👇\n\nOn January 17, 1966, a U.S. B-52 collided with a KC-135 tanker over Palomares, Spain, killing 7 airmen and dropping 4 hydrogen bombs. Two scattered plutonium over several hundred acres; the fourth sank in the Mediterranean and was raised on April 7, 80 days later, after the submersible Alvin found it. Fisherman Francisco Simó Orts had seen its parachute hit the water. More than 1,400 tons of contaminated soil were shipped to South Carolina.\n\nSources: Barbara Moran, Lost in the Sky, Found in the Sea, Naval History Magazine (USNI, 2009); WHOI Oceanus, The story of Little Alvin and the lost H-bomb (2021); Brookings Institution, The Palomares Broken Arrow, January 1966; Physics Today, Alvin finds lost hydrogen bomb; Time, How the U.S. Lost and Found a Thermonuclear Weapon (2016); University of Chicago Atomic Age blog, Remembering the Palomares H-bomb incident (2016)",
+  "tags": [
+    "palomares incident",
+    "palomares h bomb",
+    "1966 palomares b-52 crash",
+    "lost hydrogen bomb",
+    "broken arrow nuclear",
+    "lost nuclear bomb spain",
+    "b-52 crash spain",
+    "alvin submarine h bomb",
+    "plutonium contamination spain",
+    "cold war nuclear accident",
+    "dark history",
+    "strange history",
+    "nuclear accidents"
+  ],
+  "hashtags": [
+    "#coldwar",
+    "#history",
+    "#nuclear"
+  ],
+  "publish_at": "2026-12-15T00:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "1966 Palomares B-52 crash"
+  },
+  "scenes": [
+    {
+      "text": "Four hydrogen bombs fell on a farming village in Spain.",
+      "image": "B28 bomb",
+      "search": "spanish coast village aerial"
+    },
+    {
+      "text": "On January 17, 1966, a U.S. B-52 hit its refueling tanker over Palomares. 7 airmen died.",
+      "image": "B-52",
+      "image_page": "Boeing B-52 Stratofortress",
+      "search": "b52 bomber flying"
+    },
+    {
+      "text": "Two bombs' explosives went off without a nuclear blast, spraying plutonium dust over several hundred acres.",
+      "image": "Palomares",
+      "search": "dry farmland spain"
+    },
+    {
+      "text": "The fourth vanished. Fisherman Francisco Simó Orts had seen a parachute drop into the sea.",
+      "image": "map",
+      "search": "mediterranean sea fishing boat"
+    },
+    {
+      "text": "The submersible Alvin found it 2,550 feet down. It surfaced on April 7, 80 days later.",
+      "image": "Alvin",
+      "image_page": "DSV Alvin",
+      "search": "submarine deep sea"
+    },
+    {
+      "text": "Parts of Palomares were still fenced off 50 years later.",
+      "image": "Palomares",
+      "search": "fenced field barbed wire"
+    }
+  ]
+}

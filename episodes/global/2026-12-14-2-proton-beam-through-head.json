@@ -1,0 +1,71 @@
+{
+  "title": "The man who put his head in a particle beam ⚡",
+  "hook": "BEAM THROUGH HIS HEAD",
+  "format": "body",
+  "subject": "accelerator",
+  "emphasis": [
+    "thousand suns",
+    "no pain",
+    "PhD"
+  ],
+  "description": "Would you have gone back to work there? 👇\n\nIn 1978, physicist Anatoli Bugorski leaned into the path of the 76 GeV proton beam of the U-70 synchrotron in Protvino. He saw a flash 'brighter than a thousand suns' and felt no pain. The left side of his face later swelled and became paralyzed, and he lost hearing in his left ear, yet he finished his PhD. This is general information, not medical advice.\n\nSources: Masha Gessen, Wired (1997), as cited in Wikipedia, Anatoli Bugorski; Gizmodo / TodayIFoundOut, What Happens When You Stick Your Head Into a Particle Accelerator; IFLScience, A physicist once survived a proton beam through the head; Wikipedia, U-70 (synchrotron)",
+  "tags": [
+    "anatoli bugorski",
+    "head in particle accelerator",
+    "particle accelerator accident",
+    "proton beam through head",
+    "what happens if you put your head in a particle accelerator",
+    "u-70 synchrotron",
+    "radiation accident",
+    "brighter than a thousand suns",
+    "human body facts",
+    "radiation and the body",
+    "strange science",
+    "science"
+  ],
+  "hashtags": [
+    "#physics",
+    "#humanbody",
+    "#science"
+  ],
+  "publish_at": "2026-12-14T20:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "U-70 (synchrotron)"
+  },
+  "scenes": [
+    {
+      "text": "A proton beam once went straight through a man's head.",
+      "image": "U-70",
+      "search": "particle accelerator tunnel"
+    },
+    {
+      "text": "In 1978, physicist Anatoli Bugorski leaned into the U-70 synchrotron in Protvino, near Moscow, to check a faulty part.",
+      "image": "synchrotron",
+      "search": "physics laboratory equipment"
+    },
+    {
+      "text": "His head was in the path of a 76 GeV beam.",
+      "image": "accelerator",
+      "image_page": "Particle accelerator",
+      "search": "laser beam dark lab"
+    },
+    {
+      "text": "He saw a flash brighter than a thousand suns, and felt no pain.",
+      "image": "proton",
+      "image_page": "Proton therapy",
+      "search": "bright white flash light"
+    },
+    {
+      "text": "The left side of his face swelled, later became paralyzed, and his left ear went deaf.",
+      "image": "cyclotron",
+      "image_page": "Particle accelerator",
+      "search": "hospital corridor"
+    },
+    {
+      "text": "His mind stayed sharp. Bugorski went back to physics and finished his PhD.",
+      "image": "",
+      "search": "scientist writing notes"
+    }
+  ]
+}

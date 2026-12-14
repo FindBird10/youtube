@@ -1,0 +1,65 @@
+{
+  "title": "What if you stood on the Moon right now? 🌕",
+  "hook": "STANDING ON THE MOON",
+  "format": "what-if",
+  "subject": "moon",
+  "emphasis": [
+    "black",
+    "25 pounds",
+    "gunpowder"
+  ],
+  "description": "Would you take the first step back up there? 👇\n\nWhat would it feel like to stand on the Moon? A jet-black sky at noon, one-sixth of your weight, dust that Buzz Aldrin said smelled like gunpowder, and nights that last two weeks. Gene Cernan of Apollo 17 left the last bootprints on December 14, 1972, 54 years ago today.\n\nSources: Paul D. Spudis, Take a Step to Another World, Smithsonian Air & Space (2017); AFP via Phys.org, Hard soil, big jumps and epiphanies: what it's like on the Moon (2019), quoting Neil Armstrong's 1969 debrief and Buzz Aldrin's Magnificent Desolation; Space.com, Living on the Moon: What It Would Be Like; Space.com, Men Were Last on Moon 40 Years Ago Today; NASA, Apollo 17 mission page",
+  "tags": [
+    "what if you stood on the moon",
+    "standing on the moon",
+    "what is it like on the moon",
+    "moon gravity",
+    "moon dust smell",
+    "apollo 17",
+    "last man on the moon",
+    "gene cernan",
+    "moon temperature",
+    "black sky on the moon",
+    "apollo moonwalk",
+    "space facts",
+    "what if"
+  ],
+  "hashtags": [
+    "#moon",
+    "#apollo",
+    "#nasa"
+  ],
+  "publish_at": "2026-12-14T16:00:00Z",
+  "scenes": [
+    {
+      "text": "On the Moon, the sky stays black at noon.",
+      "nasa": "Apollo 17 lunar surface",
+      "search": "astronaut on moon surface"
+    },
+    {
+      "text": "With no air to scatter sunlight, the Sun blazes in a jet-black sky.",
+      "nasa": "Apollo 15 lunar surface Sun",
+      "search": "moon landscape black sky"
+    },
+    {
+      "text": "You'd weigh one-sixth as much, and Neil Armstrong nearly tipped over backwards on a high jump.",
+      "nasa": "Apollo 16 astronaut jumping",
+      "search": "astronaut walking moon"
+    },
+    {
+      "text": "Buzz Aldrin said the dust smelled like air after a firecracker.",
+      "nasa": "Apollo 11 bootprint",
+      "search": "moon dust footprint"
+    },
+    {
+      "text": "The ground swings from over 212 Fahrenheit by day to minus 238 at night.",
+      "nasa": "Apollo 15 lunar surface",
+      "search": "moon night stars"
+    },
+    {
+      "text": "Gene Cernan left the last bootprints on December 14, 1972. Nobody has stood there since.",
+      "nasa": "Apollo 17 Cernan",
+      "search": "lunar module on moon"
+    }
+  ]
+}
