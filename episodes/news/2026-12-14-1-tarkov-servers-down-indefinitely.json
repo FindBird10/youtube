@@ -1,0 +1,56 @@
+{
+  "title": "Escape from Tarkov servers go down indefinitely 🔌",
+  "hook": "TARKOV IS OFFLINE",
+  "subject": "tarkov",
+  "trailer": {
+    "steam_appid": 3932890
+  },
+  "description": "Did the outage hit your raid plans? 👇\n\nOn December 13, 2026, Battlestate Games took the Escape from Tarkov servers down for about 6 hours of maintenance, then extended it indefinitely with no return time. The studio says all players will be compensated for the downtime.\n\nSources: Escape from Tarkov official X account (Dec 13, 2026), GameBeacon, 3DMGame, Nacionale, Insider Gaming\nGame footage/images © their respective owners.",
+  "tags": [
+    "escape from tarkov",
+    "tarkov",
+    "tarkov servers down",
+    "escape from tarkov maintenance",
+    "tarkov maintenance extended",
+    "tarkov compensation",
+    "escape from tarkov news",
+    "battlestate games",
+    "tarkov outage",
+    "eft",
+    "tarkov server status",
+    "extraction shooter",
+    "gaming news"
+  ],
+  "hashtags": [
+    "#escapefromtarkov",
+    "#tarkov",
+    "#battlestategames"
+  ],
+  "publish_at": "2026-12-14T14:00:00Z",
+  "scenes": [
+    {
+      "text": "Escape from Tarkov went offline with no return date.",
+      "trailer": true
+    },
+    {
+      "text": "On Sunday, December 13, Battlestate Games shut the servers for maintenance it expected to take about 6 hours.",
+      "search": "server room blinking lights dark"
+    },
+    {
+      "text": "Around four hours in, the studio extended it indefinitely.",
+      "trailer": true
+    },
+    {
+      "text": "Battlestate said extra measures were needed before the relaunch, and gave no cause.",
+      "search": "computer screen error code dark room"
+    },
+    {
+      "text": "Every player will get compensation for the downtime, in a form not yet announced.",
+      "trailer": true
+    },
+    {
+      "text": "The shutdown landed during Hold the Point, a Twitch Drops event running from December 11 to 18.",
+      "search": "streamer gaming setup neon dark"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "title": "EVE Online data breach exposes player names 🔓",
+  "hook": "EVE ONLINE BREACH",
+  "subject": "eveonline",
+  "trailer": {
+    "steam_appid": 8500
+  },
+  "description": "Have you turned on two-factor yet? 👇\n\nEVE Online developer Fenris Creations, formerly CCP Games, disclosed a data breach on December 11, 2026. Emails, usernames and character names were taken, plus full names and birth dates in some older records. Passwords and payment data were not exposed.\n\nSources: EVE Online security update (Dec 11, 2026), BleepingComputer (Dec 12, 2026), Kotaku, Gamereactor, SC Media\nGame footage/images © their respective owners.",
+  "tags": [
+    "eve online",
+    "eve online data breach",
+    "eve online hack",
+    "fenris creations",
+    "ccp games",
+    "eve online news",
+    "eve online security",
+    "eve vanguard",
+    "eve online leak",
+    "mmo data breach",
+    "eve online 2fa",
+    "gaming news"
+  ],
+  "hashtags": [
+    "#eveonline",
+    "#databreach",
+    "#mmo"
+  ],
+  "publish_at": "2026-12-14T23:00:00Z",
+  "scenes": [
+    {
+      "text": "EVE Online's developer confirmed a player data breach.",
+      "trailer": true
+    },
+    {
+      "text": "Fenris Creations, formerly CCP Games, says an internal login credential was taken from one of its websites on December 5.",
+      "search": "hacker keyboard dark screen code"
+    },
+    {
+      "text": "The studio caught it on December 9 and fixed it that day.",
+      "trailer": true
+    },
+    {
+      "text": "Emails, usernames and character names were taken, plus full names and birth dates in some older accounts.",
+      "search": "email inbox laptop screen"
+    },
+    {
+      "text": "Fenris warned the data could link a player's characters to each other by email.",
+      "trailer": true
+    },
+    {
+      "text": "Passwords and payment details were not exposed, and players are urged to turn on two-factor authentication.",
+      "search": "two factor authentication phone code"
+    }
+  ]
+}
