@@ -1,0 +1,56 @@
+{
+  "title": "Astro Bot and Mass Effect join PS Plus Extra 🎮",
+  "hook": "ASTRO BOT ON PS PLUS",
+  "subject": "psplus",
+  "trailer": {
+    "steam_appid": 1328670
+  },
+  "description": "Which one are you downloading first? 👇\n\nAstro Bot, Mass Effect Legendary Edition and Dynasty Warriors: Origins join the PlayStation Plus Extra catalog on December 15, 2026. Premium adds the original Ratchet & Clank and Tetris Forever. In the US, UK and Japan, LEGO Party!, Marvel Cosmic Invasion and Tales of the Shire follow on December 22.\n\nSources: PlayStation LifeStyle (Dec 14, 2026), GameSpot (Dec 9, 2026), KeenGamer, Player.One\nGame footage/images © their respective owners.",
+  "tags": [
+    "ps plus",
+    "ps plus extra",
+    "ps plus december 2026",
+    "ps plus premium",
+    "astro bot",
+    "astro bot ps plus",
+    "mass effect legendary edition",
+    "dynasty warriors origins",
+    "ratchet and clank ps plus",
+    "tetris forever",
+    "playstation plus game catalog",
+    "ps5 games",
+    "ps plus news"
+  ],
+  "hashtags": [
+    "#psplus",
+    "#astrobot",
+    "#masseffect"
+  ],
+  "publish_at": "2026-12-15T23:00:00Z",
+  "scenes": [
+    {
+      "text": "Astro Bot joined PS Plus Extra on December 15.",
+      "search": "playstation 5 controller close up"
+    },
+    {
+      "text": "Team Asobi's platformer won Game of the Year at The Game Awards in 2024.",
+      "search": "award trophy on stage spotlight"
+    },
+    {
+      "text": "Mass Effect Legendary Edition arrived the same day.",
+      "trailer": true
+    },
+    {
+      "text": "It bundles all 3 of Commander Shepard's campaigns with more than 40 DLC packs.",
+      "trailer": true
+    },
+    {
+      "text": "Dynasty Warriors: Origins is in too, and Premium members get Tetris Forever and the original Ratchet & Clank, now with rewind and quick save.",
+      "search": "gamer playing console living room"
+    },
+    {
+      "text": "In the US, LEGO Party! and Marvel Cosmic Invasion follow on December 22.",
+      "search": "colorful toy bricks close up"
+    }
+  ]
+}

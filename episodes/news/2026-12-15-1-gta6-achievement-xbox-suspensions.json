@@ -1,0 +1,75 @@
+{
+  "title": "GTA 6 achievement got Xbox players suspended 🚫",
+  "hook": "SUSPENDED BY AN ACHIEVEMENT",
+  "subject": "gta6",
+  "wiki": {
+    "site": "gta.fandom.com",
+    "page": "Grand Theft Auto VI",
+    "avoid": [
+      "fallguys",
+      "fall guys",
+      "logo",
+      "icon",
+      "twitter",
+      "x.png",
+      "announcement",
+      "gtav-",
+      "gtaiv",
+      "gta5",
+      "gtao",
+      "online",
+      "merch",
+      "collector"
+    ]
+  },
+  "description": "Do you share your achievements automatically? 👇\n\nXbox says some accounts were incorrectly suspended after a GTA 6 achievement with profanity in its name was automatically shared and reported by other players. Xbox Support announced a fix on December 14, 2026 and has started removing the suspensions.\n\nSources: Xbox Support statement (Dec 14, 2026), This Week in Videogames, TechSpot, Notebookcheck (Dec 14, 2026)\nGame images © Rockstar Games.",
+  "tags": [
+    "gta 6",
+    "gta vi",
+    "gta 6 achievement",
+    "gta 6 xbox ban",
+    "gta 6 xbox suspension",
+    "xbox suspended accounts",
+    "gta 6 chapter 2",
+    "xbox support",
+    "xbox ban",
+    "gta 6 news",
+    "grand theft auto 6",
+    "xbox news",
+    "tom warren"
+  ],
+  "hashtags": [
+    "#gta6",
+    "#xbox",
+    "#rockstargames"
+  ],
+  "publish_at": "2026-12-15T14:00:00Z",
+  "scenes": [
+    {
+      "text": "Xbox suspended players for finishing a GTA 6 chapter.",
+      "image": "Artwork GTAVI"
+    },
+    {
+      "text": "Completing Chapter 2 unlocks an achievement with profanity in its name, and you can't skip it.",
+      "image": "Vice City GTAVI",
+      "image_page": "Vice City (HD Universe)"
+    },
+    {
+      "text": "Many Xbox profiles share new achievements automatically. Other players reported those posts, and Xbox's systems handed out two-day suspensions.",
+      "search": "gamer holding xbox controller dark room"
+    },
+    {
+      "text": "Tom Warren, a journalist at The Verge, was one of the people hit.",
+      "search": "journalist typing laptop office night"
+    },
+    {
+      "text": "On December 14, Xbox Support said the accounts were \"incorrectly suspended\" and that a fix is in place.",
+      "search": "customer support headset computer screen"
+    },
+    {
+      "text": "It has started lifting the suspensions.",
+      "image": "Leonida GTAVI",
+      "image_page": "State of Leonida"
+    }
+  ]
+}
