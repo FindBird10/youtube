@@ -1,0 +1,80 @@
+{
+  "title": "How Commander Shepard became a Spectre in Mass Effect",
+  "angle": "origin",
+  "subject": "shepard",
+  "wiki": {
+    "site": "masseffect.fandom.com",
+    "page": "Commander Shepard",
+    "avoid": [
+      "andromeda",
+      "ryder",
+      "comic",
+      "concept",
+      "render",
+      "cosplay",
+      "figure",
+      "artwork",
+      "poster",
+      "cover",
+      "fan art",
+      "sketch",
+      "clone"
+    ]
+  },
+  "trailer": {
+    "steam_appid": 1328670
+  },
+  "description": "Which background did you pick for your Shepard? 👇\n\nHow one mission on Eden Prime turned Commander Shepard into the first human Spectre. Spoilers for Mass Effect.\n\nFan-made content. Not affiliated with or endorsed by BioWare or Electronic Arts. Game images © their respective owners.",
+  "tags": [
+    "mass effect",
+    "commander shepard",
+    "mass effect legendary edition",
+    "shepard mass effect",
+    "commander shepard story",
+    "commander shepard explained",
+    "mass effect lore",
+    "mass effect story",
+    "eden prime",
+    "nihlus",
+    "saren",
+    "first human spectre",
+    "mass effect 1 story"
+  ],
+  "hashtags": [
+    "#masseffect",
+    "#commandershepard",
+    "#masseffectlegendaryedition"
+  ],
+  "publish_at": "2026-12-16T18:00:00Z",
+  "scenes": [
+    {
+      "text": "Commander Shepard's job interview ended with the interviewer shot dead.",
+      "image": "Commander Shepard"
+    },
+    {
+      "text": "In 2183, a turian named Nihlus boarded the Normandy to judge whether Shepard could be the first human Spectre, an elite agent of the Citadel Council.",
+      "image": "Nihlus",
+      "image_page": "Nihlus Kryik"
+    },
+    {
+      "text": "On Eden Prime, Nihlus turned his back on a fellow Spectre, Saren Arterius, and Saren pulled the trigger.",
+      "image": "Saren",
+      "image_page": "Saren Arterius"
+    },
+    {
+      "text": "Then an alien beacon dragged in a squadmate. Shepard took their place, and saw a civilization wiped out.",
+      "image": "beacon",
+      "image_page": "Eden Prime"
+    },
+    {
+      "text": "Shepard woke up 15 hours later. Saren laughed at the vision before the Council.",
+      "image": "Citadel Council",
+      "image_page": "Citadel Council"
+    },
+    {
+      "text": "A recording saved by Tali proved his guilt, and Shepard got the job.",
+      "image": "Tali",
+      "image_page": "Tali'Zorah nar Rayya"
+    }
+  ]
+}

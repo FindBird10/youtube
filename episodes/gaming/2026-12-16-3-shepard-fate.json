@@ -1,0 +1,84 @@
+{
+  "title": "Does Commander Shepard survive Mass Effect 3?",
+  "angle": "fate",
+  "subject": "shepard",
+  "wiki": {
+    "site": "masseffect.fandom.com",
+    "page": "Commander Shepard",
+    "avoid": [
+      "andromeda",
+      "ryder",
+      "comic",
+      "concept",
+      "render",
+      "cosplay",
+      "figure",
+      "artwork",
+      "poster",
+      "cover",
+      "fan art",
+      "sketch",
+      "clone"
+    ]
+  },
+  "trailer": {
+    "steam_appid": 1328670
+  },
+  "description": "Destroy, Control or Synthesis: what did you choose? 👇\n\nCommander Shepard's last choice on the Citadel, and the short scene many players never unlocked. Spoilers for Mass Effect 3.\n\nFan-made content. Not affiliated with or endorsed by BioWare or Electronic Arts. Game images © their respective owners.",
+  "tags": [
+    "mass effect",
+    "commander shepard",
+    "mass effect legendary edition",
+    "shepard mass effect",
+    "commander shepard story",
+    "commander shepard explained",
+    "mass effect lore",
+    "mass effect story",
+    "mass effect 3",
+    "mass effect 3 ending",
+    "mass effect 3 ending explained",
+    "shepard breath scene",
+    "does shepard survive",
+    "destroy ending"
+  ],
+  "hashtags": [
+    "#masseffect",
+    "#commandershepard",
+    "#masseffect3"
+  ],
+  "publish_at": "2026-12-17T02:00:00Z",
+  "scenes": [
+    {
+      "text": "Whether Commander Shepard lives comes down to a single breath.",
+      "image": "Commander Shepard"
+    },
+    {
+      "text": "At the end of the Reaper war, Shepard reaches the Citadel with David Anderson, who once handed over the Normandy.",
+      "image": "Anderson",
+      "image_page": "David Anderson"
+    },
+    {
+      "text": "The Illusive Man is there too. Only Shepard walks away.",
+      "image": "Illusive Man",
+      "image_page": "Illusive Man"
+    },
+    {
+      "text": "The Catalyst appears as a boy the commander couldn't save on Earth, and it offers three choices.",
+      "image": "Catalyst",
+      "image_page": "Catalyst"
+    },
+    {
+      "text": "Controlling the Reapers or merging all life ends Shepard's. Destroying them also kills EDI and the geth.",
+      "image": "EDI",
+      "image_page": "EDI"
+    },
+    {
+      "text": "Pick Destroy in the Legendary Edition with 7,400 military strength, and an N7 chestplate moves in the rubble.",
+      "image": "Shepard N7 armor"
+    },
+    {
+      "text": "The game never shows who comes to dig.",
+      "image": "Commander Shepard"
+    }
+  ]
+}
