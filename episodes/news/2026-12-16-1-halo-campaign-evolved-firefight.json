@@ -1,0 +1,78 @@
+{
+  "title": "Halo: Campaign Evolved gets Firefight for free 🔥",
+  "hook": "FIREFIGHT IS BACK",
+  "subject": "halo",
+  "wiki": {
+    "site": "halo.fandom.com",
+    "page": "John-117",
+    "avoid": [
+      "tv show",
+      "tv series",
+      "paramount",
+      "concept",
+      "comic",
+      "fortnite",
+      "lego",
+      "halo wars",
+      "novel",
+      "cover"
+    ]
+  },
+  "trailer": {
+    "steam_appid": 2806050
+  },
+  "description": "Which Firefight mode are you playing first? 👇\n\nHalo: Campaign Evolved's free Firefight Winter Update launched on December 15, 2026 for Xbox Series X|S, PS5 and PC. It adds nine Firefight modes, ten arenas, Theater and Campaign Scoring.\n\nSources: Halo Waypoint (Dec 15, 2026), Xbox Wire (Dec 14, 2026)\nGame footage/images © their respective owners.",
+  "tags": [
+    "halo",
+    "halo campaign evolved",
+    "halo firefight",
+    "halo campaign evolved firefight",
+    "firefight winter update",
+    "halo news",
+    "halo update",
+    "halo ps5",
+    "halo theater mode",
+    "halo combat evolved remake",
+    "halo studios",
+    "master chief",
+    "xbox news"
+  ],
+  "hashtags": [
+    "#halo",
+    "#halocampaignevolved",
+    "#firefight"
+  ],
+  "publish_at": "2026-12-16T14:00:00Z",
+  "scenes": [
+    {
+      "text": "Firefight just landed in Halo: Campaign Evolved.",
+      "image": "Master Chief",
+      "search": "sci-fi soldier armor helmet"
+    },
+    {
+      "text": "The free update went live December 15 on Xbox, PlayStation 5 and PC, with nine modes and ten arenas.",
+      "trailer": true,
+      "search": "sci-fi battlefield smoke"
+    },
+    {
+      "text": "Up to four players hold off the waves. Classic runs three rounds of five, while Unlimited has no finish line.",
+      "trailer": true,
+      "search": "friends playing video game controllers"
+    },
+    {
+      "text": "Watch for the Floodified Zealot, a new enemy swinging an Energy Sword.",
+      "trailer": true,
+      "search": "dark sci-fi corridor lights"
+    },
+    {
+      "text": "Theater mode arrived too, along with 27 new achievements.",
+      "trailer": true,
+      "search": "gamer playing console dark room"
+    },
+    {
+      "text": "Firefight debuted in 2009's Halo 3: ODST, so Master Chief's first story never had it until now.",
+      "trailer": true,
+      "search": "space ring planet stars"
+    }
+  ]
+}
