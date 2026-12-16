@@ -1,0 +1,69 @@
+{
+  "title": "The night the mountains walked in China ⛰️",
+  "hook": "THE MOUNTAINS WALKED",
+  "format": "dark-history",
+  "subject": "loess",
+  "emphasis": [
+    "walked",
+    "three-quarters of a mile",
+    "200,000"
+  ],
+  "description": "Would you live on a hillside like that? 👇\n\nThe Haiyuan (Gansu or Kansu) earthquake struck northern China on December 16, 1920, 106 years ago today. Landslides in deep loess soil buried villages, though a 2021 study found collapsing homes and caves killed far more people. Death toll estimates run from about 200,000 to more than 270,000, and accounts differ on how far the road traveled.\n\nSources: Close and McCormick, Where the Mountains Walked, National Geographic (May 1922), as summarized by National Geographic Society Collectors Corner; Xu et al., Landslides of the 1920 Haiyuan earthquake, Landslides 18 (2021), Durham University; Verisk, The 1920 Haiyuan Earthquake; DisasterHistory.org, Haiyuan earthquake, 1920",
+  "tags": [
+    "haiyuan earthquake",
+    "1920 haiyuan earthquake",
+    "gansu earthquake 1920",
+    "kansu earthquake",
+    "where the mountains walked",
+    "deadliest earthquakes in history",
+    "landslides china",
+    "loess plateau",
+    "december 16 1920",
+    "china earthquake history",
+    "yaodong cave houses",
+    "dark history"
+  ],
+  "hashtags": [
+    "#earthquake",
+    "#history",
+    "#china"
+  ],
+  "publish_at": "2026-12-17T00:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Loess Plateau"
+  },
+  "scenes": [
+    {
+      "text": "The mountains walked. That's how villagers put it.",
+      "image": "Loess landscape china",
+      "search": "eroded yellow hills aerial"
+    },
+    {
+      "text": "On December 16, 1920, an earthquake hit Haiyuan, in northern China, and whole hillsides let go.",
+      "image": "China Loess Plateau",
+      "search": "landslide hillside aerial"
+    },
+    {
+      "text": "One slide carried a road three-quarters of a mile with its poplars upright. Even the birds nesting in them were fine, National Geographic reported.",
+      "search": "poplar trees road"
+    },
+    {
+      "text": "Three men rode another across a valley, house and orchard included.",
+      "image": "Loess Plateau",
+      "image_page": "Loess",
+      "search": "dry valley hills aerial"
+    },
+    {
+      "text": "Many families lived in caves dug into the soil. More than 200,000 people died.",
+      "image": "Yaodong",
+      "image_page": "Yaodong",
+      "search": "cave house china"
+    },
+    {
+      "text": "Far away in Norway, 3 fjords began to slosh.",
+      "nasa": "Norway fjords",
+      "search": "norway fjord aerial"
+    }
+  ]
+}
