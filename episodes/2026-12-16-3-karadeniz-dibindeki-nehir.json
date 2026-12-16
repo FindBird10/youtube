@@ -1,0 +1,61 @@
+{
+  "title": "Karadeniz'in dibinde dev bir nehir akıyor 🌊",
+  "format": "turkiye-gizem",
+  "subject": "sea",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Black Sea undersea river"
+  },
+  "description": "Sence denizin dibinde bir nehir nasıl akabilir? 👇\n\nİstanbul Boğazı'ndan Karadeniz'e geçen tuzlu Akdeniz suyu, deniz tabanında 60 kilometre uzunluğunda bir denizaltı nehri oluşturuyor. Leeds Üniversitesi'nden araştırmacılar nehri Autosub3 adlı robotla ölçtü.\n\nKaynak: University of Leeds (2019), Hydro International (Undersea River Discovery), Live Science (Flow of Vast Undersea River Revealed), Wikipedia (Black Sea undersea river)",
+  "tags": [
+    "karadeniz",
+    "karadeniz'in altındaki nehir",
+    "denizaltı nehri",
+    "istanbul boğazı",
+    "boğaz akıntısı",
+    "karadeniz gizemi",
+    "karadeniz'in dibi",
+    "boğazın altındaki nehir",
+    "deniz altı keşifleri",
+    "türkiye gizemleri",
+    "doğa olayları",
+    "okyanus gizemleri"
+  ],
+  "hashtags": [
+    "#karadeniz",
+    "#istanbulboğazı",
+    "#doğa"
+  ],
+  "publish_at": "2026-12-16T20:30:00Z",
+  "scenes": [
+    {
+      "text": "Karadeniz'in dibinde şelaleleri olan bir nehir akıyor.",
+      "image": "Black Sea",
+      "search": "underwater canyon dark blue"
+    },
+    {
+      "text": "Kaynağı İstanbul Boğazı: Akdeniz'den gelen tuzlu su daha ağır olduğu için Karadeniz'e girince dibe çöküyor.",
+      "image": "Bosphorus",
+      "image_page": "Bosporus",
+      "search": "bosphorus istanbul aerial"
+    },
+    {
+      "text": "60 kilometre boyunca, yer yer 35 metre derinliğinde ve 1 kilometre genişliğinde bir yatakta ilerliyor.",
+      "search": "deep sea floor underwater"
+    },
+    {
+      "text": "Leeds Üniversitesi'nden Dan Parsons'ın ekibi onu 7 metrelik robot Autosub3 ile ölçtü.",
+      "search": "underwater robot submarine"
+    },
+    {
+      "text": "Saniyede 22 bin metreküp su taşıyor, yani Ren Nehri'nin 10 katı; karada aksaydı dünyanın en büyük altıncı nehri olurdu.",
+      "search": "powerful river rapids aerial"
+    },
+    {
+      "text": "Virajlarında su, karadaki nehirlerin tersi yönde burgu yapıyor ve Boğaz vapurlarından bakan kimse onu göremiyor.",
+      "image": "Bosphorus",
+      "image_page": "Bosporus",
+      "search": "istanbul ferry bosphorus sunset"
+    }
+  ]
+}
