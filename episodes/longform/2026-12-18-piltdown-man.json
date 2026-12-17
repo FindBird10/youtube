@@ -1,0 +1,295 @@
+{
+  "title": "Piltdown Man: Who Built the Fake That Fooled Science?",
+  "case_no": 19,
+  "case_title": "The Piltdown Man Hoax",
+  "case_meta": "Piltdown, East Sussex · 1912–1953",
+  "status": "DISPUTED",
+  "subject": "piltdown",
+  "fallback_search": "old museum archive shelves",
+  "description": "Did Charles Dawson act alone, or did someone help him? 👇\n\nOn 18 December 1912, British scientists presented the skull of the \"earliest Englishman\", found in a Sussex gravel pit. It took 41 years to prove that it was a human skull joined to the jaw of an orangutan, stained brown and filed by hand. This case file follows the finds, the doubters, the 1953 exposure, the suspects and the 2016 study that points to one forger, and the questions it leaves open.\n\nSources: Natural History Museum, London; British Geological Survey (Earthwise), \"Piltdown Man forgery\"; De Groote et al., Royal Society Open Science (2016); C. Stringer, Nature (2012); H. Gee, Nature (1996); Nature (30 July 1938); Linda Hall Library; J. Farrant, Sussex Archaeological Collections 151 (2013); Bournemouth University (Miles Russell); PBS; Wikipedia, \"Piltdown Man\" and \"Charles Dawson\".",
+  "tags": [
+    "piltdown man",
+    "piltdown man hoax",
+    "piltdown man explained",
+    "charles dawson",
+    "arthur smith woodward",
+    "missing link hoax",
+    "scientific fraud",
+    "greatest scientific hoax",
+    "fake fossil",
+    "human evolution hoax",
+    "natural history museum",
+    "martin hinton",
+    "teilhard de chardin",
+    "history mystery documentary"
+  ],
+  "hashtags": [
+    "#piltdownman",
+    "#hoax",
+    "#history"
+  ],
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Piltdown Man"
+  },
+  "thumbnail": {
+    "text": "THE SKULL WAS HALF ORANGUTAN",
+    "highlight": "ORANGUTAN",
+    "image": "piltdown"
+  },
+  "chapters": [
+    {
+      "title": "White Bone",
+      "scenes": [
+        {
+          "text": "Kenneth Oakley set his drill against a jawbone in London and pressed. The surface was dark brown, the colour of something very old. Underneath, the bone was pure white.",
+          "search": "laboratory drill close up",
+          "card": "London · 1953"
+        },
+        {
+          "text": "That jaw belonged to Piltdown Man, the earliest Englishman, supposedly half a million years old. It had been in the textbooks for about four decades.",
+          "image": "piltdown"
+        },
+        {
+          "text": "Bone that has lain in the ground for that long changes all the way through. This one had only changed on the outside, as if somebody had dyed it.",
+          "search": "old bone macro dark"
+        },
+        {
+          "text": "Somebody had. The skull was human and probably medieval. The jaw came from an orangutan. And the teeth had been shaped with a file.",
+          "image": "orangutan",
+          "image_page": "Bornean orangutan"
+        },
+        {
+          "text": "Piltdown Man was built by hand, by a person who knew exactly what Britain's leading scientists hoped to find. He, or they, never confessed.",
+          "search": "dark workshop hands tools"
+        }
+      ]
+    },
+    {
+      "title": "The Wizard of Sussex",
+      "scenes": [
+        {
+          "text": "Charles Dawson was a solicitor in the small Sussex town of Uckfield. Fossils were his hobby, and he was remarkably lucky with them. A local paper called him the Wizard of Sussex.",
+          "image": "dawson",
+          "image_page": "Charles Dawson",
+          "card": "Uckfield, Sussex · 1909"
+        },
+        {
+          "text": "He had no university degree, but he had been a Fellow of the Geological Society since 1885. The Natural History Museum made him an honorary collector, and an extinct mammal carried his name.",
+          "search": "fossil collection museum drawer"
+        },
+        {
+          "text": "It was not enough for him. In 1909 he wrote to his friend Arthur Smith Woodward, the museum's Keeper of Geology, that he was waiting for the big find, \"which never seems to come along.\"",
+          "image": "woodward",
+          "image_page": "Arthur Smith Woodward"
+        },
+        {
+          "text": "By his own account, the find had already begun. Around 1908, at a farm called Barkham Manor, he saw workmen digging gravel to mend a road, and asked them to watch for fossils.",
+          "search": "english farm country lane"
+        },
+        {
+          "text": "One of them, he said, handed him a thick, dark piece of human skull. In the autumn of 1911 he picked up more of it from the same gravel.",
+          "search": "gravel pit digging shovel"
+        },
+        {
+          "text": "He told Woodward about it by letter on the 14th of February, 1912. The skull, he wrote, would rival Homo heidelbergensis, the famous ancient jaw that German scientists had described a few years earlier.",
+          "image": "mauer",
+          "image_page": "Homo heidelbergensis"
+        },
+        {
+          "text": "In May he delivered the pieces in person. Woodward later remembered the words that came with them. \"How's that for Heidelberg?\"",
+          "search": "wrapped parcel old wooden table"
+        }
+      ]
+    },
+    {
+      "title": "Four Seasons of Digging",
+      "scenes": [
+        {
+          "text": "On the 2nd of June, 1912, three men began to search the gravel with a hired labourer. Dawson, Woodward, and a young French priest with a passion for fossils, Pierre Teilhard de Chardin.",
+          "image": "teilhard",
+          "image_page": "Pierre Teilhard de Chardin",
+          "card": "Barkham Manor · 2 June 1912"
+        },
+        {
+          "text": "That summer gave them more skull, stone tools, the teeth of extinct animals, and half of a lower jaw. The jaw looked like an ape's, except for two molars worn flat, the way human teeth wear.",
+          "search": "archaeology excavation brush soil"
+        },
+        {
+          "text": "The parts that would have settled the matter were gone. The jaw had broken off just where it should have met the skull, so nobody could test whether the two really fitted together.",
+          "search": "skull fragments archaeology table"
+        },
+        {
+          "text": "On the 18th of December, 1912, the hall of the Geological Society in London was ready for an announcement. Woodward presented a new species, Eoanthropus dawsoni. Dawson's dawn man.",
+          "image": "burlington",
+          "image_page": "Burlington House",
+          "card": "Burlington House, London · 18 December 1912"
+        },
+        {
+          "text": "Here was a large human brain above the jaw of an ape, which is what many British experts expected an ancestor to look like. The anatomist Arthur Keith called it by far the most important find ever made in England.",
+          "image": "keith",
+          "image_page": "Arthur Keith"
+        },
+        {
+          "text": "Woodward's model still needed a canine tooth, and nobody knew for certain what it should look like. On the 30th of August, 1913, Teilhard bent over the gravel and picked one up.",
+          "search": "sifting gravel hands"
+        },
+        {
+          "text": "The next year brought a slab of elephant bone, carved to a blunt end. Everyone noticed what it resembled. The earliest Englishman appeared to have owned a cricket bat.",
+          "search": "old cricket bat"
+        }
+      ]
+    },
+    {
+      "title": "The Doubters",
+      "scenes": [
+        {
+          "text": "Not everybody was convinced. David Waterston, an anatomist at King's College London, said almost at once that the jaw was identical to a chimpanzee's, and did not belong with a human skull.",
+          "search": "vintage anatomy book pages",
+          "card": "London · 1913"
+        },
+        {
+          "text": "In Washington, Gerrit Miller of the Smithsonian reached the same view in 1915. Deliberate malice, he wrote, could hardly have done better than chance at breaking the bones so that nobody could be sure.",
+          "search": "museum archive drawers"
+        },
+        {
+          "text": "He was describing a forgery without quite believing in one. Then Dawson produced the answer to every critic, a second Piltdown Man.",
+          "search": "foggy ploughed field morning"
+        },
+        {
+          "text": "\"I believe we are in luck again,\" he wrote in January 1915. He had pieces of another skull from a ploughed field about two miles away, and by July a molar to match.",
+          "search": "handwritten letter ink pen"
+        },
+        {
+          "text": "One chance meeting of a human skull and an ape's jaw was possible. Two seemed absurd. In 1921 Henry Fairfield Osborn, who ran the American Museum of Natural History, declared that they belonged together.",
+          "image": "osborn",
+          "image_page": "Henry Fairfield Osborn"
+        },
+        {
+          "text": "By then nobody could ask Dawson exactly where that field was. He died on the 10th of August, 1916, aged fifty-two. Woodward had never been given the precise spot.",
+          "image": "dawson",
+          "image_page": "Charles Dawson"
+        },
+        {
+          "text": "Woodward retired, moved to Sussex, and went on digging at Piltdown summer after summer, until his sight failed. He found nothing of importance. Without Dawson, the gravel was only gravel.",
+          "image": "woodward",
+          "image_page": "Arthur Smith Woodward"
+        }
+      ]
+    },
+    {
+      "title": "The Filed Teeth",
+      "scenes": [
+        {
+          "text": "In July 1938 Arthur Keith unveiled a stone at Barkham Manor. The name of Charles Dawson, he told the crowd, was certain of remembrance.",
+          "search": "stone monument english countryside",
+          "card": "Barkham Manor · 23 July 1938"
+        },
+        {
+          "text": "Meanwhile, real ancestors were turning up in Africa and Asia, and they had it the other way round. Small brains, with teeth much closer to our own. Piltdown Man fitted nothing.",
+          "image": "taung",
+          "image_page": "Taung Child"
+        },
+        {
+          "text": "Kenneth Oakley's first test, in 1949, measured fluorine, which bones soak up from groundwater over time. The remains could be no more than fifty thousand years old. That made them odder, not false.",
+          "search": "chemistry laboratory test tubes"
+        },
+        {
+          "text": "In 1953 an Oxford anthropologist, Joseph Weiner, tried a simpler idea. He took a chimpanzee's teeth, filed them flat and stained them brown. They looked uncomfortably familiar.",
+          "search": "metal file workbench close up"
+        },
+        {
+          "text": "Oakley put the originals under the microscope and found the scratches of an abrasive. The canine had been coated with paint, a shade that artists buy under the name Vandyke brown.",
+          "search": "scientist microscope vintage"
+        },
+        {
+          "text": "The Times reported an elaborate hoax on the 21st of November. That same day, Weiner and Oakley called on Arthur Keith, who was eighty-seven, to tell him in person.",
+          "image": "keith",
+          "image_page": "Arthur Keith"
+        },
+        {
+          "text": "\"You may be right, Weiner, and I must accept it,\" he said, \"but it will take me a little while to adjust to it.\"",
+          "search": "old man armchair window light"
+        },
+        {
+          "text": "The government had some adjusting to do as well. Eighteen months before, it had made the gravel pit a national nature reserve. That status was later revoked.",
+          "search": "overgrown field fence england"
+        }
+      ]
+    },
+    {
+      "title": "Twenty Suspects",
+      "scenes": [
+        {
+          "text": "More than twenty people have been accused since. One is Arthur Conan Doyle, the creator of Sherlock Holmes, who lived near the site and knew Dawson. The case against him leans on supposed clues in his novel The Lost World.",
+          "image": "doyle",
+          "image_page": "Arthur Conan Doyle"
+        },
+        {
+          "text": "Teilhard has been a suspect too, because he found that convenient canine. The biologist Stephen Jay Gould believed the young priest was in on it. There is no direct proof that he was.",
+          "image": "teilhard",
+          "image_page": "Pierre Teilhard de Chardin"
+        },
+        {
+          "text": "Martin Hinton is a harder case. He was a zoologist at the museum, and he had quarrelled with Woodward over pay. In the 1970s a trunk with his initials was found in the museum's loft.",
+          "search": "old travel trunk attic",
+          "card": "Natural History Museum · 1970s"
+        },
+        {
+          "text": "At the bottom were bones and teeth, carved and stained much like the ones from Piltdown. Some researchers read that as a confession. Others think Hinton was working out how the trick had been done.",
+          "search": "old bones wooden box"
+        },
+        {
+          "text": "Which leaves Dawson. The archaeologist Miles Russell went through his earlier discoveries and judged at least thirty-eight of them to be obvious fakes, among them a Roman statuette and fossil teeth worn down with a file.",
+          "image": "dawson",
+          "image_page": "Charles Dawson"
+        },
+        {
+          "text": "Not all of that list is settled, and a museum specialist who examined the fossil teeth saw no sign of filing. Still, every Piltdown find was made with Dawson there, or reported by him alone.",
+          "search": "magnifying glass old documents"
+        }
+      ]
+    },
+    {
+      "title": "One Orangutan",
+      "scenes": [
+        {
+          "text": "In 2016 a team led by Isabelle De Groote published the closest examination yet. DNA and the shape of the teeth pointed to one animal, an orangutan whose nearest relatives live in Borneo.",
+          "image": "orangutan",
+          "image_page": "Bornean orangutan",
+          "card": "Liverpool and London · 10 August 2016"
+        },
+        {
+          "text": "Its teeth were at both sites, the gravel pit and the field that only Dawson could identify. The same pair of hands, it seems, had made both Piltdown Men.",
+          "search": "ct scan computer screen laboratory"
+        },
+        {
+          "text": "Scans showed how it was done. The bones had been packed with gravel probably to make them as heavy as real fossils, and the holes were plugged with little pebbles, held in place by dental putty.",
+          "search": "small pebbles macro"
+        },
+        {
+          "text": "It was not even neat work. The putty set too quickly, and some of the teeth cracked while they were being filed. For forty years the flaws sat in a museum, where many visiting scholars were handed plaster casts.",
+          "search": "plaster skull cast museum"
+        },
+        {
+          "text": "The study named Dawson as the likely forger, a hundred years to the day after he died. He had hoped to join the Royal Society, and that election never came.",
+          "image": "piltdown"
+        },
+        {
+          "text": "Its authors also left a door open. Whether he acted alone, they wrote, is uncertain. Hinton's trunk has never been fully explained, and neither has that carved cricket bat.",
+          "search": "museum storage corridor dark"
+        },
+        {
+          "text": "Woodward never learned any of it. He dictated his last book, The Earliest Englishman, near the end of his life, and died in 1944, still certain of his friend's discovery.",
+          "image": "woodward",
+          "image_page": "Arthur Smith Woodward"
+        },
+        {
+          "text": "The truth had been there all along, just beneath the brown stain, waiting for someone to drill into the jaw and see white bone.",
+          "search": "dark museum display case light"
+        }
+      ]
+    }
+  ],
+  "publish_at": "2026-12-18T20:00:00Z"
+}
