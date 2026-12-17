@@ -1,0 +1,69 @@
+{
+  "title": "The day the Sun blew up a minefield ☀️",
+  "hook": "THE SUN SET THEM OFF",
+  "format": "dark-history",
+  "subject": "mine",
+  "emphasis": [
+    "30 seconds",
+    "14.6 hours",
+    "Sun"
+  ],
+  "description": "What would a storm like this break today? 👇\n\nOn August 4, 1972, US Navy mines off North Vietnam went off with no obvious trigger. A declassified Navy report gave a high degree of probability to a solar storm, and a 2018 paper in Space Weather backed it. The photo of a mine exploding was taken in Haiphong Harbor in March 1973, during the US operation that cleared the minefields.\n\nSources: Knipp et al., Space Weather (2018), as reported by NCAR/UCAR News, Scientific American and The Conversation (Brett Carter, RMIT); NASA Scientific Visualization Studio, How NASA Will Protect Astronauts From Space Radiation (2019)",
+  "tags": [
+    "august 1972 solar storm",
+    "solar storm sea mines",
+    "solar storm vietnam war",
+    "sun detonated mines",
+    "operation pocket money",
+    "haiphong harbor mines",
+    "magnetic sea mines",
+    "coronal mass ejection",
+    "solar flare 1972",
+    "apollo 16 apollo 17 solar storm",
+    "space weather history",
+    "vietnam war mystery",
+    "dark history"
+  ],
+  "hashtags": [
+    "#solarstorm",
+    "#history",
+    "#sun"
+  ],
+  "publish_at": "2026-12-18T00:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Operation End Sweep"
+  },
+  "scenes": [
+    {
+      "text": "The sea exploded 20 times in 30 seconds.",
+      "image": "mine exploding explosion Haiphong Harbor",
+      "search": "underwater explosion sea surface"
+    },
+    {
+      "text": "On August 4, 1972, a US aircrew off North Vietnam watched American mines go off. They were built to sense a passing ship's magnetism.",
+      "image": "Task Force 78 ships Gulf of Tonkin",
+      "search": "military aircraft over ocean"
+    },
+    {
+      "text": "11 days later, Admiral Bernard Clarey asked if the Sun did it.",
+      "image": "Sea Stallion CH-53 minesweeping",
+      "search": "navy ship at sea"
+    },
+    {
+      "text": "A solar eruption had reached Earth in a record 14.6 hours, not the usual 2 or 3 days.",
+      "nasa": "SDO coronal mass ejection",
+      "search": "sun solar surface"
+    },
+    {
+      "text": "It had very probably tripped them, the Navy concluded.",
+      "image": "Washtenaw County minesweeper",
+      "search": "stormy ocean waves"
+    },
+    {
+      "text": "Apollo 16 was home and Apollo 17 hadn't left, so nobody was up there.",
+      "nasa": "Apollo 16 lunar surface",
+      "search": "moon surface space"
+    }
+  ]
+}

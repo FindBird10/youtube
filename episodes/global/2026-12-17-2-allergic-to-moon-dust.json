@@ -1,0 +1,65 @@
+{
+  "title": "The astronaut who was allergic to the Moon 🤧",
+  "hook": "ALLERGIC TO THE MOON",
+  "format": "body",
+  "subject": "astronaut",
+  "emphasis": [
+    "sneeze",
+    "12",
+    "90 percent"
+  ],
+  "description": "Would you still take your helmet off? 👇\n\nWhy did Moon dust make Apollo astronauts sick? Harrison Schmitt called it lunar dust hay fever during Apollo 17, 54 years ago this month. ESA says all 12 moonwalkers had symptoms. The lung cell result comes from a 2018 lab study that used dust made to mimic lunar soil, not real Moon dust.\n\nSources: European Space Agency, The toxic side of the Moon (2018); Stony Brook Medicine, Breathing Lunar Dust Could Pose Health Risk to Future Astronauts (2018); Smithsonian Magazine (2018); Mental Floss, The Apollo Astronaut Who Was Allergic to the Moon",
+  "tags": [
+    "moon dust",
+    "lunar hay fever",
+    "allergic to the moon",
+    "harrison schmitt",
+    "apollo 17",
+    "is moon dust toxic",
+    "what happens if you breathe moon dust",
+    "lunar dust lungs",
+    "moon dust dangerous",
+    "apollo astronauts sick",
+    "artemis moon dust",
+    "human body in space",
+    "space facts"
+  ],
+  "hashtags": [
+    "#moon",
+    "#apollo17",
+    "#nasa"
+  ],
+  "publish_at": "2026-12-17T20:00:00Z",
+  "scenes": [
+    {
+      "text": "One breath of the Moon could make you sneeze.",
+      "nasa": "Apollo 17 Schmitt lunar surface",
+      "search": "astronaut on moon surface"
+    },
+    {
+      "text": "In December 1972, Harrison Schmitt took off his helmet inside the Apollo 17 lander. His eyes reddened and his sinuses clogged.",
+      "nasa": "Apollo 17 lunar module",
+      "search": "astronaut helmet close up"
+    },
+    {
+      "text": "\"I didn't know I had lunar dust hay fever,\" he radioed.",
+      "nasa": "Apollo 17 mission control",
+      "search": "mission control room"
+    },
+    {
+      "text": "All 12 moonwalkers got symptoms. Never worn by wind or water, Moon dust stays sharp as glass.",
+      "nasa": "Apollo lunar soil sample",
+      "search": "grey dust close up"
+    },
+    {
+      "text": "It chewed through layers of Schmitt's boot.",
+      "nasa": "Apollo 17 astronaut dust spacesuit",
+      "search": "moon dust footprint"
+    },
+    {
+      "text": "In a 2018 Stony Brook study, imitation Moon dust killed up to 90 percent of lung cells.",
+      "nasa": "lunar dust laboratory",
+      "search": "laboratory cells microscope"
+    }
+  ]
+}
