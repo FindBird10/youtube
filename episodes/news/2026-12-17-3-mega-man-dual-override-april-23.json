@@ -1,0 +1,78 @@
+{
+  "title": "Mega Man: Dual Override launches April 23 for $39.99 🤖",
+  "hook": "MEGA MAN IS BACK",
+  "subject": "megaman",
+  "trailer": {
+    "steam_appid": 4223290
+  },
+  "wiki": {
+    "site": "megaman.fandom.com",
+    "page": "Mega Man: Dual Override",
+    "avoid": [
+      "logo",
+      "icon",
+      "twitter",
+      "x.png",
+      "archie",
+      "comic",
+      "cartoon",
+      "card",
+      "amiibo"
+    ]
+  },
+  "description": "Mega Man or Proto Man first? 👇\n\nCapcom confirmed the Mega Man: Dual Override release date during its Mega Man Anniversary Special: April 23, 2027 on PS5, PS4, Xbox, PC and Switch systems. The standard edition costs $39.99 and the Deluxe Edition $49.99.\n\nSources: Siliconera (Dec 16, 2026), Player.One (Dec 16, 2026), Bleeding Cool (Dec 16, 2026)\nGame footage/images © their respective owners.",
+  "tags": [
+    "mega man",
+    "mega man dual override",
+    "mega man dual override release date",
+    "mega man 2027",
+    "new mega man game",
+    "proto man",
+    "mega man news",
+    "megaman",
+    "capcom",
+    "capcom news",
+    "sand woman",
+    "build men",
+    "magnet man",
+    "mega man ps5"
+  ],
+  "hashtags": [
+    "#megaman",
+    "#capcom",
+    "#dualoverride"
+  ],
+  "publish_at": "2026-12-17T23:00:00Z",
+  "scenes": [
+    {
+      "text": "Mega Man returns on April 23, 2027.",
+      "trailer": true,
+      "search": "blue neon robot lights"
+    },
+    {
+      "text": "Capcom dated Dual Override during an anniversary stream on December 16. The standard edition costs $39.99.",
+      "trailer": true,
+      "search": "retro video game controller close up"
+    },
+    {
+      "text": "Proto Man is playable this time. His Override form calls back to Break Man, his disguise in Mega Man 3.",
+      "search": "red robot toy close up",
+      "image": "Proto Man",
+      "image_page": "Proto Man"
+    },
+    {
+      "text": "Two new bosses showed up too. Sand Woman flips you upside down, and Build Men are brothers who can combine.",
+      "trailer": true,
+      "search": "sand hourglass close up"
+    },
+    {
+      "text": "Magnet Man is back as well, homing missiles included.",
+      "trailer": true,
+      "search": "sparks factory machine dark"
+    },
+    {
+      "text": "The series turns 40 in December 2027, eight months after launch.",
+      "search": "retro arcade neon room"
+    }
+  ]
+}

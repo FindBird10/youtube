@@ -1,0 +1,75 @@
+{
+  "title": "Squadron 42 finally has a release date: June 30 🚀",
+  "hook": "SQUADRON 42 HAS A DATE",
+  "subject": "squadron42",
+  "trailer": {
+    "steam_appid": 4045720
+  },
+  "wiki": {
+    "site": "starcitizen.fandom.com",
+    "page": "Squadron 42",
+    "avoid": [
+      "logo",
+      "icon",
+      "twitter",
+      "x.png",
+      "patch",
+      "insignia",
+      "roundel"
+    ]
+  },
+  "description": "Will you be there on day one? 👇\n\nCloud Imperium Games has set the Squadron 42 release date: June 30, 2027 on PC, via Steam and the RSI platform. Star Citizen's single-player campaign launches with full VR support and a cast including Mark Hamill, Gary Oldman and Gillian Anderson.\n\nSources: GamesBeat (Dec 16, 2026), Wccftech (Dec 16, 2026), KeenGamer (Dec 17, 2026)\nGame footage/images © their respective owners.",
+  "tags": [
+    "squadron 42",
+    "squadron 42 release date",
+    "squadron 42 june 30",
+    "squadron 42 2027",
+    "squadron 42 vr",
+    "squadron 42 trailer",
+    "squadron 42 news",
+    "star citizen",
+    "star citizen news",
+    "cloud imperium games",
+    "chris roberts",
+    "mark hamill game",
+    "space sim",
+    "pc games 2027"
+  ],
+  "hashtags": [
+    "#squadron42",
+    "#starcitizen",
+    "#pcgaming"
+  ],
+  "publish_at": "2026-12-17T14:00:00Z",
+  "scenes": [
+    {
+      "text": "Squadron 42 launches on June 30, 2027.",
+      "trailer": true,
+      "search": "spaceship flying through space nebula"
+    },
+    {
+      "text": "Cloud Imperium Games locked in the date on December 16, more than 14 years after announcing it alongside Star Citizen.",
+      "search": "space station orbit planet",
+      "image": "Squadron 42"
+    },
+    {
+      "text": "It's a single-player campaign set in 2945, and Chris Roberts says it runs over 40 hours.",
+      "trailer": true,
+      "search": "spaceship cockpit view stars"
+    },
+    {
+      "text": "You're a Navy recruit on a capital ship, next to Mark Hamill, Gary Oldman and Gillian Anderson.",
+      "trailer": true,
+      "search": "astronaut helmet portrait dark"
+    },
+    {
+      "text": "Full VR support is in from day one.",
+      "search": "person wearing vr headset dark room"
+    },
+    {
+      "text": "It's only coming to PC, and there's no price yet.",
+      "trailer": true,
+      "search": "galaxy stars deep space"
+    }
+  ]
+}
