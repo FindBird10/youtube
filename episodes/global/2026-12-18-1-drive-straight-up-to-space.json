@@ -1,0 +1,65 @@
+{
+  "title": "What if you drove straight up into space? 🚗",
+  "hook": "DRIVE STRAIGHT UP",
+  "format": "what-if",
+  "subject": "atmosphere",
+  "emphasis": [
+    "an hour",
+    "boil",
+    "17,500 mph"
+  ],
+  "description": "How far up would you make it before turning back? 👇\n\nHow long would it take to drive to space? At 60 mph straight up, the 100-kilometer Kármán line is about an hour away, a point astronomer Fred Hoyle made in The Observer in 1979. Around 19 kilometers up, the Armstrong limit, air pressure is so low that water boils at body temperature. Reaching space is the easy part: the Space Station stays up by moving at about 17,500 mph.\n\nSources: BBC Science Focus, If you could drive a car upwards at 60mph, how long would it take to get to the Moon? (2019); Verticality, Fred Hoyle quote (citing The Observer, 1979); Wikipedia, Armstrong limit; NASA, International Space Station Facts and Figures",
+  "tags": [
+    "drive to space",
+    "how long to drive to space",
+    "how far away is space",
+    "karman line",
+    "fred hoyle space quote",
+    "armstrong limit",
+    "what if you drove to space",
+    "where does space begin",
+    "edge of space",
+    "100 km space",
+    "how fast is the iss",
+    "orbital speed",
+    "what if"
+  ],
+  "hashtags": [
+    "#space",
+    "#earth",
+    "#whatif"
+  ],
+  "publish_at": "2026-12-18T16:00:00Z",
+  "scenes": [
+    {
+      "text": "Drive straight up, and space is an hour away.",
+      "nasa": "Earth limb atmosphere from ISS",
+      "search": "earth atmosphere from space"
+    },
+    {
+      "text": "Astronomer Fred Hoyle said it in 1979: space is only an hour's drive, straight up.",
+      "nasa": "thin blue line atmosphere earth horizon",
+      "search": "car driving highway aerial"
+    },
+    {
+      "text": "At 60 mph, you pass the height of Mount Everest in about 6 minutes.",
+      "nasa": "Mount Everest from ISS",
+      "search": "mount everest summit"
+    },
+    {
+      "text": "At 12 minutes, about 19 kilometers up, your saliva would boil at body temperature.",
+      "nasa": "ER-2 high altitude pressure suit pilot",
+      "search": "pilot pressure suit high altitude"
+    },
+    {
+      "text": "Around minute 62, you cross the 100-kilometer line, and the sky is black at noon.",
+      "nasa": "Earth horizon black sky from ISS",
+      "search": "earth horizon black sky"
+    },
+    {
+      "text": "Then you fall back. The Space Station stays up only by flying sideways at 17,500 mph.",
+      "nasa": "International Space Station orbit over Earth",
+      "search": "space station orbiting earth"
+    }
+  ]
+}
