@@ -1,0 +1,72 @@
+{
+  "title": "The Witcher 4 may ditch map question marks ❓",
+  "hook": "WITCHER 4 SIDE QUESTS",
+  "subject": "witcher4",
+  "wiki": {
+    "site": "witcher.fandom.com",
+    "page": "Ciri",
+    "avoid": [
+      "concept",
+      "fan",
+      "cosplay",
+      "merch",
+      "figure",
+      "statue",
+      "netflix",
+      "logo",
+      "icon",
+      "comic",
+      "gwent"
+    ]
+  },
+  "trailer": {
+    "steam_appid": 292030
+  },
+  "description": "Did you turn off the question marks in The Witcher 3? 👇\n\nIn a Bloomberg interview published December 17, 2026, CD Projekt Red said The Witcher 4 has a team dedicated to side content. Game director Sebastian Kalemba pointed to Red Dead Redemption 2, and narrative director Philipp Weber hinted at a map without question-mark clutter. The Witcher 4 is planned for 2028.\n\nSources: Bloomberg (Dec 17, 2026), Push Square (Dec 18, 2026), Allkeyshop (Dec 18, 2026)\nGame footage/images © their respective owners.",
+  "tags": [
+    "the witcher 4",
+    "witcher 4",
+    "witcher 4 side quests",
+    "witcher 4 map",
+    "witcher 4 question marks",
+    "witcher 4 red dead redemption 2",
+    "witcher 4 news",
+    "witcher 4 ciri",
+    "witcher 4 2028",
+    "witcher 4 release date",
+    "cd projekt red",
+    "sebastian kalemba"
+  ],
+  "hashtags": [
+    "#thewitcher4",
+    "#cdprojektred",
+    "#witcher"
+  ],
+  "publish_at": "2026-12-19T23:00:00Z",
+  "scenes": [
+    {
+      "text": "The Witcher 4 may ditch its map of question marks.",
+      "image": "Ciri"
+    },
+    {
+      "text": "CD Projekt Red told Bloomberg it has a whole team working only on side content.",
+      "trailer": true
+    },
+    {
+      "text": "Game director Sebastian Kalemba pointed to Red Dead Redemption 2, where he skips fast travel to find surprises.",
+      "search": "horse rider misty forest"
+    },
+    {
+      "text": "Narrative director Philipp Weber got The Witcher 3's 2022 update to hide question marks by default.",
+      "trailer": true
+    },
+    {
+      "text": "He called that a bit of a hint about where the journey is going.",
+      "search": "old map candle wooden table"
+    },
+    {
+      "text": "The Witcher 4 is planned for 2028, with Ciri in the lead.",
+      "trailer": true
+    }
+  ]
+}
