@@ -1,0 +1,70 @@
+{
+  "title": "Why divers get drunk 30 meters down 🤿",
+  "hook": "DRUNK ON AIR",
+  "format": "body",
+  "subject": "diver",
+  "emphasis": [
+    "30 meters",
+    "martini",
+    "120 meters"
+  ],
+  "description": "Would you dive this deep? 👇\n\nNitrogen narcosis: below about 30 m, the nitrogen in a diver's air starts to act like a drug. Divers call it Martini's Law, one martini for every 10 m below 20 m. Jacques Cousteau called it the rapture of the deep. In 1947 his teammate Maurice Fargues signed a slate at 120 m, then stopped signaling. Narcosis fades within minutes of ascending.\n\nSources: Wikipedia, Nitrogen narcosis; Wikipedia, Maurice Fargues; StatPearls (NIH), Nitrogen Narcosis",
+  "tags": [
+    "nitrogen narcosis",
+    "rapture of the deep",
+    "martini law",
+    "why divers get drunk",
+    "deep diving",
+    "scuba diving danger",
+    "what happens to your body underwater",
+    "jacques cousteau",
+    "maurice fargues",
+    "diving pressure",
+    "scuba facts",
+    "human body facts"
+  ],
+  "hashtags": [
+    "#scuba",
+    "#diving",
+    "#humanbody"
+  ],
+  "publish_at": "2026-12-19T20:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Nitrogen narcosis"
+  },
+  "scenes": [
+    {
+      "text": "At 30 meters down, your brain starts getting drunk.",
+      "nasa": "NEEMO aquanaut",
+      "search": "scuba diver deep blue"
+    },
+    {
+      "text": "No alcohol, just air. At that pressure, nitrogen from your tank soaks into nerve membranes and scrambles their signals.",
+      "image": "diver",
+      "search": "diver breathing bubbles"
+    },
+    {
+      "text": "Divers call it Martini's Law. Every 10 meters past 20 feels like one more martini.",
+      "image": "cylinder gas",
+      "search": "diver descending dark water"
+    },
+    {
+      "text": "Jacques Cousteau called it the rapture of the deep.",
+      "image": "Cousteau",
+      "image_page": "Jacques Cousteau",
+      "search": "vintage diving helmet"
+    },
+    {
+      "text": "In 1947, his teammate Maurice Fargues signed a slate at 120 meters, stopped signaling, and was pulled up unconscious.",
+      "image": "Fargues",
+      "image_page": "Maurice Fargues",
+      "search": "rope into deep water"
+    },
+    {
+      "text": "Rise a few meters, and the drunk feeling fades within minutes.",
+      "nasa": "Neutral Buoyancy Laboratory diver",
+      "search": "diver ascending to surface"
+    }
+  ]
+}

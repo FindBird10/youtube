@@ -1,0 +1,68 @@
+{
+  "title": "The deadliest storm ever recorded 🌀",
+  "hook": "A 10-METER WALL OF SEA",
+  "format": "dark-history",
+  "subject": "cyclone",
+  "emphasis": [
+    "10 meters",
+    "300,000",
+    "1971"
+  ],
+  "description": "Could warnings stop this today? 👇\n\nOn the evening of November 12, 1970, the Bhola cyclone drove a 10-meter storm surge over the islands of East Pakistan, now Bangladesh, near high tide. Survivors said the radio danger signals meant little to them. In Tazumuddin, about 46% of the people died. In 2017 the WMO named it the deadliest tropical cyclone on record, with an estimated 300,000 killed. Anger at the slow relief effort fed the movement for independence in 1971.\n\nSources: WMO, WMO determines highest death tolls from tropical cyclones, tornadoes, lightning and hailstorms (2017); WMO, World's deadliest tropical cyclone was 50 years ago (2020); Wikipedia, 1970 Bhola cyclone",
+  "tags": [
+    "bhola cyclone",
+    "1970 bhola cyclone",
+    "deadliest cyclone in history",
+    "deadliest storm ever",
+    "bangladesh cyclone 1970",
+    "east pakistan cyclone",
+    "storm surge",
+    "bangladesh independence",
+    "bay of bengal cyclone",
+    "worst natural disaster",
+    "dark history",
+    "disaster history"
+  ],
+  "hashtags": [
+    "#bhola",
+    "#history",
+    "#cyclone"
+  ],
+  "publish_at": "2026-12-20T00:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "1970 Bhola cyclone"
+  },
+  "scenes": [
+    {
+      "text": "The sea stood up 10 meters high.",
+      "image": "cyclone 1970 satellite",
+      "search": "huge storm waves"
+    },
+    {
+      "text": "November 12, 1970. A cyclone hit the islands of East Pakistan in the evening, right at high tide.",
+      "nasa": "cyclone Bay of Bengal from space",
+      "search": "storm clouds over sea"
+    },
+    {
+      "text": "Radio Pakistan broadcast danger signals. Many survivors later said the numbers meant little to them.",
+      "image": "Bhola",
+      "search": "old radio broadcast"
+    },
+    {
+      "text": "In Tazumuddin, about 46 percent of the people died in one night.",
+      "image": "track",
+      "search": "flooded coastline aerial"
+    },
+    {
+      "text": "The World Meteorological Organization counts about 300,000 dead, the deadliest tropical cyclone on record.",
+      "nasa": "tropical cyclone from space",
+      "search": "hurricane satellite"
+    },
+    {
+      "text": "Anger at the slow relief fed the movement that made Bangladesh independent in 1971.",
+      "image": "relief",
+      "search": "Bangladesh river delta"
+    }
+  ]
+}
