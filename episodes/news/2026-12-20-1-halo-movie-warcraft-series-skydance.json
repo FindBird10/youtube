@@ -1,0 +1,77 @@
+{
+  "title": "Halo is getting a movie, Warcraft a TV series 🎬",
+  "hook": "HALO MOVIE ANNOUNCED",
+  "subject": "halo",
+  "wiki": {
+    "site": "halo.fandom.com",
+    "page": "John-117",
+    "avoid": [
+      "tv show",
+      "tv series",
+      "paramount",
+      "concept",
+      "comic",
+      "fortnite",
+      "lego",
+      "halo wars",
+      "novel",
+      "cover"
+    ]
+  },
+  "trailer": {
+    "steam_appid": 2806050
+  },
+  "description": "Who should play Master Chief? 👇\n\nXbox and Skydance announced on December 18, 2026 an expanded partnership for the first official Halo feature film and a new TV series set in Blizzard's Warcraft universe. Kilter Films' Jonathan Nolan, Lisa Joy and Athena Wickham will executive produce Warcraft. Casting and release timing come later.\n\nSources: Xbox Wire (Dec 18, 2026) via GamesBeat (Dec 18, 2026) and Insider Gaming (Dec 19, 2026)\nGame footage/images © their respective owners.",
+  "tags": [
+    "halo movie",
+    "halo film",
+    "halo feature film",
+    "warcraft tv series",
+    "warcraft series",
+    "xbox skydance",
+    "skydance halo",
+    "halo news",
+    "warcraft news",
+    "jonathan nolan warcraft",
+    "lisa joy warcraft",
+    "master chief movie",
+    "xbox movies",
+    "blizzard warcraft"
+  ],
+  "hashtags": [
+    "#halo",
+    "#warcraft",
+    "#xbox"
+  ],
+  "publish_at": "2026-12-20T14:00:00Z",
+  "scenes": [
+    {
+      "text": "Master Chief is headed to the big screen.",
+      "image": "Master Chief",
+      "search": "sci-fi soldier armor helmet"
+    },
+    {
+      "text": "On December 18, Xbox and Skydance announced an official Halo feature film, plus a TV series set in Warcraft.",
+      "trailer": true,
+      "search": "movie theater screen dark"
+    },
+    {
+      "text": "Warcraft will be executive produced by Jonathan Nolan, Lisa Joy and Athena Wickham of Kilter Films, the team behind Westworld.",
+      "search": "fantasy castle night torches"
+    },
+    {
+      "text": "Halo's Paramount Plus show ended after 2 seasons.",
+      "trailer": true,
+      "search": "sci-fi battlefield smoke"
+    },
+    {
+      "text": "Skydance CEO David Ellison said both worlds mean a great deal to millions of people, including him.",
+      "trailer": true,
+      "search": "film set camera crew"
+    },
+    {
+      "text": "Directors, casting and release dates will be announced later.",
+      "search": "film clapperboard close up"
+    }
+  ]
+}
