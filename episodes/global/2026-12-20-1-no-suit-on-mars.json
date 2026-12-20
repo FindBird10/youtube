@@ -1,0 +1,65 @@
+{
+  "title": "What if you stepped onto Mars without a suit? 🔴",
+  "hook": "NO SUIT ON MARS",
+  "format": "what-if",
+  "subject": "mars",
+  "emphasis": [
+    "boil",
+    "15 seconds",
+    "95 percent"
+  ],
+  "description": "How long do you think you'd last? 👇\n\nWhat would happen to your body on Mars without a spacesuit? The air there is about 6 millibars, under 1% of Earth's pressure and far below the Armstrong limit of about 63 millibars, where saliva and tears boil at body temperature. In a 1965 NASA vacuum chamber accident, the test subject's last conscious memory was the saliva on his tongue beginning to boil.\n\nSources: NASA NSSDC, Mars Fact Sheet; NASA JPL, Mars at a Glance; Wikipedia, Armstrong limit; BBC Sky at Night Magazine, Things on Mars that would instantly kill you (2026); Space.com, 5 Ways Mars Can Kill",
+  "tags": [
+    "what if you went to mars without a spacesuit",
+    "mars without a spacesuit",
+    "what if you stood on mars",
+    "standing on mars",
+    "armstrong limit",
+    "saliva boils in space",
+    "mars atmosphere",
+    "could you breathe on mars",
+    "how long could you survive on mars",
+    "what if",
+    "space facts",
+    "mars facts",
+    "nasa vacuum chamber accident"
+  ],
+  "hashtags": [
+    "#mars",
+    "#space",
+    "#nasa"
+  ],
+  "publish_at": "2026-12-20T16:00:00Z",
+  "scenes": [
+    {
+      "text": "On Mars, the saliva on your tongue would boil.",
+      "nasa": "Curiosity rover Mars surface panorama",
+      "search": "red desert planet surface"
+    },
+    {
+      "text": "The air there is under 1 percent of Earth's pressure. That low, water at body temperature boils.",
+      "nasa": "Mars atmosphere limb",
+      "search": "thin atmosphere planet horizon"
+    },
+    {
+      "text": "In 1965, a NASA test subject lost suit pressure in a vacuum chamber. His last memory was his spit bubbling.",
+      "nasa": "vacuum chamber spacesuit test",
+      "search": "astronaut spacesuit test chamber"
+    },
+    {
+      "text": "On Mars you'd pass out in about 15 seconds, breathing 95 percent carbon dioxide.",
+      "nasa": "Perseverance rover Mars surface",
+      "search": "dusty red rocks"
+    },
+    {
+      "text": "The ground averages minus 60 Celsius, but air that thin steals heat slowly.",
+      "nasa": "Mars frost Viking lander",
+      "search": "frozen red landscape"
+    },
+    {
+      "text": "Your tongue would boil before the cold reached you.",
+      "nasa": "Mars from orbit",
+      "search": "mars planet in space"
+    }
+  ]
+}

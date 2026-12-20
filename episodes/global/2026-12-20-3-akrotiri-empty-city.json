@@ -1,0 +1,70 @@
+{
+  "title": "They dug up a buried city and found no one 🌋",
+  "hook": "WHERE DID EVERYONE GO?",
+  "format": "dark-history",
+  "subject": "volcano",
+  "emphasis": [
+    "60 meters",
+    "4 times",
+    "victim"
+  ],
+  "description": "Would you have stayed or run? 👇\n\nAkrotiri, on the Greek island of Santorini, was buried by the Thera eruption sometime between 1620 and 1530 BC under some 200 feet (about 60 m) of ash and pumice. The eruption released about four times more material than Krakatau, and ash fell as far as Egypt and Israel. Excavations led by Spyridon Marinatos began in 1967, and researchers have yet to recover the remains of anyone killed there: the earth rumbled for days, and the people likely fled by boat. Claims that Akrotiri was Atlantis are not accepted by most scholars.\n\nSources: Smithsonian Magazine, Greece Has Its Own Pompeii (2026); Wikipedia, Akrotiri (prehistoric city); Wikipedia, Minoan eruption",
+  "tags": [
+    "akrotiri",
+    "minoan eruption",
+    "thera eruption",
+    "santorini volcano",
+    "greek pompeii",
+    "bronze age eruption",
+    "santorini caldera",
+    "akrotiri no bodies",
+    "lost city santorini",
+    "biggest volcanic eruptions in history",
+    "dark history",
+    "ancient disaster",
+    "spyridon marinatos"
+  ],
+  "hashtags": [
+    "#santorini",
+    "#history",
+    "#volcano"
+  ],
+  "publish_at": "2026-12-21T00:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Akrotiri (prehistoric city)"
+  },
+  "scenes": [
+    {
+      "text": "Under 60 meters of ash, archaeologists found an empty city.",
+      "image": "Akrotiri",
+      "search": "ancient ruins excavation"
+    },
+    {
+      "text": "Akrotiri, on Santorini. Houses 3 stories high, paved streets, indoor plumbing.",
+      "image": "fresco",
+      "search": "ancient stone street ruins"
+    },
+    {
+      "text": "Around 1600 BC, the Thera volcano blew out 4 times more than Krakatau. Ash reached Egypt.",
+      "nasa": "Santorini",
+      "search": "volcanic eruption ash cloud"
+    },
+    {
+      "text": "Part of the island collapsed into the sea.",
+      "image": "Santorini",
+      "image_page": "Minoan eruption",
+      "search": "Santorini caldera cliffs"
+    },
+    {
+      "text": "Spyridon Marinatos began digging in 1967. Not one victim has been found.",
+      "image": "Akrotiri",
+      "search": "archaeologist digging ruins"
+    },
+    {
+      "text": "The ground had shaken for days. The people took their boats and left before the sky fell.",
+      "nasa": "Santorini island from space",
+      "search": "Aegean sea island aerial"
+    }
+  ]
+}

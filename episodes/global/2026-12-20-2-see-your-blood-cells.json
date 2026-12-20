@@ -1,0 +1,71 @@
+{
+  "title": "Those dots in the blue sky are your blood 👁️",
+  "hook": "LOOK AT THE SKY",
+  "format": "body",
+  "subject": "eye",
+  "emphasis": [
+    "white blood cells",
+    "heart beats",
+    "1924"
+  ],
+  "description": "Have you seen the dots? Try it next clear day 👇\n\nThe blue field entoptic phenomenon, or Scheerer's phenomenon: the tiny bright dots you see darting across a blue sky are white blood cells moving through the capillaries in front of your retina. Red blood cells absorb blue light best around 430 nm; the white cells let it through. The dots last about a second, leave a dark tail of piled-up red cells and speed up with each heartbeat. The German ophthalmologist Richard Scheerer described it in 1924. The American Academy of Ophthalmology calls it normal.\n\nSources: American Academy of Ophthalmology, Moving Spots in Blue Sky; Wikipedia, Blue field entoptic phenomenon; Scheerer R. (1924), Klinische Monatsblätter für Augenheilkunde 73: 67–107",
+  "tags": [
+    "blue field entoptic phenomenon",
+    "scheerers phenomenon",
+    "dots in the sky",
+    "why do i see dots when i look at the sky",
+    "moving dots in blue sky",
+    "white blood cells in eye",
+    "seeing your own blood cells",
+    "eye floaters vs dots",
+    "how your eyes work",
+    "human body facts",
+    "retina capillaries",
+    "weird body facts"
+  ],
+  "hashtags": [
+    "#eyes",
+    "#humanbody",
+    "#science"
+  ],
+  "publish_at": "2026-12-20T20:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Blue field entoptic phenomenon"
+  },
+  "scenes": [
+    {
+      "text": "You can watch your own blood cells move.",
+      "nasa": "blue sky Earth atmosphere",
+      "search": "clear blue sky"
+    },
+    {
+      "text": "Look at a clear blue sky. Tiny bright dots zip around, last a second, and vanish.",
+      "image": "blue field",
+      "search": "looking up at blue sky"
+    },
+    {
+      "text": "They're white blood cells, squeezing through capillaries in front of your retina.",
+      "nasa": "astronaut eye exam ISS",
+      "search": "eye close up macro"
+    },
+    {
+      "text": "Red cells soak up blue light near 430 nanometers. White cells let it through, so they shine.",
+      "image": "blood",
+      "image_page": "Red blood cell",
+      "search": "blood cells microscope"
+    },
+    {
+      "text": "Each dot drags a dark tail of red cells, and speeds up when your heart beats.",
+      "image": "fundus",
+      "image_page": "Retina",
+      "search": "heartbeat monitor pulse"
+    },
+    {
+      "text": "In 1924, German eye doctor Richard Scheerer described it. Your pulse is in the sky.",
+      "image": "eye",
+      "image_page": "Human eye",
+      "search": "sunlit blue sky clouds"
+    }
+  ]
+}
