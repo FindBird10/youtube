@@ -1,0 +1,72 @@
+{
+  "title": "BioShock remake: Ken Levine says he's not involved 🌊",
+  "hook": "LEVINE NOT INVOLVED",
+  "subject": "bioshock",
+  "wiki": {
+    "site": "bioshock.fandom.com",
+    "page": "BioShock",
+    "avoid": [
+      "infinite",
+      "burial at sea",
+      "bioshock 2",
+      "columbia",
+      "concept",
+      "comic",
+      "cosplay",
+      "logo",
+      "icon",
+      "merch",
+      "beta"
+    ]
+  },
+  "trailer": {
+    "steam_appid": 4029400
+  },
+  "description": "Should the original creator be part of a remake? 👇\n\nBioShock creator Ken Levine told IGN he is \"not meaningfully involved\" in 2K's ground-up BioShock remake, beyond a half-hour conversation where 2K asked what he might fix. The remake, led by Certain Affinity, is due in 2028. \"I'm psyched to check it out,\" Levine said.\n\nSources: IGN interview via PC Gamer (Dec 20, 2026) and Destructoid (Dec 19, 2026); 2K BioShock announcement (Dec 10, 2026)\nGame footage/images © 2K.",
+  "tags": [
+    "bioshock remake",
+    "bioshock",
+    "ken levine",
+    "ken levine bioshock",
+    "bioshock remake 2028",
+    "bioshock news",
+    "certain affinity",
+    "bioshock 2028",
+    "bioshock remake trailer",
+    "rapture",
+    "2k games",
+    "bioshock memento mori"
+  ],
+  "hashtags": [
+    "#bioshock",
+    "#kenlevine",
+    "#2k"
+  ],
+  "publish_at": "2026-12-21T18:00:00Z",
+  "scenes": [
+    {
+      "text": "BioShock's creator isn't making the BioShock remake.",
+      "image": "BioShock Rapture",
+      "search": "underwater city lights deep ocean"
+    },
+    {
+      "text": "Ken Levine told IGN he is not meaningfully involved, beyond a half-hour conversation with 2K.",
+      "trailer": true,
+      "search": "art deco hallway dark"
+    },
+    {
+      "text": "He said the team asked him what he might fix from the 2007 original.",
+      "search": "lighthouse frozen sea night"
+    },
+    {
+      "text": "The ground-up remake is being built by Certain Affinity and is due in 2028 on PS5, Xbox and PC.",
+      "trailer": true,
+      "search": "underwater tunnel glass ocean"
+    },
+    {
+      "text": "Still, Levine said it looked pretty, and that he's psyched to check it out.",
+      "trailer": true,
+      "search": "diving helmet vintage dark"
+    }
+  ]
+}
