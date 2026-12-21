@@ -1,0 +1,79 @@
+{
+  "title": "How one night in 1998 created Max Payne",
+  "angle": "origin",
+  "subject": "max",
+  "wiki": {
+    "site": "maxpayne.fandom.com",
+    "page": "Max Payne",
+    "avoid": [
+      "film",
+      "movie",
+      "wahlberg",
+      "poster",
+      "concept",
+      "artwork",
+      "sketch",
+      "render",
+      "cosplay",
+      "figure",
+      "multiplayer",
+      "remake",
+      "logo",
+      "cover"
+    ]
+  },
+  "trailer": {
+    "steam_appid": 204100
+  },
+  "description": "Could you have stopped after that night, or kept going like Max? 👇\n\nHow a New York cop lost everything and became Max Payne. Spoilers for Max Payne (2001).\n\nFan-made content. Not affiliated with or endorsed by Rockstar Games or Remedy Entertainment. Game images © their respective owners.",
+  "tags": [
+    "max payne",
+    "max payne story",
+    "max payne explained",
+    "max payne lore",
+    "max payne 3",
+    "max payne 2",
+    "max payne 1",
+    "rockstar games",
+    "remedy",
+    "michelle payne",
+    "max payne family",
+    "valkyr",
+    "alex balder",
+    "max payne origin",
+    "max payne 1 story"
+  ],
+  "hashtags": [
+    "#maxpayne",
+    "#rockstargames",
+    "#remedy"
+  ],
+  "publish_at": "2026-12-21T18:00:00Z",
+  "scenes": [
+    {
+      "text": "Max Payne came home to a silent house on August 22, 1998.",
+      "image": "Max Payne"
+    },
+    {
+      "text": "He was a New York cop with a wife, Michelle, and a baby girl, Rose.",
+      "image": "Michelle",
+      "image_page": "Michelle Payne"
+    },
+    {
+      "text": "Three men high on a new drug, Valkyr, had broken in. Michelle and Rose were already gone.",
+      "image": "Max Payne 1"
+    },
+    {
+      "text": "Max buried them at Golgotha Cemetery and joined the DEA, undercover in the mob.",
+      "image": "Max Payne DEA"
+    },
+    {
+      "text": "Three years later, in the worst blizzard of the century, his partner Alex Balder was shot, and Max was framed.",
+      "image": "Max Payne snow"
+    },
+    {
+      "text": "Now cops and gangsters both wanted him dead, so he went after the people who made Valkyr.",
+      "image": "Max Payne gun"
+    }
+  ]
+}

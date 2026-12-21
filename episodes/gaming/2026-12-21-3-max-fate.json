@@ -1,0 +1,78 @@
+{
+  "title": "Max Payne's last stand in Max Payne 3",
+  "angle": "fate",
+  "subject": "max",
+  "wiki": {
+    "site": "maxpayne.fandom.com",
+    "page": "Max Payne",
+    "avoid": [
+      "film",
+      "movie",
+      "wahlberg",
+      "poster",
+      "concept",
+      "artwork",
+      "sketch",
+      "render",
+      "cosplay",
+      "figure",
+      "multiplayer",
+      "remake",
+      "logo",
+      "cover"
+    ]
+  },
+  "trailer": {
+    "steam_appid": 204100
+  },
+  "description": "Should Max have finished Victor at the airport? 👇\n\nNine years after New York, Max Payne takes one last job in Brazil. Spoilers for Max Payne 3.\n\nFan-made content. Not affiliated with or endorsed by Rockstar Games or Remedy Entertainment. Game images © their respective owners.",
+  "tags": [
+    "max payne",
+    "max payne story",
+    "max payne explained",
+    "max payne lore",
+    "max payne 3",
+    "max payne 2",
+    "max payne 1",
+    "rockstar games",
+    "remedy",
+    "max payne 3 ending",
+    "max payne 3 story",
+    "sao paulo",
+    "victor branco",
+    "fabiana branco",
+    "raul passos"
+  ],
+  "hashtags": [
+    "#maxpayne",
+    "#maxpayne3",
+    "#rockstargames"
+  ],
+  "publish_at": "2026-12-22T02:00:00Z",
+  "scenes": [
+    {
+      "text": "Nine years later, Max Payne was a bodyguard in São Paulo.",
+      "image": "Max Payne 3"
+    },
+    {
+      "text": "Raul Passos got him a job guarding real estate mogul Rodrigo Branco and his family.",
+      "image": "Max Payne 3 Passos"
+    },
+    {
+      "text": "When a gang took Rodrigo's wife, Fabiana, Max followed her into the Nova Esperança favela and arrived too late.",
+      "image": "Max Payne 3 favela"
+    },
+    {
+      "text": "The trail led to organ thieves fed by a police unit, the UFE, and to Rodrigo's brother Victor.",
+      "image": "Max Payne 3 UFE"
+    },
+    {
+      "text": "At the airport, Max took down UFE leader Armando Becker and left Victor alive with a broken leg.",
+      "image": "Max Payne 3 airport"
+    },
+    {
+      "text": "A week later in Bahia, Victor was found dead in prison, and Max walked the beach at sunset.",
+      "image": "Max Payne 3 beach"
+    }
+  ]
+}
