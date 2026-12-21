@@ -1,0 +1,72 @@
+{
+  "title": "The storm that set windmills on fire 🌪️",
+  "hook": "WINDMILLS CAUGHT FIRE",
+  "format": "dark-history",
+  "subject": "storm",
+  "emphasis": [
+    "fire",
+    "Westminster",
+    "vanished"
+  ],
+  "description": "Could a storm like this hit today? 👇\n\nThe Great Storm of 1703 tore across southern England, wrecked the Royal Navy, piled 700 ships on the Thames and swept away the first Eddystone Lighthouse. Daniel Defoe collected the eyewitness accounts.\n\nSources: Wikipedia (Great storm of 1703), History Today (\"The Great Storm\"), Daniel Defoe, The Storm (1704)",
+  "tags": [
+    "great storm of 1703",
+    "1703 storm",
+    "worst storm in british history",
+    "eddystone lighthouse",
+    "henry winstanley",
+    "daniel defoe the storm",
+    "windmills on fire",
+    "goodwin sands",
+    "westminster abbey roof",
+    "dark history",
+    "historical disasters",
+    "sting jet"
+  ],
+  "hashtags": [
+    "#history",
+    "#storm",
+    "#england"
+  ],
+  "publish_at": "2026-12-22T00:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Great storm of 1703"
+  },
+  "scenes": [
+    {
+      "text": "The wind set windmills on fire.",
+      "image": "storm 1703",
+      "search": "old windmill storm"
+    },
+    {
+      "text": "The sails spun so fast their brakes set the wood alight. Daniel Defoe collected the reports in 1703.",
+      "image": "Defoe",
+      "image_page": "Daniel Defoe",
+      "search": "old windmill sails spinning"
+    },
+    {
+      "text": "Gusts up to 110 mph stripped the lead roof off Westminster Abbey. Queen Anne hid in a cellar.",
+      "image": "Westminster Abbey",
+      "image_page": "Westminster Abbey",
+      "search": "Westminster Abbey London"
+    },
+    {
+      "text": "On the Thames, about 700 ships were thrown together in heaps.",
+      "image": "storm",
+      "search": "tall ships harbor storm"
+    },
+    {
+      "text": "Off Plymouth, the Eddystone Lighthouse vanished with its builder, Henry Winstanley, inside.",
+      "image": "Winstanley Eddystone",
+      "image_page": "Eddystone Lighthouse",
+      "search": "lighthouse rough sea waves"
+    },
+    {
+      "text": "At least 8,000 people died, most at sea. Defoe wrote that no pen could describe it.",
+      "image": "Goodwin Sands",
+      "image_page": "Goodwin Sands",
+      "search": "stormy sea waves night"
+    }
+  ]
+}
