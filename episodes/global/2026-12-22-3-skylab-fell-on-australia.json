@@ -1,0 +1,69 @@
+{
+  "title": "The day a space station fell on Australia 🛰️",
+  "hook": "SKYLAB FELL ON AUSTRALIA",
+  "format": "dark-history",
+  "subject": "skylab",
+  "emphasis": [
+    "77",
+    "1 in 152",
+    "$400"
+  ],
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Skylab"
+  },
+  "description": "Would you have gone looking for pieces? 👇\n\nIn July 1979, NASA's 77-ton Skylab space station came down over Western Australia. People held Skylab parties, a teenager won $10,000 for a charred piece, and the town of Esperance fined NASA for littering.\n\nSources: Space.com, The Press (13 July 1979, Papers Past), National Space Society, The Spokesman-Review, Guinness World Records, Mental Floss",
+  "tags": [
+    "skylab",
+    "skylab crash",
+    "skylab fell to earth",
+    "skylab australia",
+    "space station falls",
+    "esperance skylab",
+    "nasa littering fine",
+    "skylab 1979",
+    "space debris",
+    "falling space station",
+    "what happened to skylab",
+    "nasa history"
+  ],
+  "hashtags": [
+    "#skylab",
+    "#nasa",
+    "#spacehistory"
+  ],
+  "publish_at": "2026-12-23T00:00:00Z",
+  "scenes": [
+    {
+      "text": "A 77-ton space station fell on Australia.",
+      "nasa": "Skylab space station",
+      "search": "space station orbit earth"
+    },
+    {
+      "text": "For weeks, nobody knew where. NASA put the odds of hitting someone at 1 in 152.",
+      "nasa": "Skylab orbit",
+      "image": "Skylab",
+      "search": "1970s newspaper headline"
+    },
+    {
+      "text": "Just after midnight on July 12, 1979, sonic booms woke Esperance and Balladonia.",
+      "search": "western australia outback night"
+    },
+    {
+      "text": "Pilot Bill Anderson saw five orange balls with a tail perhaps 100 miles long.",
+      "nasa": "Skylab reentry",
+      "search": "fireball meteor night sky"
+    },
+    {
+      "text": "No one was hurt. Stan Thornton, 17, found charred pieces on his shed and won a $10,000 newspaper prize.",
+      "image": "Skylab debris",
+      "search": "burnt metal debris"
+    },
+    {
+      "text": "Esperance fined NASA $400 for littering. A US radio host paid it in 2009.",
+      "nasa": "Skylab",
+      "image": "Skylab",
+      "search": "space station earth orbit"
+    }
+  ]
+}
