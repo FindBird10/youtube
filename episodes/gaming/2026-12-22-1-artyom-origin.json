@@ -1,0 +1,81 @@
+{
+  "title": "Why Artyom left VDNKh in Metro 2033",
+  "angle": "origin",
+  "subject": "artyom",
+  "wiki": {
+    "site": "metrovideogame.fandom.com",
+    "page": "Artyom",
+    "avoid": [
+      "concept",
+      "artwork",
+      "render",
+      "cosplay",
+      "figure",
+      "novel",
+      "book",
+      "cover",
+      "logo",
+      "sketch",
+      "fan art",
+      "2034",
+      "poster",
+      "statue"
+    ]
+  },
+  "trailer": {
+    "steam_appid": 286690
+  },
+  "description": "Would you have walked into those tunnels for a stranger? 👇\n\nArtyom's life before the journey: the rats, Sukhoi, and Hunter's token. Spoilers for Metro 2033.\n\nFan-made content. Not affiliated with or endorsed by 4A Games, Deep Silver or Dmitry Glukhovsky. Game images © their respective owners.",
+  "tags": [
+    "artyom",
+    "metro 2033",
+    "metro exodus",
+    "metro last light",
+    "artyom metro",
+    "artyom story",
+    "artyom explained",
+    "metro lore",
+    "metro 2039",
+    "4a games",
+    "metro 2033 redux",
+    "hunter metro",
+    "sukhoi metro",
+    "vdnkh"
+  ],
+  "hashtags": [
+    "#metro2033",
+    "#artyom",
+    "#metroexodus"
+  ],
+  "publish_at": "2026-12-22T18:00:00Z",
+  "scenes": [
+    {
+      "text": "Artyom was born in Moscow just days before the bombs fell.",
+      "image": "Artyom"
+    },
+    {
+      "text": "That was 2013. He was carried into the Metro as a baby and never knew his mother's face.",
+      "image": "Artyom Metro 2033"
+    },
+    {
+      "text": "He grew up at Timiryazevskaya station, until a massive horde of rats overran it.",
+      "image": "Timiryazevskaya"
+    },
+    {
+      "text": "A man named Sukhoi got him out and raised him at VDNKh.",
+      "image": "Sukhoi"
+    },
+    {
+      "text": "By twenty, he guarded VDNKh as the Dark Ones pressed in.",
+      "image": "VDNKh"
+    },
+    {
+      "text": "Then a Ranger named Hunter handed him his token. If he wasn't back by morning, Artyom was to take it to Miller in Polis.",
+      "image": "Hunter"
+    },
+    {
+      "text": "Hunter never came back. Artyom went into the tunnels.",
+      "image": "Artyom tunnel"
+    }
+  ]
+}
