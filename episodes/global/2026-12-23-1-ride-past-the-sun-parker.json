@@ -1,0 +1,64 @@
+{
+  "title": "What if you flew past the Sun with Parker? ☀️",
+  "hook": "FLYING PAST THE SUN",
+  "format": "what-if",
+  "subject": "sun",
+  "emphasis": [
+    "430,000",
+    "1 million",
+    "room temperature"
+  ],
+  "description": "Would you take the seat behind the shield? 👇\n\nWhat would it be like to fly past the Sun? On Christmas Eve 2024, NASA's Parker Solar Probe passed 3.8 million miles above the solar surface at 430,000 mph, the fastest human-made object ever, while the instruments behind its carbon foam shield stayed at room temperature.\n\nSources: NASA Science (\"NASA's Parker Solar Probe Makes History With Closest Pass to Sun\", Dec 27 2024), Johns Hopkins APL news release (Dec 27 2024), NASA Scientific Visualization Studio (SVS 14741)",
+  "tags": [
+    "what if you flew past the sun",
+    "parker solar probe",
+    "closest approach to the sun",
+    "parker solar probe christmas eve",
+    "fastest human made object",
+    "touching the sun",
+    "solar corona",
+    "nasa sun mission",
+    "how hot is the sun corona",
+    "what if",
+    "space facts",
+    "sun"
+  ],
+  "hashtags": [
+    "#sun",
+    "#nasa",
+    "#space"
+  ],
+  "publish_at": "2026-12-23T16:00:00Z",
+  "scenes": [
+    {
+      "text": "You're 3.8 million miles from the Sun's surface.",
+      "nasa": "Parker Solar Probe Sun",
+      "search": "sun surface solar flare"
+    },
+    {
+      "text": "NASA's Parker Solar Probe got that close on Christmas Eve, 2024.",
+      "nasa": "Parker Solar Probe",
+      "search": "spacecraft flying near sun"
+    },
+    {
+      "text": "Riding along, you'd hit 430,000 miles per hour. Nothing humans built has ever moved faster.",
+      "nasa": "SDO sun full disk",
+      "search": "sun rotating space"
+    },
+    {
+      "text": "Out there, the corona tops 1 million degrees Fahrenheit. It's so thin, the shield should only reach about 1,800.",
+      "nasa": "solar corona",
+      "search": "solar corona eclipse"
+    },
+    {
+      "text": "Tucked behind that carbon foam, you'd sit at room temperature.",
+      "nasa": "Parker Solar Probe heat shield",
+      "search": "spacecraft heat shield"
+    },
+    {
+      "text": "Then it went silent. Late on December 26, a beacon tone reached Johns Hopkins APL. The probe had survived.",
+      "nasa": "Parker Solar Probe mission operations",
+      "search": "mission control room screens"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "title": "The Christmas night the North Sea came inland 🌊",
+  "hook": "THE CHRISTMAS FLOOD",
+  "format": "dark-history",
+  "subject": "flood",
+  "emphasis": [
+    "Christmas",
+    "900",
+    "14,000"
+  ],
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Christmas Flood of 1717"
+  },
+  "description": "Could a storm like this hit the coast again? 👇\n\nOn Christmas night 1717, a northwesterly storm drove the North Sea over the dikes from the Netherlands to Denmark. Water reached Groningen, Amsterdam and Haarlem, 900 houses vanished in East Frisia, and about 14,000 people drowned in what historians call the deadliest flood in North Sea history.\n\nSources: Wikipedia (Christmas Flood of 1717), Tim Soens, Past & Present 241 (2018) via Medievalists.net, Adam Sundberg, Natural Disaster at the Closing of the Dutch Golden Age (Cambridge University Press)",
+  "tags": [
+    "christmas flood 1717",
+    "christmas flood",
+    "north sea flood",
+    "1717 flood",
+    "deadliest flood in history",
+    "storm surge",
+    "netherlands flood",
+    "east frisia",
+    "dark history",
+    "history facts",
+    "christmas disaster",
+    "dutch dikes"
+  ],
+  "hashtags": [
+    "#history",
+    "#flood",
+    "#northsea"
+  ],
+  "publish_at": "2026-12-24T00:00:00Z",
+  "scenes": [
+    {
+      "text": "On Christmas night, the North Sea came inland.",
+      "image": "Christmas flood 1717",
+      "search": "stormy sea waves night"
+    },
+    {
+      "text": "It was 1717. A northwesterly storm drove the water over the dikes, from the Netherlands to Denmark.",
+      "image": "1717",
+      "image_page": "Storm tides of the North Sea",
+      "search": "sea dike storm waves"
+    },
+    {
+      "text": "It reached Groningen, Zwolle, even Amsterdam and Haarlem.",
+      "image": "map",
+      "search": "flooded farmland netherlands"
+    },
+    {
+      "text": "In East Frisia, 900 houses were washed away completely. Butjadingen lost 30% of its people.",
+      "image": "Frisia",
+      "image_page": "East Frisia",
+      "search": "flooded village houses"
+    },
+    {
+      "text": "Werdum had 284 people missing. By February 5, only 32 had been found.",
+      "image": "Werdum",
+      "image_page": "Werdum",
+      "search": "frozen marsh winter"
+    },
+    {
+      "text": "Two days later, hard frost and snow came. About 14,000 people drowned, the deadliest flood the North Sea has known.",
+      "image": "flood",
+      "search": "snow covered marsh coast"
+    }
+  ]
+}
