@@ -1,0 +1,84 @@
+{
+  "title": "Why Nathan Drake isn't really a Drake in Uncharted",
+  "angle": "origin",
+  "subject": "drake",
+  "wiki": {
+    "site": "uncharted.fandom.com",
+    "page": "Nathan Drake",
+    "avoid": [
+      "concept",
+      "artwork",
+      "render",
+      "cosplay",
+      "figure",
+      "movie",
+      "film",
+      "holland",
+      "wahlberg",
+      "poster",
+      "logo",
+      "cover",
+      "lost legacy",
+      "chloe",
+      "golden abyss",
+      "fortune hunter",
+      "multiplayer",
+      "statue",
+      "fan art"
+    ]
+  },
+  "trailer": {
+    "steam_appid": 1659420
+  },
+  "description": "Would you have kept the name? 👇\n\nHow Nathan Morgan became Nathan Drake: his mother, the orphanage and Victor Sullivan. Spoilers for Uncharted 3 and Uncharted 4.\n\nFan-made content. Not affiliated with or endorsed by Naughty Dog or Sony Interactive Entertainment. Game images © their respective owners.",
+  "tags": [
+    "nathan drake",
+    "uncharted",
+    "uncharted 4",
+    "uncharted 4 a thief's end",
+    "nathan drake story",
+    "nathan drake explained",
+    "uncharted lore",
+    "uncharted legacy of thieves",
+    "naughty dog",
+    "nathan morgan",
+    "sic parvis magna",
+    "victor sullivan",
+    "sam drake"
+  ],
+  "hashtags": [
+    "#uncharted",
+    "#nathandrake",
+    "#naughtydog"
+  ],
+  "publish_at": "2026-12-23T18:00:00Z",
+  "scenes": [
+    {
+      "text": "Nathan Drake wasn't born a Drake.",
+      "image": "Nathan Drake"
+    },
+    {
+      "text": "He was Nathan Morgan. His mother Cassandra, an archaeologist, believed Sir Francis Drake had secret heirs.",
+      "image": "Cassandra Morgan"
+    },
+    {
+      "text": "After she died, Nate and his brother Sam, born in 1971, ended up at Saint Francis' Boys' Home.",
+      "image": "Samuel Drake",
+      "image_page": "Samuel Drake"
+    },
+    {
+      "text": "Running from the police after a break-in, the brothers took the explorer's name.",
+      "image": "Nathan Sam young"
+    },
+    {
+      "text": "Later, alone in Cartagena, Colombia, a teenage Nate went after Drake's relics and ran into Victor Sullivan.",
+      "image": "Victor Sullivan",
+      "image_page": "Victor Sullivan"
+    },
+    {
+      "text": "Sully became the father he never had. Nate wore Drake's ring around his neck: Sic Parvis Magna, greatness from small beginnings.",
+      "image": "Nathan Drake ring",
+      "still": true
+    }
+  ]
+}
