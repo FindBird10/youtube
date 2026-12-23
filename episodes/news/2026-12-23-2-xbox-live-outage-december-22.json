@@ -1,0 +1,52 @@
+{
+  "title": "Xbox Live went down 3 days before Christmas 🎄",
+  "hook": "XBOX LIVE WENT DOWN",
+  "subject": "xbox",
+  "description": "Were you locked out on December 22? 👇\n\nA major Xbox Live sign-in outage hit consoles and the Xbox app on December 22, 2026, starting at 5:30 a.m. ET. Xbox blamed a syncing error in its servers and said most players could sign in again later that morning.\n\nSources: Forbes (Dec 22, 2026), Men's Journal (Dec 22, 2026), Quartz (Dec 22, 2026), Engadget (July 28, 2026)",
+  "tags": [
+    "xbox",
+    "xbox live",
+    "xbox live down",
+    "xbox outage",
+    "xbox live outage",
+    "is xbox down",
+    "xbox sign in error",
+    "xbox server status",
+    "xbox network",
+    "xbox cloud gaming",
+    "xbox news",
+    "gaming news"
+  ],
+  "hashtags": [
+    "#xbox",
+    "#xboxlive",
+    "#gamingnews"
+  ],
+  "publish_at": "2026-12-23T18:00:00Z",
+  "scenes": [
+    {
+      "text": "Xbox Live went down 3 days before Christmas.",
+      "search": "game console controller dark living room"
+    },
+    {
+      "text": "On December 22, Xbox's status page flagged a major sign-in outage starting at 5:30 a.m. Eastern.",
+      "search": "loading screen television dark"
+    },
+    {
+      "text": "Players were kicked offline, cloud gaming sessions wouldn't start, and many consoles showed a no internet error on working connections.",
+      "search": "wifi router blinking lights"
+    },
+    {
+      "text": "Downdetector logged about 3,500 reports by 6:45 a.m.",
+      "search": "frustrated gamer on couch"
+    },
+    {
+      "text": "Xbox apologized on X and blamed a syncing error in its servers.",
+      "search": "server room data center lights"
+    },
+    {
+      "text": "Before noon, it said most players could sign in again, five months after a day-long outage in July.",
+      "search": "gamer holding controller smiling"
+    }
+  ]
+}
