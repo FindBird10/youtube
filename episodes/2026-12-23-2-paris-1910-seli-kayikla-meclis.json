@@ -1,0 +1,57 @@
+{
+  "title": "Paris'te milletvekilleri meclise kayıkla gitti 🚣",
+  "format": "karanlik-tarih",
+  "subject": "flood",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "1910 Great Flood of Paris"
+  },
+  "description": "Sence bugün Paris böyle bir selde ne yapardı? 👇\n\nOcak 1910'da Seine Nehri taştı ve 28 Ocak'ta 8,62 metreyle rekor seviyeye ulaştı. 200 bin Parisli etkilendi, insanlar kayıklarla ve tahta geçitlerle dolaştı. Parisliler suyun yüksekliğini Alma Köprüsü'ndeki Zuhaf heykeline bakarak ölçtü.\n\nKaynak: Wikipedia (1910 Great Flood of Paris, Zouave (Pont de l'Alma)), Paris Belediyesi (paris.fr), Sortiraparis",
+  "tags": [
+    "1910 paris seli",
+    "paris seli",
+    "seine nehri",
+    "paris tarihi",
+    "zuhaf heykeli",
+    "alma köprüsü",
+    "paris sular altında",
+    "büyük sel",
+    "tarihin tuhaf olayları",
+    "karanlık tarih",
+    "eyfel kulesi",
+    "fransa tarihi"
+  ],
+  "hashtags": [
+    "#paris",
+    "#seine",
+    "#tarih"
+  ],
+  "publish_at": "2026-12-23T18:00:00Z",
+  "scenes": [
+    {
+      "text": "Paris'te milletvekilleri meclise kayıkla gitmek zorunda kaldı.",
+      "image": "Paris flood 1910"
+    },
+    {
+      "text": "1909-1910 kışında normalden fazla yağan yağmur toprağı suya doyurdu ve Seine Nehri yükselmeye başladı.",
+      "search": "heavy rain old european city street"
+    },
+    {
+      "text": "28 Ocak'ta su seviyesi 8,62 metreyle rekor kırdı; 200 bin Parisli etkilendi, 40 kilometre yol sular altında kaldı.",
+      "image": "flood"
+    },
+    {
+      "text": "Su sadece nehirden gelmedi, kanalizasyondan ve metro tünellerinden de sokaklara taştı; insanlar tahta geçitlerden yürüdü.",
+      "search": "flooded street wooden walkway"
+    },
+    {
+      "text": "Parisliler seviyeyi Alma Köprüsü'ndeki 5 metrelik Zuhaf heykeline bakarak ölçtü ve su heykelin omuzlarına kadar çıktı.",
+      "image": "Zouave",
+      "image_page": "Zouave (Pont de l'Alma)"
+    },
+    {
+      "text": "Seine ancak 15 Mart'ta normale döndü ve o heykel bugün de Paris'in sel ölçüsü olarak köprüde duruyor.",
+      "search": "Paris Seine bridge statue river"
+    }
+  ]
+}
