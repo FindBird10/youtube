@@ -1,0 +1,93 @@
+{
+  "title": "Kazuma Kiryu's last choice in Yakuza Kiwami",
+  "angle": "fate",
+  "subject": "kiryu",
+  "wiki": {
+    "site": "yakuza.fandom.com",
+    "page": "Kazuma Kiryu",
+    "avoid": [
+      "like a dragon",
+      "infinite wealth",
+      "gaiden",
+      "yakuza 6",
+      "yakuza 5",
+      "yakuza 4",
+      "yakuza 3",
+      "ishin",
+      "kenzan",
+      "concept",
+      "artwork",
+      "render",
+      "drama",
+      "takeuchi",
+      "movie",
+      "film",
+      "figure",
+      "statue",
+      "cover",
+      "logo",
+      "poster",
+      "card",
+      "ssr"
+    ]
+  },
+  "trailer": {
+    "steam_appid": 3717330
+  },
+  "description": "Would you have kept the chairman's seat? 👇\n\nMillennium Tower, ten billion yen, and the choice that ended Kiryu's first story. Spoilers for Yakuza and Yakuza Kiwami.\n\nFan-made content. Not affiliated with or endorsed by SEGA or Ryu Ga Gotoku Studio. Game images © their respective owners.",
+  "tags": [
+    "kazuma kiryu",
+    "kiryu",
+    "yakuza",
+    "yakuza kiwami",
+    "like a dragon",
+    "dragon of dojima",
+    "yakuza lore",
+    "yakuza kiwami ending",
+    "yakuza ending explained",
+    "millennium tower",
+    "haruka",
+    "ten billion yen"
+  ],
+  "hashtags": [
+    "#yakuza",
+    "#kiryu",
+    "#yakuzakiwami"
+  ],
+  "publish_at": "2026-12-25T02:00:00Z",
+  "scenes": [
+    {
+      "text": "Ten billion yen sat on the top floor of Millennium Tower.",
+      "image": "Kazuma Kiryu"
+    },
+    {
+      "text": "It was stolen from the Tojo Clan's bank. Kiryu climbed the tower with Haruka, a girl searching for her mother.",
+      "image": "Haruka Sawamura",
+      "image_page": "Haruka Sawamura"
+    },
+    {
+      "text": "Nishiki was waiting, and Kiryu beat him. Then Jingu shot Yumi, and she died in Kiryu's arms.",
+      "image": "Yumi Sawamura",
+      "image_page": "Yumi Sawamura"
+    },
+    {
+      "text": "Nishiki stabbed Jingu and fired at the bomb wired to the money. The blast killed them both.",
+      "image": "Akira Nishikiyama",
+      "image_page": "Akira Nishikiyama"
+    },
+    {
+      "text": "The Tojo Clan offered Kiryu the seat of Fourth Chairman.",
+      "image": "Kiryu chairman"
+    },
+    {
+      "text": "He took it, then handed it to Yukio Terada hours later.",
+      "image": "Yukio Terada",
+      "image_page": "Yukio Terada"
+    },
+    {
+      "text": "Then he left the yakuza to raise Haruka, Yumi's daughter, as his own.",
+      "image": "Kiryu Haruka",
+      "still": true
+    }
+  ]
+}
