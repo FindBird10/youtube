@@ -1,0 +1,72 @@
+{
+  "title": "For 70 years, the Sun almost lost its spots ☀️",
+  "hook": "THE SUN WENT QUIET",
+  "format": "dark-history",
+  "subject": "sun",
+  "emphasis": [
+    "70 years",
+    "50",
+    "Thames"
+  ],
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Maunder Minimum"
+  },
+  "description": "Could the Sun go quiet like this again? 👇\n\nFrom 1645 to 1715, sunspots almost disappeared: fewer than 50 were seen between 1672 and 1699, against 40,000–50,000 in a modern stretch that long. The same decades brought brutal European winters, though scientists still debate whether the quiet Sun caused them.\n\nSources: Wikipedia (Maunder Minimum; River Thames frost fairs; Great Frost of 1683–84), John Evelyn's diary (1684)",
+  "tags": [
+    "maunder minimum",
+    "sun lost its sunspots",
+    "when the sun went quiet",
+    "sunspots disappeared",
+    "little ice age",
+    "thames frost fair 1683",
+    "great frost 1683",
+    "solar minimum",
+    "grand solar minimum",
+    "dark history",
+    "history facts",
+    "sun facts",
+    "could the sun go quiet again"
+  ],
+  "hashtags": [
+    "#sun",
+    "#history",
+    "#littleiceage"
+  ],
+  "publish_at": "2026-12-25T00:00:00Z",
+  "scenes": [
+    {
+      "text": "The Sun went almost blank for 70 years.",
+      "nasa": "SDO sun solar minimum",
+      "search": "sun surface telescope"
+    },
+    {
+      "text": "From 1645 to 1715, astronomers in Paris and Danzig found almost no sunspots.",
+      "image": "Hevelius",
+      "image_page": "Johannes Hevelius",
+      "search": "old telescope observatory"
+    },
+    {
+      "text": "Between 1672 and 1699, fewer than 50 were logged. Today, 28 years bring 40,000 to 50,000.",
+      "image": "sunspot numbers",
+      "search": "sunspots close up sun"
+    },
+    {
+      "text": "In the winter of 1683, the Thames froze solid for 2 months.",
+      "image": "frost fair",
+      "image_page": "River Thames frost fairs",
+      "search": "frozen river ice winter"
+    },
+    {
+      "text": "John Evelyn watched coaches drive along the river, and wrote that birds and fish were perishing.",
+      "image": "Evelyn",
+      "image_page": "John Evelyn",
+      "search": "horse carriage snow"
+    },
+    {
+      "text": "Whether the quiet Sun caused the cold is still debated. Volcanoes are the leading suspect.",
+      "nasa": "volcano eruption from space",
+      "search": "volcano eruption smoke"
+    }
+  ]
+}
