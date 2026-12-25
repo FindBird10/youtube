@@ -1,0 +1,68 @@
+{
+  "title": "What if you sank to the bottom of the ocean? 🌊",
+  "hook": "SINK TO THE BOTTOM?",
+  "format": "what-if",
+  "subject": "ocean",
+  "emphasis": [
+    "11 kilometers",
+    "15,000",
+    "9,400"
+  ],
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Trieste (bathyscaphe)"
+  },
+  "description": "Would you have climbed into the Trieste? 👇\n\nThe Challenger Deep in the Mariana Trench is almost 11 km down, where water presses with about 15,000 pounds per square inch. Your air spaces would collapse, but your watery body would barely shrink. In 1960, Jacques Piccard and Don Walsh made it to the bottom in the Trieste and heard a window crack on the way down.\n\nSources: U.S. Naval History and Heritage Command (H-Gram 041: Trieste and the First Dive to the Deepest Part of the Oceans), IEEE Spectrum (Don Walsh Describes the Trip to the Bottom of the Mariana Trench), University of Illinois Physics Van Q&A, Scientific American",
+  "tags": [
+    "what if you went to the bottom of the mariana trench",
+    "mariana trench",
+    "challenger deep",
+    "bottom of the ocean",
+    "deepest point on earth",
+    "trieste bathyscaphe",
+    "jacques piccard don walsh",
+    "deep sea pressure human body",
+    "what happens to your body in the deep ocean",
+    "what if",
+    "ocean facts",
+    "science facts"
+  ],
+  "hashtags": [
+    "#ocean",
+    "#marianatrench",
+    "#deepsea"
+  ],
+  "publish_at": "2026-12-25T16:00:00Z",
+  "scenes": [
+    {
+      "text": "Sink into the Mariana Trench and your lungs collapse.",
+      "image": "Trieste bathyscaphe",
+      "search": "deep sea submersible dark water"
+    },
+    {
+      "text": "Its floor, the Challenger Deep, sits almost 11 kilometers down. Everest would vanish inside.",
+      "image": "Challenger Deep",
+      "image_page": "Challenger Deep",
+      "search": "ocean depth map"
+    },
+    {
+      "text": "The water presses with 15,000 pounds per square inch, 1,000 times the air above.",
+      "nasa": "Pacific Ocean from ISS",
+      "search": "deep ocean dark blue"
+    },
+    {
+      "text": "Your sinuses and ears get crushed flat. The rest of you, mostly water, barely shrinks.",
+      "search": "diver sinking underwater"
+    },
+    {
+      "text": "In 1960, Piccard and Walsh rode the Trieste down. Near 9,400 meters, a window cracked.",
+      "image": "Trieste Piccard Walsh",
+      "search": "vintage submarine crew 1960"
+    },
+    {
+      "text": "They landed anyway. Walsh said the silt made it look like a bowl of milk.",
+      "image": "Trieste",
+      "search": "seafloor sediment cloud"
+    }
+  ]
+}

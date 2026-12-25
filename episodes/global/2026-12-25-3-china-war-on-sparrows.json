@@ -1,0 +1,71 @@
+{
+  "title": "The year China tried to kill every sparrow 🐦",
+  "hook": "WAR ON SPARROWS",
+  "format": "dark-history",
+  "subject": "sparrow",
+  "emphasis": [
+    "2 billion",
+    "locusts",
+    "1958"
+  ],
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Four Pests campaign"
+  },
+  "description": "Could a single bird really matter this much? 👇\n\nIn 1958, the Four Pests campaign mobilized China against rats, flies, mosquitoes and sparrows. People banged pots and drums until the birds dropped from exhaustion; officials claimed about 2 billion were killed. Without sparrows, crop pests such as locusts surged. A recent working paper estimates the sparrow killing accounts for nearly 2 million of the Great Chinese Famine's deaths; other policies caused most of the famine.\n\nSources: Wikipedia (Four Pests campaign), Frank, Wang, Wang, Wang & You, \"Campaigning for Extinction\" (NBER w34087, via University of Chicago), VoxDev (2026)",
+  "tags": [
+    "four pests campaign",
+    "china war on sparrows",
+    "mao sparrows",
+    "great sparrow campaign",
+    "kill sparrows campaign 1958",
+    "great chinese famine",
+    "great leap forward",
+    "sparrows and locusts",
+    "polish embassy sparrows",
+    "dark history",
+    "history facts",
+    "ecological disaster"
+  ],
+  "hashtags": [
+    "#history",
+    "#china",
+    "#sparrows"
+  ],
+  "publish_at": "2026-12-26T00:00:00Z",
+  "scenes": [
+    {
+      "text": "Sparrows fell from the sky, too exhausted to fly.",
+      "image": "sparrows",
+      "search": "flock of sparrows flying"
+    },
+    {
+      "text": "In 1958, Mao Zedong ordered China to kill 4 pests: rats, flies, mosquitoes and sparrows.",
+      "image": "Four Pests poster",
+      "search": "chinese propaganda poster"
+    },
+    {
+      "text": "Millions banged pots and drums so the birds could never land. Officials claimed 2 billion died.",
+      "image": "sparrow campaign",
+      "search": "people banging drums crowd"
+    },
+    {
+      "text": "The Polish embassy in Beijing refused to join. After 2 days of drumming outside, staff shoveled out dead sparrows.",
+      "image": "tree sparrow",
+      "image_page": "Eurasian tree sparrow",
+      "search": "embassy gate old building"
+    },
+    {
+      "text": "But sparrows eat insects too. Locusts tore through the fields.",
+      "image": "locust swarm",
+      "image_page": "Locust",
+      "search": "locust swarm crops"
+    },
+    {
+      "text": "A recent study ties it to nearly 2 million famine deaths.",
+      "image": "famine",
+      "image_page": "Great Chinese Famine",
+      "search": "empty rice field dry"
+    }
+  ]
+}
