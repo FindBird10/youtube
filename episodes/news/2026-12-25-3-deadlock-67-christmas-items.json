@@ -1,0 +1,66 @@
+{
+  "title": "Deadlock gets 67 free Christmas items from Valve 🎄",
+  "hook": "THE BROKER IS BACK",
+  "subject": "deadlock",
+  "wiki": {
+    "site": "deadlock.wiki",
+    "page": "Update:December 22, 2026",
+    "avoid": [
+      "logo",
+      "icon",
+      "twitter",
+      "x.png"
+    ]
+  },
+  "description": "Which Broker item is the most broken? 👇\n\nValve's December 22 Deadlock holiday update brought back the Broker with 67 festive items that cost no souls but carry a random downside, including Christmas Truce, which turns bullets into snowballs. The shop runs in Standard and Ranked games until around Christmas.\n\nSources: Valve Steam announcement (Dec 22, 2026), Kotaku (Dec 23, 2026), Deadlock Wiki (Dec 2026)\nGame images © Valve.",
+  "tags": [
+    "deadlock",
+    "deadlock valve",
+    "deadlock christmas",
+    "deadlock christmas update",
+    "deadlock broker",
+    "deadlock holiday update",
+    "deadlock winter event",
+    "deadlock christmas truce",
+    "deadlock new items",
+    "deadlock ranked",
+    "deadlock news",
+    "deadlock patch notes",
+    "valve"
+  ],
+  "hashtags": [
+    "#deadlock",
+    "#valve",
+    "#christmas"
+  ],
+  "publish_at": "2026-12-25T23:00:00Z",
+  "scenes": [
+    {
+      "text": "Valve gave Deadlock 67 free Christmas items.",
+      "image": "Christmas",
+      "search": "christmas lights city night"
+    },
+    {
+      "text": "The December 22 update brought back the Broker, a shady shopkeeper in the game's New York.",
+      "image": "Broker",
+      "search": "new york street night snow"
+    },
+    {
+      "text": "His items cost no souls. The catch is a random downside attached to each one.",
+      "search": "gaming pc setup rgb dark room"
+    },
+    {
+      "text": "One is called Christmas Truce. Bullets turn into snowballs, and nobody can deal or take damage.",
+      "image": "Truce",
+      "search": "snowball fight snow"
+    },
+    {
+      "text": "Kotaku reports the items show up in ranked too, throwing off the balance.",
+      "search": "esports players computers arena"
+    },
+    {
+      "text": "Valve says police will likely shut him down around Christmas.",
+      "search": "police lights night street"
+    }
+  ]
+}
