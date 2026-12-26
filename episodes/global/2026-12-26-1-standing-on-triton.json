@@ -1,0 +1,59 @@
+{
+  "title": "What if you stood on Neptune's moon Triton? 🧊",
+  "hook": "STANDING ON TRITON",
+  "format": "what-if",
+  "subject": "triton",
+  "emphasis": [
+    "frozen air",
+    "minus 235",
+    "8 kilometers"
+  ],
+  "description": "Would you want to see those geysers up close? 👇\n\nWhat would it be like to stand on Triton, Neptune's largest moon? Its crust is frozen nitrogen at about minus 235°C, its gravity is 8% of Earth's, and Voyager 2 photographed dark plumes rising about 8 km during its flyby on August 25, 1989. Scientists think Triton is a captured Kuiper Belt object, and Neptune's gravity is slowly pulling it closer.\n\nSources: NASA Science (Triton), NASA/JPL Voyager 2 images, The Planetary Society (Triton)",
+  "tags": [
+    "what if you stood on triton",
+    "triton moon",
+    "neptune moon triton",
+    "triton geysers",
+    "coldest moon in the solar system",
+    "voyager 2 triton",
+    "frozen nitrogen",
+    "retrograde moon",
+    "what if",
+    "space facts",
+    "neptune",
+    "kuiper belt"
+  ],
+  "hashtags": [
+    "#triton",
+    "#neptune",
+    "#space"
+  ],
+  "publish_at": "2026-12-26T16:00:00Z",
+  "scenes": [
+    {
+      "text": "You'd be standing on frozen air.",
+      "nasa": "Triton Voyager 2",
+      "search": "icy moon surface"
+    },
+    {
+      "text": "Triton's crust is nitrogen ice, the gas that fills most of every breath you take. At minus 235 degrees Celsius, it's solid.",
+      "nasa": "Triton global color mosaic",
+      "search": "frozen ice surface closeup"
+    },
+    {
+      "text": "Gravity is 8% of Earth's. You'd weigh about as much as a house cat.",
+      "nasa": "Triton south polar terrain",
+      "search": "astronaut low gravity jump"
+    },
+    {
+      "text": "Nearby, geysers throw dark plumes 8 kilometers up. Voyager 2 caught them on August 25, 1989.",
+      "nasa": "Triton geyser plumes",
+      "search": "geyser eruption steam"
+    },
+    {
+      "text": "Triton orbits backward, likely captured from the Kuiper Belt. Millions of years from now, Neptune may tear it into a ring.",
+      "nasa": "Neptune Voyager 2",
+      "search": "blue planet neptune"
+    }
+  ]
+}
