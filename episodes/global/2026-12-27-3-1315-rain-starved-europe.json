@@ -1,0 +1,64 @@
+{
+  "title": "The rain that starved northern Europe 🌧️",
+  "hook": "IT KEPT RAINING",
+  "format": "dark-history",
+  "subject": "famine",
+  "emphasis": [
+    "1315",
+    "20 shillings",
+    "10 percent"
+  ],
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Great Famine of 1315–1317"
+  },
+  "description": "Could a few wet years do this today? 👇\n\nIn 1314 extraordinary rains began across Europe north of the Alps. Soil-moisture reconstructions from tree rings show 1315 was the wettest year in Europe between 1300 and 2012. Harvests failed from the British Isles to Germany, wheat rose from 5 shillings a quarter in 1313 to 20, and chronicler Johannes de Trokelowe wrote that the king could hardly find bread at St Albans in August 1315. Up to 10% of northern Europe's 30-plus million people may have died; exact tolls are unknown.\n\nSources: OpenStax World History Vol. 1 (16.2 Famine, Climate Change, and Migration), Lamont-Doherty Earth Observatory / Columbia University (Baek et al.), Fordham Internet Medieval Sourcebook (Johannes de Trokelowe, Annales), Smith College Climate Lit",
+  "tags": [
+    "great famine 1315",
+    "great famine of 1315 1317",
+    "medieval famine",
+    "year it never stopped raining",
+    "1315 rain europe",
+    "worst famine in europe",
+    "edward ii famine",
+    "medieval history",
+    "little ice age",
+    "dark history",
+    "history facts",
+    "climate history"
+  ],
+  "hashtags": [
+    "#history",
+    "#medieval",
+    "#famine"
+  ],
+  "publish_at": "2026-12-28T00:00:00Z",
+  "scenes": [
+    {
+      "text": "For three summers, northern Europe's grain rotted in the mud.",
+      "image": "famine",
+      "search": "heavy rain wheat field"
+    },
+    {
+      "text": "The rain began in 1314. Tree rings show 1315 was Europe's wettest year since at least 1300.",
+      "image": "harvest field",
+      "search": "flooded farmland rain"
+    },
+    {
+      "text": "In England, wheat that sold for 5 shillings in 1313 now cost 20.",
+      "image": "medieval",
+      "search": "wheat grain sack"
+    },
+    {
+      "text": "In August 1315, King Edward the Second reached St Albans. A chronicler wrote that bread for him could hardly be found.",
+      "image": "Edward",
+      "image_page": "Edward II of England",
+      "search": "medieval abbey england"
+    },
+    {
+      "text": "Harvests began to recover in 1317. By then, up to 10 percent of northern Europe's 30 million people may have died.",
+      "image": "famine",
+      "search": "medieval village winter"
+    }
+  ]
+}

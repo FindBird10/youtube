@@ -1,0 +1,59 @@
+{
+  "title": "Space makes your body destroy its own blood 🩸",
+  "hook": "SPACE EATS YOUR BLOOD",
+  "format": "body",
+  "subject": "astronaut",
+  "emphasis": [
+    "3 million",
+    "54 percent",
+    "30 percent"
+  ],
+  "description": "Would you still go to Mars knowing this? 👇\n\nA 2022 study in Nature Medicine led by Guy Trudel of The Ottawa Hospital and the University of Ottawa tracked 14 astronauts on 6-month ISS missions. On Earth the body destroys about 2 million red blood cells a second; in space it was about 3 million, 54% more. The team measured it through carbon monoxide in the astronauts' breath. 5 of 13 were clinically anemic after landing, and a year later destruction was still 30% above preflight levels.\n\nSources: NASA (Scientists find increased red blood cell destruction during spaceflight, 2022), Ottawa Hospital Research Institute (Jan 14, 2022), Nature Medicine (Trudel et al., 2022)",
+  "tags": [
+    "space anemia",
+    "red blood cells in space",
+    "what happens to your body in space",
+    "astronaut blood",
+    "space anemia study",
+    "guy trudel",
+    "nasa astronaut health",
+    "human body in space",
+    "mars mission health",
+    "why astronauts get anemia",
+    "body facts",
+    "iss astronauts"
+  ],
+  "hashtags": [
+    "#space",
+    "#astronaut",
+    "#humanbody"
+  ],
+  "publish_at": "2026-12-27T20:00:00Z",
+  "scenes": [
+    {
+      "text": "In space, you destroy 3 million blood cells a second.",
+      "nasa": "astronaut blood draw ISS",
+      "search": "blood sample tube lab"
+    },
+    {
+      "text": "On Earth, it's 2 million. In orbit, it's 54 percent more, for your whole stay.",
+      "nasa": "astronaut floating space station",
+      "search": "red blood cells microscope"
+    },
+    {
+      "text": "Guy Trudel's team in Ottawa tracked 14 astronauts through their breath. Each destroyed heme molecule releases one molecule of carbon monoxide.",
+      "nasa": "astronaut breath sample ISS",
+      "search": "scientist breath test"
+    },
+    {
+      "text": "Weightless, you barely notice. Then you land: 5 of 13 were clinically anemic.",
+      "nasa": "Soyuz landing astronaut",
+      "search": "astronaut landing capsule"
+    },
+    {
+      "text": "A year later, they were still destroying 30 percent more red blood cells than before launch.",
+      "nasa": "astronaut medical exam",
+      "search": "doctor checking patient"
+    }
+  ]
+}
