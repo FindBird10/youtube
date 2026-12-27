@@ -1,0 +1,57 @@
+{
+  "title": "Escape from Tarkov Season 2 brings UN patrols 🪖",
+  "hook": "UNTAR CONTROL IS LIVE",
+  "subject": "tarkov",
+  "trailer": {
+    "steam_appid": 3932890
+  },
+  "description": "Are you jumping into the new season? 👇\n\nEscape from Tarkov's second PvP season, UNTAR Control, started on December 26, 2026 with patch 1.4.0.0. UN peacekeeper squads now hold key points and fire on Scavs, many extracts have new requirements, and the seasonal Flea Market opens only after a community fuel task for Peacekeeper.\n\nSources: Battlestate Games Telegram posts (Dec 25-26, 2026, via Space4Games), Nikita Buyanov on X (Dec 21, 2026), iXBT.games (Dec 25, 2026), Space4Games (Dec 26, 2026), Insider Gaming (Dec 22, 2026)\nGame footage/images © their respective owners.",
+  "tags": [
+    "escape from tarkov",
+    "tarkov",
+    "tarkov season 2",
+    "untar control",
+    "escape from tarkov season 2",
+    "tarkov patch 1.4",
+    "tarkov 1.4.0.0",
+    "tarkov untar",
+    "escape from tarkov news",
+    "tarkov flea market",
+    "battlestate games",
+    "nikita buyanov",
+    "eft",
+    "extraction shooter"
+  ],
+  "hashtags": [
+    "#escapefromtarkov",
+    "#tarkov",
+    "#battlestategames"
+  ],
+  "publish_at": "2026-12-27T18:00:00Z",
+  "scenes": [
+    {
+      "text": "UN peacekeepers now patrol Escape from Tarkov.",
+      "trailer": true
+    },
+    {
+      "text": "Season 2, UNTAR Control, started December 26 with patch 1.4.0.0 after 7 to 9 hours offline.",
+      "trailer": true
+    },
+    {
+      "text": "UNTAR squads hold key points and shoot Scavs and their bosses on sight.",
+      "search": "soldiers patrol snowy ruins"
+    },
+    {
+      "text": "Familiar extracts are closed early in a raid; some need a certain item or skill level.",
+      "search": "military checkpoint barrier winter"
+    },
+    {
+      "text": "The seasonal Flea Market stays shut until players finish a shared fuel task for Peacekeeper.",
+      "search": "fuel canisters stacked warehouse"
+    },
+    {
+      "text": "Nikita Buyanov says the UNTAR content reaches regular PvP and PvE only after the season ends.",
+      "trailer": true
+    }
+  ]
+}
