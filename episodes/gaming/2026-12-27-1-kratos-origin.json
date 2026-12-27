@@ -1,0 +1,76 @@
+{
+  "title": "Why Kratos wears his brother's mark in God of War",
+  "angle": "origin",
+  "subject": "kratos",
+  "wiki": {
+    "site": "godofwar.fandom.com",
+    "page": "Kratos",
+    "avoid": [
+      "concept",
+      "artwork",
+      "fan",
+      "mod",
+      "cosplay",
+      "merch",
+      "figure",
+      "statue",
+      "chains of olympus",
+      "mobile",
+      "laufey"
+    ]
+  },
+  "description": "Would you have forgiven Ares? 👇\n\nThe story behind Kratos' red tattoo and his lost brother Deimos. Spoilers for God of War: Ghost of Sparta.\n\nFan-made content. Not affiliated with or endorsed by Santa Monica Studio or Sony Interactive Entertainment. Game images © their respective owners.",
+  "tags": [
+    "kratos",
+    "god of war",
+    "kratos tattoo",
+    "deimos",
+    "kratos brother",
+    "kratos story",
+    "kratos explained",
+    "god of war lore",
+    "ghost of sparta",
+    "god of war deimos",
+    "kratos origin",
+    "ghost of sparta story"
+  ],
+  "hashtags": [
+    "#godofwar",
+    "#kratos",
+    "#deimos"
+  ],
+  "publish_at": "2026-12-27T18:00:00Z",
+  "scenes": [
+    {
+      "text": "Kratos' red tattoo is a copy of his little brother's birthmark.",
+      "image": "Kratos"
+    },
+    {
+      "text": "As boys in Sparta, Kratos and Deimos trained side by side.",
+      "image": "Deimos",
+      "image_page": "Deimos"
+    },
+    {
+      "text": "Zeus feared a prophecy about a marked warrior who would bring down Olympus, so he sent Ares and Athena.",
+      "image": "Zeus",
+      "image_page": "Zeus"
+    },
+    {
+      "text": "Ares noticed the strange marks on Deimos and took the boy to Thanatos, the god of death.",
+      "image": "Ares",
+      "image_page": "Ares"
+    },
+    {
+      "text": "Kratos tried to stop him. Ares knocked him aside, leaving the scar over his right eye.",
+      "image": "Kratos scar"
+    },
+    {
+      "text": "Kratos tattooed those marks onto his own skin. Only in the 2010 game Ghost of Sparta did he learn Deimos was still alive.",
+      "image": "Kratos tattoo",
+      "still": true
+    }
+  ],
+  "trailer": {
+    "steam_appid": 1593500
+  }
+}
