@@ -1,0 +1,70 @@
+{
+  "title": "The Soviet blast that erased 22 villages ☢️",
+  "hook": "THE VILLAGES VANISHED",
+  "format": "dark-history",
+  "subject": "nuclear",
+  "emphasis": [
+    "1957",
+    "70 tons",
+    "1989"
+  ],
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Kyshtym disaster"
+  },
+  "description": "Why do so few people know this one? 👇\n\nOn Sunday, September 29, 1957, at 4:22 p.m., a cooling failure made a tank of radioactive waste explode at the secret Mayak plant in the Soviet Urals, with the force of at least 70 tons of TNT. It lifted a 160-ton concrete slab, and the plume left the East Urals Radioactive Trace across an area home to about 270,000 people. Residents saw unusual colors in the sky, and the regional press speculated about northern lights. About 10,000 people were evacuated from 22 villages, crops were buried and the villages demolished. It is rated Level 6 on the INES scale, behind only Chernobyl and Fukushima. The West learned details in 1976 from Soviet emigrant Zhores Medvedev; declassification began in 1989.\n\nSources: Wikipedia (Kyshtym disaster), Thomas Rabl, Arcadia 2012 no. 20 (Rachel Carson Center, The Nuclear Disaster of Kyshtym 1957 and the Politics of the Cold War)",
+  "tags": [
+    "kyshtym disaster",
+    "mayak disaster",
+    "1957 nuclear disaster",
+    "soviet nuclear secret",
+    "east urals radioactive trace",
+    "worst nuclear disasters",
+    "nuclear accident before chernobyl",
+    "kyshtym 1957",
+    "zhores medvedev",
+    "dark history",
+    "history facts",
+    "cold war secrets",
+    "nuclear history"
+  ],
+  "hashtags": [
+    "#history",
+    "#nuclear",
+    "#coldwar"
+  ],
+  "publish_at": "2026-12-29T00:00:00Z",
+  "scenes": [
+    {
+      "text": "In 1957, 22 Soviet villages vanished from the map.",
+      "image": "EURT map Kyshtym",
+      "search": "abandoned village snow russia"
+    },
+    {
+      "text": "On September 29, a tank of nuclear waste exploded at the secret Mayak plant.",
+      "image": "Mayak",
+      "image_page": "Mayak",
+      "search": "soviet industrial plant"
+    },
+    {
+      "text": "It hit with the force of 70 tons of TNT and threw a 160-ton concrete lid.",
+      "image": "Mayak plant",
+      "image_page": "Mayak",
+      "search": "concrete ruins industrial"
+    },
+    {
+      "text": "People saw strange colors in the sky. The local press talked about northern lights.",
+      "search": "aurora night sky glow"
+    },
+    {
+      "text": "About 10,000 people were moved out. Crops were buried, and their villages bulldozed.",
+      "image": "Karachay",
+      "search": "empty field birch forest"
+    },
+    {
+      "text": "The West learned the details in 1976. Moscow began opening the files in 1989.",
+      "image": "monument Kyshtym liquidators",
+      "search": "old soviet documents"
+    }
+  ]
+}
