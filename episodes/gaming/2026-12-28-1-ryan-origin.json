@@ -1,0 +1,72 @@
+{
+  "title": "Why Andrew Ryan built Rapture in BioShock",
+  "angle": "origin",
+  "subject": "ryan",
+  "wiki": {
+    "site": "bioshock.fandom.com",
+    "page": "Andrew Ryan",
+    "avoid": [
+      "concept",
+      "artwork",
+      "fan",
+      "cosplay",
+      "figure",
+      "statue",
+      "infinite",
+      "columbia",
+      "burial at sea",
+      "bioshock 2",
+      "merch"
+    ]
+  },
+  "description": "Would you have moved to Rapture? 👇\n\nHow Andrei Rianofski became Andrew Ryan and built a city under the Atlantic in BioShock. Spoilers for BioShock.\n\nFan-made content. Not affiliated with or endorsed by 2K or Irrational Games. Game images © their respective owners.",
+  "tags": [
+    "andrew ryan",
+    "bioshock",
+    "bioshock lore",
+    "andrew ryan story",
+    "andrew ryan explained",
+    "rapture bioshock",
+    "bioshock remastered",
+    "bioshock story",
+    "no gods or kings only man",
+    "bioshock rapture origin",
+    "bioshock remake",
+    "andrei rianofski"
+  ],
+  "hashtags": [
+    "#bioshock",
+    "#andrewryan",
+    "#rapture"
+  ],
+  "publish_at": "2026-12-28T18:00:00Z",
+  "scenes": [
+    {
+      "text": "Andrew Ryan once burned his own forest to spite the government.",
+      "image": "Andrew Ryan"
+    },
+    {
+      "text": "Born Andrei Rianofski near Minsk, he fled the revolution in 1919.",
+      "image": "Andrew Ryan portrait"
+    },
+    {
+      "text": "In America he got rich. When officials tried to make his private forest a public park, he burned it.",
+      "image": "Andrew Ryan"
+    },
+    {
+      "text": "No state or church would take his work again. So he looked to the bottom of the Atlantic.",
+      "image": "Rapture"
+    },
+    {
+      "text": "From the deck of his ship, the Olympian, he chose the spot and built a city on the sea floor.",
+      "image": "Rapture city"
+    },
+    {
+      "text": "He called it Rapture, and the banner at the door said it plainly: no gods or kings, only man.",
+      "image": "Market Street Andrew Ryan banner"
+    }
+  ],
+  "trailer": {
+    "steam_appid": 409710
+  }
+}
