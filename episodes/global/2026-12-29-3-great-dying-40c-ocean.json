@@ -1,0 +1,71 @@
+{
+  "title": "When the ocean was as hot as a bath 🌋",
+  "hook": "THE OCEAN HIT 40°C",
+  "format": "dark-history",
+  "subject": "extinction",
+  "emphasis": [
+    "40",
+    "96%",
+    "5 million"
+  ],
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Permian–Triassic extinction event"
+  },
+  "description": "Could Earth ever get this hot again? 👇\n\nAbout 252 million years ago, the Siberian Traps poured out lava over as much as 7 million square km, nearly the size of Australia. In the Great Dying that followed, about 96 percent of marine species vanished. A 2012 study in Science led by Yadong Sun (University of Leeds and China University of Geosciences) used conodont fossils from south China to estimate sea-surface temperatures of about 40°C and 50-60°C on land. No fish or marine reptiles were found in the tropics, and the dead zone lasted about 5 million years, against the tens of thousands of years typical after a mass extinction.\n\nSources: University of Leeds (Tropical collapse caused by lethal heat, 2012), Sun et al., Science 338 (2012), University of Washington/Stanford (What caused Earth's biggest mass extinction?, 2018), Live Science",
+  "tags": [
+    "great dying",
+    "permian extinction",
+    "permian triassic extinction",
+    "biggest mass extinction",
+    "siberian traps",
+    "ocean 40 degrees",
+    "hottest ocean ever",
+    "mass extinction",
+    "earth history",
+    "dark history",
+    "252 million years ago",
+    "lethally hot",
+    "climate history"
+  ],
+  "hashtags": [
+    "#history",
+    "#extinction",
+    "#earth"
+  ],
+  "publish_at": "2026-12-30T00:00:00Z",
+  "scenes": [
+    {
+      "text": "The tropical ocean once reached 40 degrees Celsius.",
+      "nasa": "sea surface temperature",
+      "search": "hot ocean sun glare"
+    },
+    {
+      "text": "That was 252 million years ago, after Siberian lava flooded an area nearly the size of Australia.",
+      "nasa": "volcano eruption from space",
+      "image": "Siberian Traps",
+      "image_page": "Siberian Traps",
+      "search": "lava flow volcano"
+    },
+    {
+      "text": "About 96% of sea species died. Scientists call it the Great Dying.",
+      "image": "extinction intensity",
+      "search": "fossil rock layers"
+    },
+    {
+      "text": "In 2012, Yadong Sun's team read that heat in fossil teeth from China.",
+      "image": "conodont",
+      "search": "fossil teeth microscope"
+    },
+    {
+      "text": "No fish or marine reptiles lived near the equator. Land hit 50 to 60 degrees.",
+      "image": "Permian Triassic boundary",
+      "search": "empty desert heat"
+    },
+    {
+      "text": "After most mass extinctions, life recovers in tens of thousands of years. This took 5 million.",
+      "image": "Pangaea",
+      "search": "barren seafloor"
+    }
+  ]
+}
