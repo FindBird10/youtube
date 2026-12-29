@@ -1,0 +1,57 @@
+{
+  "title": "Berlin Duvarı'nı bir basın toplantısı açtı 🧱",
+  "format": "karanlik-tarih",
+  "subject": "wall",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Fall of the Berlin Wall"
+  },
+  "description": "Sence o cevap bir hata mıydı? 👇\n\n9 Kasım 1989'da Doğu Alman sözcü Günter Schabowski, yeni seyahat kurallarının ne zaman başlayacağı sorusuna \"bildiğim kadarıyla hemen\" diye cevap verdi; kurallar aslında ertesi gün yürürlüğe girecekti. Aynı gece Harald Jäger Bornholmer Caddesi sınır kapısını açtı ve 155 kilometrelik Berlin Duvarı delindi.\n\nKaynak: Wikipedia (Fall of the Berlin Wall, Günter Schabowski, Berlin Wall) ve kaynakları",
+  "tags": [
+    "berlin duvarı",
+    "berlin duvarı nasıl yıkıldı",
+    "berlin duvarının yıkılışı",
+    "günter schabowski",
+    "9 kasım 1989",
+    "doğu almanya",
+    "batı berlin",
+    "soğuk savaş",
+    "brandenburg kapısı",
+    "tarihin tuhaf olayları",
+    "tarihi hatalar",
+    "almanya tarihi"
+  ],
+  "hashtags": [
+    "#berlinduvarı",
+    "#soğuksavaş",
+    "#berlin"
+  ],
+  "publish_at": "2026-12-29T18:00:00Z",
+  "scenes": [
+    {
+      "text": "Binlerce insan bir gecede beton bir duvarın üstüne çıktı.",
+      "image": "Brandenburg Gate"
+    },
+    {
+      "text": "155 kilometrelik Berlin Duvarı 28 yıldır şehri ikiye bölüyordu ve onu aşmaya çalışan en az 136 kişi ölmüştü.",
+      "search": "concrete wall barbed wire night"
+    },
+    {
+      "text": "9 Kasım 1989'da Doğu Alman sözcü Günter Schabowski'ye yeni seyahat kurallarını anlatan bir not verildi, ama hiçbir ayrıntı söylenmedi.",
+      "image": "Schabowski",
+      "image_page": "Günter Schabowski"
+    },
+    {
+      "text": "Bir gazeteci kuralların ne zaman başlayacağını sordu; Schabowski notuna baktı ve 18:53'te \"Bildiğim kadarıyla hemen, gecikmeksizin\" dedi.",
+      "search": "old press conference microphones"
+    },
+    {
+      "text": "Kurallar ertesi gün başlayacaktı, ama haberi televizyonda izleyen kalabalık sınır kapılarına yürüdü.",
+      "search": "crowd night border checkpoint lights"
+    },
+    {
+      "text": "Gece 23:30'da Bornholmer Caddesi'ndeki kapının komutanı Harald Jäger kalabalığı durduramayacağını anladı ve bariyerleri kaldırdı.",
+      "image": "Wall"
+    }
+  ]
+}
