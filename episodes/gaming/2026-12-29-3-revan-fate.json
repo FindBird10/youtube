@@ -1,0 +1,86 @@
+{
+  "title": "Revan's final choice on the Star Forge in Star Wars KOTOR",
+  "angle": "fate",
+  "subject": "revan",
+  "wiki": {
+    "site": "starwars.fandom.com",
+    "page": "Revan/Legends",
+    "avoid": [
+      "swtor",
+      "shadow of revan",
+      "galaxy of heroes",
+      "swgoh",
+      "comic",
+      "concept",
+      "lego",
+      "card",
+      "novel",
+      "fortnite",
+      "cosplay",
+      "figure",
+      "statue",
+      "fallen empire",
+      "kotfe",
+      "eternal",
+      "foundry",
+      "battlefront",
+      "cover",
+      "art",
+      "tcg",
+      "tfu"
+    ]
+  },
+  "description": "Light side or dark side, which ending did you pick? 👇\n\nRevan's choice on the Star Forge and what happened to him after. Spoilers for Star Wars: Knights of the Old Republic.\n\nFan-made content. Not affiliated with or endorsed by Lucasfilm, Disney or BioWare. Game images © their respective owners.",
+  "tags": [
+    "revan",
+    "darth revan",
+    "kotor",
+    "star wars kotor",
+    "knights of the old republic",
+    "star wars knights of the old republic",
+    "revan story",
+    "revan explained",
+    "kotor lore",
+    "darth malak",
+    "bastila shan",
+    "star wars lore",
+    "kotor ending",
+    "star forge",
+    "revan fate"
+  ],
+  "hashtags": [
+    "#kotor",
+    "#revan",
+    "#starwars"
+  ],
+  "publish_at": "2026-12-30T02:00:00Z",
+  "scenes": [
+    {
+      "text": "On the Star Forge, Revan had to decide who he was.",
+      "image": "Revan"
+    },
+    {
+      "text": "Above Lehon he faced Malak, the friend who once fired on him. Only one walked away.",
+      "image": "Revan Malak duel"
+    },
+    {
+      "text": "In the light side ending, Bastila returns to the Jedi and Revan is given the Cross of Glory.",
+      "image": "Revan Bastila"
+    },
+    {
+      "text": "In the dark ending, he takes the Sith fleet and rules again as Dark Lord.",
+      "image": "Darth Revan"
+    },
+    {
+      "text": "Star Wars Legends chose the light. Revan later went into the Unknown Regions to face the true Sith Emperor.",
+      "image": "Revan Sith Emperor"
+    },
+    {
+      "text": "He lost, and the man who saved the galaxy spent the next three hundred years as the Emperor's prisoner.",
+      "image": "Revan"
+    }
+  ],
+  "trailer": {
+    "steam_appid": 32370
+  }
+}

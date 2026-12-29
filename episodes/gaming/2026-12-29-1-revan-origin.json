@@ -1,0 +1,86 @@
+{
+  "title": "Why Revan defied the Jedi in Star Wars KOTOR",
+  "angle": "origin",
+  "subject": "revan",
+  "wiki": {
+    "site": "starwars.fandom.com",
+    "page": "Revan/Legends",
+    "avoid": [
+      "swtor",
+      "shadow of revan",
+      "galaxy of heroes",
+      "swgoh",
+      "comic",
+      "concept",
+      "lego",
+      "card",
+      "novel",
+      "fortnite",
+      "cosplay",
+      "figure",
+      "statue",
+      "fallen empire",
+      "kotfe",
+      "eternal",
+      "foundry",
+      "battlefront",
+      "cover",
+      "art",
+      "tcg",
+      "tfu"
+    ]
+  },
+  "description": "Was Revan right to go to war? 👇\n\nHow a young Jedi Knight led the fight against the Mandalorians and came back as Darth Revan. Spoilers for Star Wars: Knights of the Old Republic.\n\nFan-made content. Not affiliated with or endorsed by Lucasfilm, Disney or BioWare. Game images © their respective owners.",
+  "tags": [
+    "revan",
+    "darth revan",
+    "kotor",
+    "star wars kotor",
+    "knights of the old republic",
+    "star wars knights of the old republic",
+    "revan story",
+    "revan explained",
+    "kotor lore",
+    "darth malak",
+    "bastila shan",
+    "star wars lore",
+    "revan origin",
+    "mandalorian wars",
+    "kotor remake"
+  ],
+  "hashtags": [
+    "#kotor",
+    "#revan",
+    "#starwars"
+  ],
+  "publish_at": "2026-12-29T18:00:00Z",
+  "scenes": [
+    {
+      "text": "Revan went to war the day the Jedi Council said no.",
+      "image": "Revan"
+    },
+    {
+      "text": "Around 3964 BBY, the Mandalorians were burning Republic worlds, and the Council waited.",
+      "image": "Revan Mandalorian Wars"
+    },
+    {
+      "text": "A young knight named Revan refused, and led Jedi to the front with his closest friend, Alek.",
+      "image": "Revan Malak"
+    },
+    {
+      "text": "On Cathar he took a dead Mandalorian's mask and swore to wear it until the war was paid for.",
+      "image": "Revan mask"
+    },
+    {
+      "text": "At Malachor V he killed Mandalore in single combat, and a superweapon cracked the planet in half.",
+      "image": "Revan Malachor"
+    },
+    {
+      "text": "Then the two friends went into the Unknown Regions to find what started it. They came back as Darth Revan and Darth Malak.",
+      "image": "Darth Revan"
+    }
+  ],
+  "trailer": {
+    "steam_appid": 32370
+  }
+}
