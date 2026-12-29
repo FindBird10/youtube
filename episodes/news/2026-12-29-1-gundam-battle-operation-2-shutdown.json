@@ -1,0 +1,63 @@
+{
+  "title": "Gundam Battle Operation 2 goes offline in 2027 🛑",
+  "hook": "GBO2 IS SHUTTING DOWN",
+  "subject": "gundam",
+  "trailer": {
+    "steam_appid": 1367080
+  },
+  "wiki": {
+    "site": "gundam.fandom.com",
+    "page": "Mobile Suit Gundam: Battle Operation 2",
+    "avoid": [
+      "logo",
+      "icon"
+    ]
+  },
+  "description": "How many years did you play GBO2? 👇\n\nBandai Namco announced on December 28, 2026 that online services for Mobile Suit Gundam: Battle Operation 2 will end in Spring 2027 on PlayStation and Steam. An offline version with MS View and Free Practice is planned.\n\nSources: Bandai Namco notice (bo2.ggame.jp, Dec 28, 2026), Steam announcement, OpenCritic/Respec (Dec 28, 2026)\nGame footage/images © their respective owners.",
+  "tags": [
+    "gundam battle operation 2",
+    "gbo2",
+    "gundam battle operation 2 shutdown",
+    "gundam battle operation 2 end of service",
+    "gbo2 offline version",
+    "gundam games",
+    "bandai namco",
+    "mobile suit gundam",
+    "gundam news",
+    "game shutting down",
+    "gbo2 steam",
+    "gbo2 ps5"
+  ],
+  "hashtags": [
+    "#gundam",
+    "#gbo2",
+    "#bandainamco"
+  ],
+  "publish_at": "2026-12-29T14:00:00Z",
+  "scenes": [
+    {
+      "text": "Gundam Battle Operation 2 is going offline.",
+      "trailer": true
+    },
+    {
+      "text": "Bandai Namco says online services end in Spring 2027, with the exact date still to come.",
+      "search": "server room lights dark data center"
+    },
+    {
+      "text": "That's 8 years on PlayStation and 3 on Steam.",
+      "trailer": true
+    },
+    {
+      "text": "The game won't vanish completely. An offline version based on the current app is planned.",
+      "image": "battle operation"
+    },
+    {
+      "text": "It will let players view their Mobile Suits in MS View and pilot them in Free Practice.",
+      "trailer": true
+    },
+    {
+      "text": "Until Spring, Clans and every battle mode stay fully open.",
+      "search": "game controller close up dark room"
+    }
+  ]
+}
