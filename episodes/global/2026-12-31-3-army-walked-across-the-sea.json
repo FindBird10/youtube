@@ -1,0 +1,66 @@
+{
+  "title": "The winter an army walked across the sea 🧊",
+  "hook": "AN ARMY ON THE SEA",
+  "format": "dark-history",
+  "subject": "ice",
+  "emphasis": [
+    "across the sea",
+    "three horses",
+    "a third"
+  ],
+  "description": "Would you have stepped onto that ice? 👇\n\nIn the winter of 1658, during the Little Ice Age, the straits between Denmark's islands froze. Sweden's King Charles X Gustav marched thousands of soldiers across the Little Belt and the Great Belt. The ice cracked under the king's sled, drowning its crew, his bodyguard and three horses, and two cavalry squadrons fell through. With Swedish troops 22 km from Copenhagen, Denmark–Norway signed the Treaty of Roskilde and gave up about a third of its territory, including Scania.\n\nSources: Wikipedia (March Across the Belts; Treaty of Roskilde), The Irish Times (An icy walk to victory, 1998)",
+  "tags": [
+    "march across the belts",
+    "army walked across frozen sea",
+    "little ice age",
+    "charles x gustav",
+    "treaty of roskilde",
+    "frozen sea 1658",
+    "sweden denmark war",
+    "great belt frozen",
+    "dark history",
+    "history facts",
+    "frozen baltic sea",
+    "weird history"
+  ],
+  "hashtags": [
+    "#history",
+    "#littleiceage",
+    "#sweden"
+  ],
+  "publish_at": "2027-01-01T00:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "March Across the Belts"
+  },
+  "scenes": [
+    {
+      "text": "A whole army walked across the sea.",
+      "image": "ice Belt Karl Gustav painting",
+      "search": "frozen sea ice horizon"
+    },
+    {
+      "text": "In 1658, the Little Ice Age froze the straits between Denmark's islands. Sweden's King Charles X Gustav marched thousands of soldiers onto the ice.",
+      "image": "Avercamp winter ice",
+      "image_page": "Little Ice Age",
+      "search": "frozen coast winter"
+    },
+    {
+      "text": "Near the king, it cracked. His sled crew, his bodyguard and three horses went under. Two cavalry squadrons vanished.",
+      "image": "Karl Gustav",
+      "image_page": "Charles X Gustav of Sweden",
+      "search": "cracked ice water"
+    },
+    {
+      "text": "A French envoy wrote that it was terrifying to march at night across the frozen sea.",
+      "image": "Belt ice crossing",
+      "search": "snow night horses"
+    },
+    {
+      "text": "Within weeks, Swedish troops stood 22 kilometers from Copenhagen, and Denmark gave up a third of its territory.",
+      "image": "Roskilde treaty",
+      "image_page": "Treaty of Roskilde",
+      "search": "Copenhagen old town"
+    }
+  ]
+}

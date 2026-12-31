@@ -1,0 +1,65 @@
+{
+  "title": "Why a cold walk home after drinks can go wrong 🥶",
+  "hook": "WHY YOU STOP SHIVERING",
+  "format": "body",
+  "subject": "hypothermia",
+  "emphasis": [
+    "shiver",
+    "blood sugar",
+    "33 degrees"
+  ],
+  "description": "Have you ever felt warm walking home in the cold after a party? 👇\n\nThe warm flush from a drink is blood moving to your skin, where it loses heat. In a 1973 study in The Journal of Physiology, J. Haight and William Keatinge had volunteers exercise for about 2 hours, then drink 28 ml of pure alcohol and sit in 14.5°C (58°F) air. Their blood sugar fell, they barely shivered, and one volunteer's core temperature dropped to 33°C. Exercise alone and alcohol alone did not do this; glucose prevented it. Not medical advice.\n\nSources: Haight & Keatinge, The Journal of Physiology (1973), Patient.info (How does alcohol affect your body temperature?, 2024, quoting Prof. Michael Tipton), Canadian Journal of Physiology and Pharmacology (1979), Live Science",
+  "tags": [
+    "does alcohol keep you warm",
+    "alcohol and cold",
+    "alcohol hypothermia",
+    "why you stop shivering",
+    "new years eve cold",
+    "drinking in the cold",
+    "alcohol body temperature",
+    "hypothermia",
+    "low blood sugar shivering",
+    "human body facts",
+    "body science",
+    "winter safety"
+  ],
+  "hashtags": [
+    "#hypothermia",
+    "#humanbody",
+    "#newyearseve"
+  ],
+  "publish_at": "2026-12-31T20:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Hypothermia"
+  },
+  "scenes": [
+    {
+      "text": "Your body can forget how to shiver.",
+      "image": "thermogram thermal infrared",
+      "image_page": "Thermography",
+      "search": "thermal camera person"
+    },
+    {
+      "text": "In 1973, physiologists Haight and William Keatinge had volunteers exercise hard for 2 hours.",
+      "image": "running exercise",
+      "image_page": "Exercise",
+      "search": "people running cold morning"
+    },
+    {
+      "text": "Then each drank 28 milliliters of pure alcohol, about two drinks, and sat in 58-degree air.",
+      "image": "drinks glass",
+      "image_page": "Alcoholic drink",
+      "search": "drinks glasses bar"
+    },
+    {
+      "text": "Their blood sugar crashed. They barely shivered, and one volunteer's core fell to 33 degrees Celsius.",
+      "image": "hypothermia",
+      "search": "man cold shivering snow"
+    },
+    {
+      "text": "Exercise alone didn't do it. Neither did alcohol. Together, they shut down the body's heater, and the drink's warm flush can make you feel fine.",
+      "search": "city street night snow"
+    }
+  ]
+}
