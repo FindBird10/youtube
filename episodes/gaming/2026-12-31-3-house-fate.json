@@ -1,0 +1,83 @@
+{
+  "title": "Mr. House's last gamble in Fallout New Vegas",
+  "angle": "fate",
+  "subject": "house",
+  "wiki": {
+    "site": "fallout.fandom.com",
+    "page": "Robert House",
+    "avoid": [
+      "fallout 4",
+      "fo4",
+      "fallout 3",
+      "fo3",
+      "fallout 76",
+      "fo76",
+      "tv series",
+      "amazon",
+      "lucy",
+      "ghoul",
+      "cooper",
+      "maximus",
+      "concept",
+      "artwork",
+      "sketch",
+      "render",
+      "cosplay",
+      "card",
+      "shelter"
+    ]
+  },
+  "trailer": {
+    "steam_appid": 22380
+  },
+  "description": "Did you side with Mr. House, or pull the plug? 👇\n\nThe Platinum Chip, Benny's bullet and the choice that decides Mr. House's fate. Spoilers for Fallout: New Vegas and its endings.\n\nFan-made content. Not affiliated with or endorsed by Obsidian Entertainment or Bethesda Softworks. Game images © their respective owners.",
+  "tags": [
+    "mr house",
+    "robert house",
+    "fallout new vegas",
+    "fnv",
+    "mr house fallout",
+    "fallout new vegas lore",
+    "fallout lore",
+    "new vegas",
+    "lucky 38",
+    "platinum chip",
+    "benny fallout",
+    "mr house ending",
+    "fallout new vegas ending",
+    "courier six"
+  ],
+  "hashtags": [
+    "#falloutnewvegas",
+    "#mrhouse",
+    "#fallout"
+  ],
+  "publish_at": "2027-01-01T02:00:00Z",
+  "scenes": [
+    {
+      "text": "Mr. House hired seven couriers to carry one poker chip.",
+      "image": "Robert House"
+    },
+    {
+      "text": "The Platinum Chip held an upgrade for his Securitron army. Six couriers took the job, and one, Ulysses, refused.",
+      "image": "Platinum Chip"
+    },
+    {
+      "text": "Outside Goodsprings, Benny of the Chairmen shot Courier Six in the head and stole the chip.",
+      "image": "Benny",
+      "image_page": "Benny"
+    },
+    {
+      "text": "The Courier survived, and now the final word on House belongs to them.",
+      "image": "Courier"
+    },
+    {
+      "text": "Return the chip, and his Securitrons seize Hoover Dam and the Strip, pushing out the NCR and the Legion.",
+      "image": "Securitron"
+    },
+    {
+      "text": "Or the Courier opens his chamber, and the man who outlasted the apocalypse is left with less than a year to live.",
+      "image": "Robert House chamber"
+    }
+  ]
+}

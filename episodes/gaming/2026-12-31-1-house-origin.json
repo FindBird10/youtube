@@ -1,0 +1,82 @@
+{
+  "title": "How Mr. House stopped 77 nukes in Fallout New Vegas",
+  "angle": "origin",
+  "subject": "house",
+  "wiki": {
+    "site": "fallout.fandom.com",
+    "page": "Robert House",
+    "avoid": [
+      "fallout 4",
+      "fo4",
+      "fallout 3",
+      "fo3",
+      "fallout 76",
+      "fo76",
+      "tv series",
+      "amazon",
+      "lucy",
+      "ghoul",
+      "cooper",
+      "maximus",
+      "concept",
+      "artwork",
+      "sketch",
+      "render",
+      "cosplay",
+      "card",
+      "shelter"
+    ]
+  },
+  "trailer": {
+    "steam_appid": 22380
+  },
+  "description": "Would you trust a man who saw the end of the world coming? 👇\n\nHow Robert House kept the bombs off Las Vegas on October 23, 2077. Spoilers for Fallout: New Vegas.\n\nFan-made content. Not affiliated with or endorsed by Obsidian Entertainment or Bethesda Softworks. Game images © their respective owners.",
+  "tags": [
+    "mr house",
+    "robert house",
+    "fallout new vegas",
+    "fnv",
+    "mr house fallout",
+    "fallout new vegas lore",
+    "fallout lore",
+    "new vegas",
+    "lucky 38",
+    "mr house story",
+    "mr house explained",
+    "great war fallout",
+    "fallout new vegas story"
+  ],
+  "hashtags": [
+    "#falloutnewvegas",
+    "#mrhouse",
+    "#fallout"
+  ],
+  "publish_at": "2026-12-31T18:00:00Z",
+  "scenes": [
+    {
+      "text": "Seventy-seven nuclear warheads were aimed at Las Vegas.",
+      "image": "Robert House"
+    },
+    {
+      "text": "Robert House, born in 2020, founded RobCo at 22 and built a fortune on robots.",
+      "image": "House"
+    },
+    {
+      "text": "By 2065, his projections said atomic war would come within fifteen years. So he armed his casino, the Lucky 38.",
+      "image": "Lucky 38"
+    },
+    {
+      "text": "On October 23, 2077, the missiles came. His code forced 59 of them to disarm in the air.",
+      "image": "Las Vegas"
+    },
+    {
+      "text": "Lasers on the Lucky 38's roof shot down nine more, and none of the rest hit the city itself.",
+      "image": "Lucky 38 laser"
+    },
+    {
+      "text": "Then House sealed his body inside a life-support pod, and stayed there for over two centuries.",
+      "image": "Robert House chamber",
+      "still": true
+    }
+  ]
+}
