@@ -1,0 +1,70 @@
+{
+  "title": "Your brain is floating inside your skull 🧠",
+  "hook": "YOUR BRAIN IS FLOATING",
+  "format": "body",
+  "subject": "brain",
+  "emphasis": [
+    "Jell-O",
+    "100 g",
+    "99 percent"
+  ],
+  "description": "Did you ever get your bell rung? 👇\n\nYour brain sits in a thin layer of fluid inside your skull, and a hard enough hit can squash it against the bone. In a study published in November 2026, Stanford bioengineers led by Jessica Towns and David Camarillo used sensor mouthguards on 203 athletes in 7 sports: 47 impacts caused concussions and 3,804 did not. An average football head impact is about 25 g; at 100 g the concussion risk was about 50 percent, and above 150 g it was over 99 percent. Peak straight-line acceleration predicted concussion better than rotation, the theory dating back to World War II. This is general information, not medical advice.\n\nSources: Stanford Medicine News (Concussion study upends understanding of what makes head impacts dangerous, Nov 2026), Annals of Biomedical Engineering (Towns et al., 2026), University of California News (Why some concussions are worse than others, 2024), BrainFacts.org / Society for Neuroscience",
+  "tags": [
+    "what happens to your brain in a concussion",
+    "concussion",
+    "brain floating in skull",
+    "how hard a hit causes a concussion",
+    "concussion g force",
+    "stanford concussion study",
+    "sensor mouthguard",
+    "football concussion",
+    "cerebrospinal fluid",
+    "brain injury science",
+    "human body facts",
+    "body facts"
+  ],
+  "hashtags": [
+    "#brain",
+    "#concussion",
+    "#science"
+  ],
+  "publish_at": "2027-01-01T20:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Concussion"
+  },
+  "scenes": [
+    {
+      "text": "Your brain is floating inside your skull.",
+      "image": "brain MRI",
+      "image_page": "Human brain",
+      "search": "brain scan MRI"
+    },
+    {
+      "text": "Berkeley neurologist Bob Knight says it's as soft as Jell-O, held off the bone by a thin layer of fluid.",
+      "image": "cerebrospinal fluid",
+      "image_page": "Cerebrospinal fluid",
+      "search": "human brain model"
+    },
+    {
+      "text": "In November 2026, Stanford tracked head hits on 203 athletes wearing sensor mouthguards.",
+      "image": "football",
+      "search": "football tackle slow motion"
+    },
+    {
+      "text": "An average football hit was about 25 g. At 100 g, the chance of a concussion was 50 percent.",
+      "image": "concussion",
+      "search": "football helmet collision"
+    },
+    {
+      "text": "Since World War II, scientists blamed the brain twisting. The straight-line jolt predicted concussions better.",
+      "image": "brain",
+      "search": "boxing punch slow motion"
+    },
+    {
+      "text": "And at 150 g, the risk was over 99 percent.",
+      "image": "CT",
+      "search": "brain CT scan"
+    }
+  ]
+}

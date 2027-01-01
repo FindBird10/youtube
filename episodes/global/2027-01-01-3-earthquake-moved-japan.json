@@ -1,0 +1,71 @@
+{
+  "title": "The earthquake that moved Japan 8 feet 🌊",
+  "hook": "JAPAN MOVED 8 FEET",
+  "format": "dark-history",
+  "subject": "tsunami",
+  "emphasis": [
+    "8 feet",
+    "50 meters",
+    "below this point"
+  ],
+  "description": "Would you have heeded the stone? 👇\n\nThe magnitude 9.1 Tōhoku earthquake of March 11, 2011 moved Japan's main island about 8 feet (2.4 m), according to the USGS, and shifted the seafloor near the epicenter as much as 50 m sideways, according to JAMSTEC researchers writing in Science. The tsunami reached the coast within 30 minutes and ran up almost 40 m in Iwate Prefecture; more than 18,000 people died or were never found. In Aneyoshi, a 10-foot stone tablet warns: \"Do not build any homes below this point.\" Twelve-year-old Yuto Kimura told AP that everybody knew the markers and the whole village climbed to higher ground.\n\nSources: NOAA NCEI (The Day of the 2011 Japan Earthquake and Tsunami), USGS via AFP (Quake moved Japan by 8 feet, 2011), Scientific American (Japan earthquake moved seafloor 50 meters), Smithsonian Magazine (Century-old warnings against tsunamis dot Japan's coastline, 2015), California Geological Survey",
+  "tags": [
+    "2011 japan earthquake",
+    "tohoku earthquake",
+    "japan tsunami 2011",
+    "earthquake moved japan",
+    "tsunami stones",
+    "aneyoshi tsunami stone",
+    "biggest earthquakes in history",
+    "magnitude 9 earthquake",
+    "fukushima tsunami",
+    "dark history",
+    "history facts",
+    "natural disasters"
+  ],
+  "hashtags": [
+    "#japan",
+    "#tsunami",
+    "#history"
+  ],
+  "publish_at": "2027-01-02T00:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "2011 Tōhoku earthquake and tsunami"
+  },
+  "scenes": [
+    {
+      "text": "An earthquake moved Japan 8 feet.",
+      "image": "tsunami",
+      "search": "tsunami wave city"
+    },
+    {
+      "text": "On March 11, 2011, a magnitude 9.1 quake hit. Offshore, the seafloor slid up to 50 meters.",
+      "image": "map",
+      "search": "seismograph earthquake"
+    },
+    {
+      "text": "The tsunami reached the coast within 30 minutes and climbed almost 40 meters in Iwate.",
+      "nasa": "Japan tsunami Sendai",
+      "image": "Miyako",
+      "search": "flood water coast aerial"
+    },
+    {
+      "text": "More than 18,000 people died or were never found.",
+      "image": "damage",
+      "search": "destroyed town debris"
+    },
+    {
+      "text": "In the village of Aneyoshi, a 10-foot stone tablet reads: do not build any homes below this point.",
+      "image": "stone",
+      "image_page": "Tsunami stones",
+      "search": "old stone monument japan"
+    },
+    {
+      "text": "Yuto Kimura, 12, said everybody there knew the markers, and the whole village climbed to higher ground.",
+      "image": "Aneyoshi",
+      "image_page": "Tsunami stones",
+      "search": "japanese village hillside"
+    }
+  ]
+}
