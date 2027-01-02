@@ -1,0 +1,69 @@
+{
+  "title": "1918: the parade that filled every hospital 🦠",
+  "hook": "ONE PARADE, 31 HOSPITALS",
+  "format": "dark-history",
+  "subject": "influenza",
+  "emphasis": [
+    "72 hours",
+    "759",
+    "100 million"
+  ],
+  "description": "Would you have gone to the parade? 👇\n\nOn September 28, 1918, about 200,000 people crowded Broad Street in Philadelphia for the Fourth Liberty Loan parade, although influenza had reached the Philadelphia Navy Yard on September 19. Health director Dr. Wilmer Krusen let it go ahead. Within 72 hours every bed in the city's 31 hospitals was taken; on a single October day 759 people died, and about 12,000 Philadelphians died in roughly six weeks. Undertakers ran out of coffins, some raised prices by more than 500%, and families dug graves for their own relatives. Worldwide, the 1918 pandemic killed an estimated 50 to 100 million people.\n\nSources: Smithsonian Magazine (Philadelphia Threw a WWI Parade That Gave Thousands of Onlookers the Flu, 2018), JSTOR Daily (The 1918 Parade That Spread Death in Philadelphia, 2019), PBS American Experience (Influenza 1918: Philadelphia), Wikipedia (Philadelphia Liberty Loans Parade; Spanish flu)",
+  "tags": [
+    "1918 flu",
+    "spanish flu",
+    "1918 flu pandemic",
+    "philadelphia parade 1918",
+    "liberty loan parade",
+    "1918 influenza philadelphia",
+    "deadliest pandemic in history",
+    "spanish flu history",
+    "wilmer krusen",
+    "dark history",
+    "history facts",
+    "pandemic history"
+  ],
+  "hashtags": [
+    "#spanishflu",
+    "#history",
+    "#1918"
+  ],
+  "publish_at": "2027-01-03T00:00:00Z",
+  "wiki": {
+    "site": "en.wikipedia.org",
+    "page": "Spanish flu"
+  },
+  "scenes": [
+    {
+      "text": "Every hospital bed in Philadelphia filled up in 72 hours.",
+      "image": "Camp Funston hospital influenza",
+      "search": "old hospital ward beds"
+    },
+    {
+      "text": "On September 28, 1918, 200,000 people packed Broad Street for a war bond parade.",
+      "image": "parade Broad Street",
+      "image_page": "Philadelphia Liberty Loans Parade",
+      "search": "crowd parade vintage"
+    },
+    {
+      "text": "The flu was already in the Navy Yard. Health director Wilmer Krusen let it go ahead.",
+      "image": "influenza poster",
+      "search": "old city street 1910s"
+    },
+    {
+      "text": "Three days later, all 31 hospitals were full. On one October day, 759 people died.",
+      "image": "nurses masks",
+      "search": "vintage nurses"
+    },
+    {
+      "text": "Families dug graves for their own relatives.",
+      "image": "1918",
+      "search": "cemetery fog"
+    },
+    {
+      "text": "About 12,000 people in the city died in six weeks. Worldwide, that flu killed 50 to 100 million.",
+      "image": "map",
+      "search": "world map vintage"
+    }
+  ]
+}
