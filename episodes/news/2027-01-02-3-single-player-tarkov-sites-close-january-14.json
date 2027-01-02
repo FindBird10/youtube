@@ -1,0 +1,55 @@
+{
+  "title": "Single Player Tarkov sites close January 14 🛑",
+  "hook": "SPT SITES CLOSING",
+  "subject": "tarkov",
+  "trailer": {
+    "steam_appid": 3932890
+  },
+  "description": "Are you still playing SPT offline? 👇\n\nThe team behind SPT, the fan-made offline version of Escape from Tarkov, said on January 1, 2027 that it received a cease-and-desist from Battlestate Games and will close the sp-mod and sp-tushonka websites on January 14, 2027. Existing installs keep working, but updates stop. Battlestate has not commented publicly.\n\nSources: SPT team post (Jan 1, 2027), Insider Gaming (Jan 1, 2027), GamesRadar+ (Aug 3, 2026)\nGame footage © Battlestate Games.",
+  "tags": [
+    "single player tarkov",
+    "spt tarkov",
+    "spt shutting down",
+    "sp tarkov",
+    "escape from tarkov",
+    "tarkov news",
+    "tarkov offline",
+    "battlestate games",
+    "spt cease and desist",
+    "single player tushonka",
+    "tarkov mod",
+    "eft news"
+  ],
+  "hashtags": [
+    "#tarkov",
+    "#escapefromtarkov",
+    "#battlestategames"
+  ],
+  "publish_at": "2027-01-02T23:00:00Z",
+  "scenes": [
+    {
+      "text": "Single Player Tarkov's websites go dark on January 14.",
+      "trailer": true
+    },
+    {
+      "text": "The team behind the fan-made offline version of Escape from Tarkov says Battlestate Games sent it a cease-and-desist.",
+      "search": "abandoned military base fog"
+    },
+    {
+      "text": "It blamed the high cost of fighting what it calls false claims.",
+      "trailer": true
+    },
+    {
+      "text": "The sp-mod and sp-tushonka sites will close, and updates stop.",
+      "search": "laptop screen dark room"
+    },
+    {
+      "text": "Copies that are already installed will keep running.",
+      "trailer": true
+    },
+    {
+      "text": "Battlestate first sent the project a trademark notice in August 2026.",
+      "search": "legal documents desk lamp"
+    }
+  ]
+}
